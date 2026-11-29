@@ -1,0 +1,13 @@
+{
+  "name": "nurdua",
+  "version": "1.0.0",
+  "description": "Nur Du'a — a pocket app for ease of access and daily asking Allah for help. By MohdRiduan.",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "deploy": "node build.js && npx wrangler deploy",
+    "preview": "node build.js && npx wrangler dev"
+  },
+  "author": "MohdRiduan",
+  "license": "MIT"
+}

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nur Du'a</title>
+<meta name="description" content="Nur Du'a — a pocket app of authentic du'as for everyday life. v1.0 by MohdRiduan.">
+<meta name="theme-color" content="#123f45">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f2ea; --bg2:#efe8db; --card:#fffdf8; --ink:#1f2a2e; --muted:#5d6a6c; --line:#e2d9c8;
+  --teal:#145a5e; --teal-d:#0f3f44; --teal-l:#d8ebe8; --plum:#5a3a6e; --plum-l:#ece3f1; --gold:#b8913f; --gold-l:#f3e6c6;
+  --shadow:0 1px 2px rgba(20,40,45,.06),0 6px 20px rgba(20,40,45,.07);
+  --ar:30px; --tx:16px; --radius:20px;
+  --f-ar:'Amiri','Scheherazade New','Noto Naskh Arabic','Traditional Arabic','Geeza Pro',serif;
+  --f-disp:'Cormorant Garamond','Iowan Old Style',Georgia,serif;
+  --f-ui:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+[data-theme=dark]{
+  --bg:#0f1a20; --bg2:#13222a; --card:#172a33; --ink:#ece6da; --muted:#9fb0b1; --line:#24404a;
+  --teal:#5fb3ad; --teal-d:#3d8f8a; --teal-l:#1b3b40; --plum:#b796cf; --plum-l:#2a2238; --gold:#d8b66a; --gold-l:#3a3220;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--ink);font-family:var(--f-ui);font-size:var(--tx);line-height:1.55}
+body{min-height:100vh;background-image:var(--pattern);background-size:120px 120px;background-attachment:fixed}
+button{font:inherit;color:inherit}
+a{color:inherit}
+.app{max-width:560px;margin:0 auto;min-height:100vh;padding:0 16px calc(96px + env(safe-area-inset-bottom))}
+.view{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.view{animation:none}}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 0 10px;background:linear-gradient(var(--bg) 70%,transparent)}
+.bar h2{flex:1;margin:0;font:600 22px/1.2 var(--f-disp);letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icon-btn{width:42px;height:42px;border-radius:14px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;cursor:pointer;flex:none}
+.icon-btn svg{width:20px;height:20px}
+.icon-btn:active{transform:scale(.96)}
+
+/* hero */
+.hero{position:relative;margin:14px 0 18px;padding:26px 22px 22px;border-radius:28px;color:#fdf8ec;overflow:hidden;
+  background:linear-gradient(140deg,#0f3f44 0%,#145a5e 45%,#4a2f5d 100%);box-shadow:var(--shadow)}
+.hero .pat{position:absolute;inset:0;opacity:.16}
+.hero .moon{position:absolute;right:-30px;top:-30px;width:170px;height:170px;opacity:.9}
+.hero small{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.hero h1{margin:4px 0 2px;font:700 42px/1 var(--f-disp);letter-spacing:.5px}
+.hero .ar-title{font:700 26px/1.4 var(--f-ar);direction:rtl;opacity:.95}
+.hero p{margin:10px 0 0;max-width:30ch;font-size:14.5px;opacity:.9}
+.hero .greet{font:400 22px/1.6 var(--f-ar);direction:rtl;margin-top:12px;color:var(--gold-l)}
+[data-theme=dark] .hero .greet{color:#f3e6c6}
+
+.search{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 14px;height:50px;box-shadow:var(--shadow)}
+.search input{flex:1;border:0;background:transparent;font:inherit;color:var(--ink);outline:none;min-width:0}
+.search svg{width:18px;height:18px;color:var(--muted);flex:none}
+
+.section-title{display:flex;align-items:center;gap:10px;margin:26px 2px 12px;font:600 13px/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.section-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+
+/* main category buttons */
+.cats{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.cat{position:relative;display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:18px 18px;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow);cursor:pointer;overflow:hidden;min-height:92px}
+.cat:active{transform:scale(.985)}
+.cat .ico{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;flex:none;color:#fff}
+.cat .ico svg{width:32px;height:32px}
+.cat b{display:block;font:700 21px/1.2 var(--f-disp)}
+.cat span{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
+.cat .count{position:absolute;right:14px;top:12px;font-size:11.5px;color:var(--muted);letter-spacing:.06em}
+.cat .corner{position:absolute;right:-26px;bottom:-26px;width:96px;height:96px;opacity:.09}
+
+.minis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.mini{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:12.5px;color:var(--muted)}
+.mini svg{width:22px;height:22px;color:var(--teal)}
+
+/* du'a of the day */
+.dotd{position:relative;padding:18px 18px 16px;border-radius:var(--radius);background:linear-gradient(160deg,var(--plum-l),var(--card) 70%);border:1px solid var(--line);box-shadow:var(--shadow);cursor:pointer;overflow:hidden}
+.dotd .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);font-weight:600}
+.dotd .ar{font:400 24px/1.9 var(--f-ar);direction:rtl;text-align:right;margin:8px 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dotd .t{font:600 18px/1.3 var(--f-disp)}
+.dotd .s{font-size:13px;color:var(--muted)}
+
+/* list */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:none;margin:0 -16px;padding-left:16px;padding-right:16px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13.5px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+[data-theme=dark] .chip[aria-pressed=true]{color:#0f1a20}
+.group{margin:22px 2px 8px;font:600 17px/1.2 var(--f-disp);color:var(--teal)}
+.list{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.item{display:flex;align-items:center;gap:14px;padding:14px;border-radius:18px;border:1px solid var(--line);background:var(--card);cursor:pointer;text-align:left;width:100%;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.item:active{transform:scale(.99)}
+.item .glyph{width:46px;height:46px;flex:none;border-radius:14px;overflow:hidden}
+.item .txt{flex:1;min-width:0}
+.item b{display:block;font-weight:600;font-size:15.5px;line-height:1.3}
+.item small{display:block;color:var(--muted);font-size:13px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .fav{color:var(--gold);flex:none}
+.item .fav svg{width:18px;height:18px}
+.empty{text-align:center;color:var(--muted);padding:48px 16px}
+.empty svg{width:64px;height:64px;opacity:.5;color:var(--teal)}
+.empty b{display:block;color:var(--ink);font:600 20px/1.3 var(--f-disp);margin:10px 0 4px}
+
+/* detail */
+.dhead{position:relative;height:150px;border-radius:26px;overflow:hidden;margin:6px 0 16px;box-shadow:var(--shadow)}
+.dhead svg{position:absolute;inset:0;width:100%;height:100%}
+.dhead .meta{position:absolute;left:18px;bottom:14px;right:18px;color:#fdf8ec}
+.dhead .meta small{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.dhead .meta h1{margin:2px 0 0;font:700 25px/1.15 var(--f-disp);text-shadow:0 1px 8px rgba(0,0,0,.25)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.arabic{font-family:var(--f-ar);font-size:var(--ar);line-height:2.05;direction:rtl;text-align:right;margin:0;word-spacing:2px}
+.divider{display:flex;align-items:center;gap:10px;margin:16px 0;color:var(--gold)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 50%,transparent);opacity:.55}
+.divider svg{width:16px;height:16px}
+.translit{font-style:italic;color:var(--teal);margin:0 0 14px;font-size:calc(var(--tx) * .98)}
+.trans{margin:0;font-size:calc(var(--tx) * 1.02)}
+.explain{margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--teal-l);font-size:14.5px}
+.explain b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.src{display:flex;gap:10px;align-items:flex-start;margin-top:12px;padding:12px 14px;border-radius:14px;border:1px dashed var(--gold);background:var(--gold-l);font-size:13.5px}
+.src svg{width:18px;height:18px;flex:none;color:var(--gold);margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--plum-l);color:var(--plum)}
+.actions{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%)}
+.actions .in{max-width:560px;margin:0 auto;display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:8px;box-shadow:var(--shadow)}
+.act{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border:0;background:transparent;border-radius:14px;cursor:pointer;font-size:11px;color:var(--muted)}
+.act svg{width:21px;height:21px;color:var(--teal)}
+.act[aria-pressed=true] svg{color:var(--gold);fill:var(--gold)}
+.next{flex:1.6;white-space:nowrap;padding:0 10px;display:flex;align-items:center;justify-content:center;gap:6px;height:48px;border:0;border-radius:16px;background:var(--teal);color:#fff;font-weight:600;cursor:pointer}
+[data-theme=dark] .next{color:#0f1a20}
+.next svg{width:18px;height:18px}
+.pos{text-align:center;font-size:12px;color:var(--muted);margin:14px 0 0}
+
+/* settings */
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row label{font-weight:500}
+.row small{display:block;color:var(--muted);font-size:13px;font-weight:400}
+input[type=range]{accent-color:var(--teal);width:140px}
+.seg{display:flex;background:var(--bg2);border-radius:12px;padding:3px}
+.seg button{border:0;background:transparent;padding:7px 12px;border-radius:9px;cursor:pointer;font-size:13.5px}
+.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.1);font-weight:600}
+.switch{position:relative;width:50px;height:30px;border-radius:99px;border:0;background:var(--line);cursor:pointer;flex:none}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.switch[aria-checked=true]{background:var(--teal)}
+.switch[aria-checked=true]::after{left:23px}
+.preview{font-family:var(--f-ar);font-size:var(--ar);direction:rtl;text-align:center;padding:10px;line-height:1.9}
+
+.about h3{font:600 22px/1.2 var(--f-disp);margin:0 0 8px}
+.about p{margin:0 0 12px;color:var(--ink)}
+.about .stat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.about .stat div{background:var(--bg2);border-radius:14px;padding:12px;text-align:center}
+.about .stat b{display:block;font:700 26px/1 var(--f-disp);color:var(--teal)}
+.about .stat span{font-size:12px;color:var(--muted)}
+.credit{text-align:center;margin:26px 0 8px;color:var(--muted);font-size:13px}
+.credit b{color:var(--teal)}
+
+.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:20}
+.toast.show{opacity:1;transform:translateX(-50%)}
+.foot{text-align:center;font-size:12px;color:var(--muted);margin:30px 0 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="app" id="app" aria-live="polite"><div class="empty" style="padding-top:40vh">Loading…</div></div>
+<div class="toast" id="toast" role="status"></div>
+<script type="application/json" id="duas-data">/*__DATA__*/</script>
+<script>
+(function(){
+"use strict";
+const APP={name:"Nur Du'a",version:"1.0",author:"MohdRiduan"};
+let DUAS=[];
+try{DUAS=JSON.parse(document.getElementById('duas-data').textContent)}catch(e){DUAS=[]}
+
+/* ---------- categories ---------- */
+const CATS=[
+ {k:'daily',name:"Daily Du'a",ar:'أدعية يومية',desc:'Waking, eating, home, travel & everyday moments',c1:'#145a5e',c2:'#2f8a83',icon:'sun'},
+ {k:'afterprayer',name:"After Prayer Du'a",ar:'أذكار بعد الصلاة',desc:'Remembrance & tasbih after salah',c1:'#3b4f8a',c2:'#5a3a6e',icon:'beads'},
+ {k:'prophetic',name:"Prophetic Du'a",ar:'أدعية نبوية',desc:'Taught by the Prophet ﷺ — forgiveness, protection, guidance',c1:'#5a3a6e',c2:'#8a5a8f',icon:'dome'},
+ {k:'quranic',name:"Quranic Du'a",ar:'أدعية قرآنية',desc:'Rabbana & Rabbi — supplications from the Qur’an',c1:'#0f3f44',c2:'#b8913f',icon:'book'},
+ {k:'special',name:"Special Du'a",ar:'أدعية المناسبات',desc:'Marriage, birth, illness, death, hardship & failure',c1:'#6b3d4f',c2:'#b8913f',icon:'lantern'}
+];
+const CAT=Object.fromEntries(CATS.map(c=>[c.k,c]));
+
+/* ---------- storage (safe) ---------- */
+const store={
+ get(k,d){try{const v=localStorage.getItem('nurdua.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+ set(k,v){try{localStorage.setItem('nurdua.'+k,JSON.stringify(v))}catch(e){}}
+};
+let favs=new Set(store.get('favs',[]));
+let recent=store.get('recent',[]);
+let settings=Object.assign({ar:30,tx:16,translit:true,theme:'auto'},store.get('settings',{}));
+
+/* ---------- icons ---------- */
+const I={
+ sun:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 22h24"/><path d="M8 22a8 8 0 0 1 16 0"/><path d="M16 6v3M7.5 10.5l2 2M24.5 10.5l-2 2M3.5 16.5h3M25.5 16.5h3"/><path d="M8 26h16"/></svg>',
+ beads:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="16" cy="5" r="2"/><circle cx="22.4" cy="7.6" r="2"/><circle cx="25" cy="14" r="2"/><circle cx="22.4" cy="20.4" r="2"/><circle cx="9.6" cy="7.6" r="2"/><circle cx="7" cy="14" r="2"/><circle cx="9.6" cy="20.4" r="2"/><path d="M16 22.5v3.5M14 29l2-3 2 3"/><circle cx="16" cy="22" r="1.4" fill="currentColor"/></svg>',
+ dome:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M16 3v3"/><path d="M16 6c-5 2-8 6-8 10h16c0-4-3-8-8-10z"/><path d="M6 16h20v12H6z"/><path d="M13 28v-6a3 3 0 0 1 6 0v6"/><path d="M3 28h26"/></svg>',
+ book:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M16 9c-3-2-7-2.5-11-2v17c4-.5 8 0 11 2 3-2 7-2.5 11-2V7c-4-.5-8 0-11 2z"/><path d="M16 9v17"/><path d="M8 29l8-3 8 3"/></svg>',
+ lantern:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M16 2v3"/><path d="M12 7h8l-1-2h-6z"/><path d="M11 7c-3 3-3 15 0 18h10c3-3 3-15 0-18z"/><path d="M16 12c-1.6 2-1.6 4 0 6 1.6-2 1.6-4 0-6z"/><path d="M12 25l1 3h6l1-3"/></svg>',
+ back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>',
+ search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+ star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>',
+ starf:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>',
+ copy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
+ arabic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M19 6c0 6-3 10-8 11"/><path d="M5 10c0 3 2 5 5 5"/><circle cx="14" cy="5" r="1" fill="currentColor"/><path d="M4 20h16"/></svg>',
+ share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
+ next:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+ shuffle:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>',
+ info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg>',
+ gear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>',
+ scroll:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h11a2 2 0 0 1 2 2v12H8"/><path d="M8 17v2a2 2 0 1 1-4 0V6a3 3 0 0 1 3-3"/><path d="M19 17v2a2 2 0 0 1-2 2H6"/><path d="M11 8h5M11 12h5"/></svg>',
+ eight:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.6 4.4 5.1-.6-.6 5.1L23 12l-3.9 2.1.6 5.1-5.1-.6L12 23l-2.6-4.4-5.1.6.6-5.1L1 12l3.9-2.1-.6-5.1 5.1.6z" opacity=".9"/></svg>',
+ clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
+};
+
+/* ---------- geometric art ---------- */
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function rng(seed){let x=seed||1;return()=>{x^=x<<13;x>>>=0;x^=x>>17;x^=x<<5;x>>>=0;return x/4294967296}}
+function starPath(cx,cy,R,r,n,rot){let d='';for(let i=0;i<n*2;i++){const a=rot+Math.PI*i/n;const rr=i%2?r:R;d+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(2)+' '+(cy+rr*Math.sin(a)).toFixed(2)}return d+'Z'}
+function tile(size,n,ratio,stroke,op){const c=size/2;const R=size*.46,r=R*ratio;
+  return `<path d="${starPath(c,c,R,r,n,-Math.PI/2)}" fill="none" stroke="${stroke}" stroke-width="1" opacity="${op}"/>`+
+  `<path d="${starPath(c,c,R*.55,R*.55*ratio,n,-Math.PI/2+Math.PI/n)}" fill="none" stroke="${stroke}" stroke-width="1" opacity="${op*.8}"/>`+
+  `<circle cx="${c}" cy="${c}" r="${R*.16}" fill="none" stroke="${stroke}" opacity="${op}"/>`+
+  `<path d="M0 0L${size} ${size}M${size} 0L0 ${size}" stroke="${stroke}" stroke-width=".6" opacity="${op*.4}"/>`}
+const PAT_BG=(()=>{const s=120;const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${s}" height="${s}" viewBox="0 0 ${s} ${s}">${tile(s,8,.72,'#145a5e',.07)}</svg>`;return `url("data:image/svg+xml,${encodeURIComponent(svg)}")`})();
+document.documentElement.style.setProperty('--pattern',PAT_BG);
+
+function headerArt(d){
+  const c=CAT[d.cat];const h=hash(d.id);const R=rng(h);
+  const n=[6,8,8,10,12,16][Math.floor(R()*6)];const ratio=.5+R()*.3;const rot=R()*Math.PI;
+  const size=60+Math.floor(R()*30);const id='p'+h.toString(36);
+  const cx=260+R()*80, cy=40+R()*60, big=110+R()*40;
+  let ring='';for(let k=0;k<3;k++){ring+=`<path d="${starPath(cx,cy,big*(1-k*.28),big*(1-k*.28)*ratio,n,rot+k*Math.PI/n)}" fill="none" stroke="#f3e6c6" stroke-width="${1.2-k*.2}" opacity="${.55-k*.12}"/>`}
+  return `<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><linearGradient id="g${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.c1}"/><stop offset="1" stop-color="${c.c2}"/></linearGradient>
+  <pattern id="${id}" width="${size}" height="${size}" patternUnits="userSpaceOnUse" patternTransform="rotate(${Math.round(R()*45)})">${tile(size,n,ratio,'#ffffff',.22)}</pattern>
+  <radialGradient id="v${id}" cx=".2" cy="1" r="1"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+  <rect width="400" height="150" fill="url(#g${id})"/><rect width="400" height="150" fill="url(#${id})"/>${ring}
+  <circle cx="${cx}" cy="${cy}" r="${big*.12}" fill="#f3e6c6" opacity=".55"/><rect width="400" height="150" fill="url(#v${id})"/></svg>`;
+}
+function glyph(d){const c=CAT[d.cat];const h=hash(d.id);const R=rng(h);const n=[6,8,10,12][Math.floor(R()*4)];
+  return `<svg viewBox="0 0 46 46" aria-hidden="true"><defs><linearGradient id="q${h}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.c1}"/><stop offset="1" stop-color="${c.c2}"/></linearGradient></defs><rect width="46" height="46" fill="url(#q${h})"/><path d="${starPath(23,23,15,15*(.55+R()*.2),n,-Math.PI/2+R())}" fill="none" stroke="#f3e6c6" stroke-width="1.3" opacity=".9"/><circle cx="23" cy="23" r="3.2" fill="#f3e6c6" opacity=".8"/></svg>`}
+function moonArt(){return `<svg class="moon" viewBox="0 0 200 200" aria-hidden="true"><defs><mask id="mm"><rect width="200" height="200" fill="#fff"/><circle cx="125" cy="80" r="62" fill="#000"/></mask></defs><circle cx="100" cy="100" r="70" fill="#f3e6c6" mask="url(#mm)" opacity=".9"/><path d="${starPath(150,150,14,6,8,0)}" fill="#f3e6c6" opacity=".7"/></svg>`}
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const byCat=k=>DUAS.filter(d=>d.cat===k);
+const byId=Object.fromEntries(DUAS.map(d=>[d.id,d]));
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),1800)}
+function applySettings(){const r=document.documentElement;r.style.setProperty('--ar',settings.ar+'px');r.style.setProperty('--tx',settings.tx+'px');
+  const dark=settings.theme==='dark'||(settings.theme==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=dark?'dark':'light';
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=dark?'#0f1a20':'#123f45'}
+function saveSettings(){store.set('settings',settings);applySettings()}
+function normalize(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[ً-ْٰ]/g,'').replace(/['’`ʿʾ-]/g,'')}
+DUAS.forEach(d=>{d._s=normalize([d.title,d.sub,d.tags.join(' '),d.en,d.tr,d.ar,d.ex,CAT[d.cat]?.name||''].join(' '))});
+function search(q,list){const terms=normalize(q).split(/\s+/).filter(Boolean);if(!terms.length)return list;return list.filter(d=>terms.every(t=>d._s.includes(t)))}
+function dayIndex(){const now=new Date();const start=new Date(now.getFullYear(),0,0);return Math.floor((now-start)/864e5)+now.getFullYear()*366}
+function duaOfDay(){if(!DUAS.length)return null;return DUAS[(hash(String(dayIndex()))%DUAS.length)]}
+function greeting(){const h=new Date().getHours();return h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
+function go(h){location.hash=h}
+function pushRecent(id){recent=[id,...recent.filter(x=>x!==id)].slice(0,12);store.set('recent',recent)}
+function itemHTML(d,showCat){return `<button class="item" data-go="#/d/${d.id}"><span class="glyph">${glyph(d)}</span><span class="txt"><b>${esc(d.title)}</b><small>${esc(showCat?CAT[d.cat].name+' · '+d.sub:d.en)}</small></span>${favs.has(d.id)?`<span class="fav" aria-label="Bookmarked">${I.starf}</span>`:''}</button>`}
+function bar(title,back){return `<div class="bar"><button class="icon-btn" data-back aria-label="Back">${I.back}</button><h2>${esc(title)}</h2><button class="icon-btn" data-go="#/" aria-label="Home">${I.home}</button></div>`}
+
+/* ---------- views ---------- */
+function vHome(){
+  const dd=duaOfDay();const rec=recent.map(id=>byId[id]).filter(Boolean).slice(0,4);
+  return `<div class="view">
+  <header class="hero"><svg class="pat" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="hp" width="64" height="64" patternUnits="userSpaceOnUse">${tile(64,8,.7,'#fff',1)}</pattern></defs><rect width="400" height="260" fill="url(#hp)"/></svg>${moonArt()}
+   <small>${greeting()}</small><h1>Nur Du'a</h1><div class="ar-title">نُورُ الدُّعَاءِ</div>
+   <div class="greet">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ</div>
+   <p>Your pocket companion for asking Allah — ${DUAS.length} authentic du'as, always with you.</p></header>
+  <label class="search"><span class="sr">Search all du'as</span>${I.search}<input id="q" type="search" placeholder="Search du'as — travel, anxiety, rain…" autocomplete="off" enterkeyhint="search"></label>
+  ${dd?`<div class="section-title">Du'a of the Day</div><div class="dotd" data-go="#/d/${dd.id}" role="button" tabindex="0"><div class="lbl">${esc(CAT[dd.cat].name)} · ${esc(dd.sub)}</div><p class="ar" lang="ar" dir="rtl">${esc(dd.ar)}</p><div class="t">${esc(dd.title)}</div><div class="s">${esc(dd.src)}</div></div>`:''}
+  <div class="section-title">Browse</div>
+  <div class="cats">${CATS.map(c=>`<button class="cat" data-go="#/c/${c.k}"><span class="ico" style="background:linear-gradient(140deg,${c.c1},${c.c2})">${I[c.icon]}</span><span><b>${esc(c.name)}</b><span>${esc(c.desc)}</span></span><span class="count">${byCat(c.k).length}</span><svg class="corner" viewBox="0 0 100 100" aria-hidden="true"><path d="${starPath(50,50,48,30,8,0)}" fill="${c.c1}"/></svg></button>`).join('')}</div>
+  <div class="minis">
+   <button class="mini" data-go="#/fav">${I.star}Favourites</button>
+   <button class="mini" id="rand">${I.shuffle}Random</button>
+   <button class="mini" data-go="#/about">${I.info}About</button>
+   <button class="mini" data-go="#/settings">${I.gear}Settings</button>
+  </div>
+  ${rec.length?`<div class="section-title">Recently viewed</div><div class="list">${rec.map(d=>itemHTML(d,true)).join('')}</div>`:''}
+  <p class="foot">Nur Du'a v${APP.version} · Done by ${APP.author}</p></div>`;
+}
+function vCat(k,state){
+  const c=CAT[k];if(!c)return vNotFound();
+  const all=byCat(k);const tagCount={};all.forEach(d=>d.tags.forEach(t=>tagCount[t]=(tagCount[t]||0)+1));
+  const tags=Object.keys(tagCount).sort((a,b)=>tagCount[b]-tagCount[a]);
+  return `<div class="view">${bar(c.name)}
+   <label class="search"><span class="sr">Search in ${esc(c.name)}</span>${I.search}<input id="cq" type="search" placeholder="Search in ${esc(c.name)}" value="${esc(state.q||'')}" autocomplete="off"></label>
+   <div class="chips" role="group" aria-label="Filter">${['All',...tags].map(t=>`<button class="chip" data-tag="${esc(t)}" aria-pressed="${(state.tag||'All')===t}">${esc(t)}</button>`).join('')}</div>
+   <div id="clist"></div></div>`;
+}
+function renderCatList(k,state){
+  let list=byCat(k);if(state.tag&&state.tag!=='All')list=list.filter(d=>d.tags.includes(state.tag));list=search(state.q||'',list);
+  const el=$('#clist');if(!el)return;
+  if(!list.length){el.innerHTML=`<div class="empty">${I.search}<b>No du'as found</b>Try another word or clear the filter.</div>`;return}
+  const groups={};list.forEach(d=>(groups[d.sub]=groups[d.sub]||[]).push(d));
+  el.innerHTML=Object.entries(groups).map(([g,ds])=>`<div class="group">${esc(g)}</div><div class="list">${ds.map(d=>itemHTML(d)).join('')}</div>`).join('');
+}
+function vSearch(q){return `<div class="view">${bar('Search')}
+  <label class="search"><span class="sr">Search all du'as</span>${I.search}<input id="sq" type="search" value="${esc(q)}" placeholder="Search all du'as" autocomplete="off"></label>
+  <div class="chips">${['Morning','Evening','Sleep','Travel','Food','Forgiveness','Protection','Gratitude','Anxiety','Health','Family','Children','Marriage','Grief','Hardship','Provision','Knowledge','Guidance'].map(t=>`<button class="chip" data-q="${t}">${t}</button>`).join('')}</div>
+  <div id="slist" class="list" style="margin-top:12px"></div></div>`}
+function renderSearch(q){const el=$('#slist');if(!el)return;if(!q.trim()){el.innerHTML=`<div class="empty">${I.search}<b>Search every du'a</b>Type a moment, feeling or need — or tap a topic above.</div>`;return}
+  const r=search(q,DUAS);el.innerHTML=r.length?`<p class="pos" style="margin:0 0 4px">${r.length} result${r.length>1?'s':''}</p>`+r.map(d=>itemHTML(d,true)).join(''):`<div class="empty">${I.search}<b>Nothing found</b>Try simpler words like "sleep", "rain" or "parents".</div>`}
+function vDetail(id){
+  const d=byId[id];if(!d)return vNotFound();
+  pushRecent(id);
+  const list=byCat(d.cat);const i=list.indexOf(d);const nxt=list[(i+1)%list.length];const prv=list[(i-1+list.length)%list.length];
+  return `<div class="view" data-id="${d.id}">${bar(CAT[d.cat].name)}
+   <div class="dhead">${headerArt(d)}<div class="meta"><small>${esc(d.sub)}</small><h1>${esc(d.title)}</h1></div></div>
+   <article class="card">
+    <p class="arabic" lang="ar" dir="rtl">${esc(d.ar)}</p>
+    <div class="divider">${I.eight}</div>
+    ${settings.translit?`<p class="translit">${esc(d.tr)}</p>`:''}
+    <p class="trans">${esc(d.en)}</p>
+    <div class="explain"><b>When &amp; why</b>${esc(d.ex)}</div>
+    <div class="src">${I.scroll}<span><b>Source:</b> ${esc(d.src)}</span></div>
+    <div class="tags">${d.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+   </article>
+   <p class="pos">${i+1} of ${list.length} in ${esc(CAT[d.cat].name)} · <a href="#/d/${prv.id}">Previous</a></p>
+   <div class="actions"><div class="in">
+    <button class="act" id="favb" aria-pressed="${favs.has(d.id)}" aria-label="Bookmark">${favs.has(d.id)?I.starf:I.star}<span>Save</span></button>
+    <button class="act" id="copyb" aria-label="Copy du'a">${I.copy}<span>Copy</span></button>
+    <button class="act" id="copyar" aria-label="Copy Arabic only">${I.arabic}<span>Arabic</span></button>
+    <button class="act" id="shareb" aria-label="Share">${I.share}<span>Share</span></button>
+    <button class="next" data-go="#/d/${nxt.id}">Next ${I.next}</button>
+   </div></div></div>`;
+}
+function vFav(){const list=[...favs].map(id=>byId[id]).filter(Boolean);
+  return `<div class="view">${bar('Favourites')}${list.length?`<div class="list" style="margin-top:8px">${list.map(d=>itemHTML(d,true)).join('')}</div>`:`<div class="empty">${I.star}<b>No favourites yet</b>Tap <i>Save</i> on any du'a to keep it here for quick access.</div>`}</div>`}
+function vSettings(){const t=settings.theme;
+  return `<div class="view">${bar('Settings')}<div class="card">
+   <div class="row"><label for="ar">Arabic size<small>${settings.ar}px</small></label><input id="ar" type="range" min="22" max="48" value="${settings.ar}"></div>
+   <div class="preview" lang="ar" dir="rtl">رَبِّ زِدْنِي عِلْمًا</div>
+   <div class="row"><label for="tx">Translation size<small>${settings.tx}px</small></label><input id="tx" type="range" min="14" max="22" value="${settings.tx}"></div>
+   <div class="row"><label>Show transliteration<small>Latin reading guide</small></label><button class="switch" id="tl" role="switch" aria-checked="${settings.translit}" aria-label="Show transliteration"></button></div>
+   <div class="row"><label>Theme</label><div class="seg" role="group">${['auto','light','dark'].map(x=>`<button data-theme-opt="${x}" aria-pressed="${t===x}">${x[0].toUpperCase()+x.slice(1)}</button>`).join('')}</div></div>
+   <div class="row"><label>Clear recently viewed<small>${recent.length} items</small></label><button class="chip" id="clr">Clear</button></div>
+  </div><p class="foot">Settings and bookmarks are stored only on this device. No account, no tracking.</p></div>`}
+function vAbout(){const n=k=>byCat(k).length;
+  return `<div class="view">${bar('About')}<div class="card about">
+   <h3>Nur Du'a <span style="font-family:var(--f-ar)">نور الدعاء</span></h3>
+   <p>A pocket app for ease of access and daily asking Allah for help. Open it, find the moment you're in, and make du'a — no login, no setup, works offline.</p>
+   <div class="stat"><div><b>${DUAS.length}</b><span>du'as</span></div><div><b>5</b><span>categories</span></div><div><b>v${APP.version}</b><span>version</span></div></div>
+   ${CATS.map(c=>`<div class="row"><label>${esc(c.name)}<small>${esc(c.desc)}</small></label><b>${n(c.k)}</b></div>`).join('')}
+   <h3 style="margin-top:18px">How the content was checked</h3>
+   <p>Every Qur'anic passage was compared letter-by-letter (with vowels) against the Tanzil Mushaf text. Hadith-based du'as were compared against the Arabic texts of Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa'i, Ibn Majah and Malik, and hadith grades were reviewed. Where scholars differ on authenticity, the source line says so.</p>
+   <p style="color:var(--muted);font-size:14px">Transliterations and translations are simplified guides. For deeper study, please refer to a qualified teacher and the original collections such as Hisn al-Muslim.</p>
+  </div><p class="credit">Version ${APP.version} · Done by <b>${APP.author}</b><br>اللَّهُمَّ تَقَبَّلْ مِنَّا</p></div>`}
+function vNotFound(){return `<div class="view">${bar('Not found')}<div class="empty">${I.info}<b>Page not found</b>That du'a or page doesn't exist. <br><br><button class="chip" data-go="#/">Go home</button></div></div>`}
+
+/* ---------- router ---------- */
+const catState={};
+function route(){
+  const app=$('#app');const h=location.hash.replace(/^#/,'')||'/';const [path,qs]=h.split('?');const parts=path.split('/').filter(Boolean);
+  let html;
+  try{
+   if(!DUAS.length) html=`<div class="view"><div class="empty">${I.info}<b>Content could not load</b>Please refresh the page.</div></div>`;
+   else if(!parts.length) html=vHome();
+   else if(parts[0]==='c') html=vCat(parts[1],catState[parts[1]]=catState[parts[1]]||{});
+   else if(parts[0]==='d') html=vDetail(parts[1]);
+   else if(parts[0]==='fav') html=vFav();
+   else if(parts[0]==='settings') html=vSettings();
+   else if(parts[0]==='about') html=vAbout();
+   else if(parts[0]==='search') html=vSearch(decodeURIComponent((qs||'').replace(/^q=/,'')));
+   else html=vNotFound();
+  }catch(e){console.error(e);html=`<div class="view"><div class="empty">${I.info}<b>Something went wrong</b><button class="chip" data-go="#/">Go home</button></div></div>`}
+  app.innerHTML=html;window.scrollTo(0,0);
+  document.title=parts[0]==='d'&&byId[parts[1]]?byId[parts[1]].title+" · Nur Du'a":"Nur Du'a";
+  bind(parts,qs);
+}
+function bind(parts,qs){
+  const q=$('#q');if(q)q.addEventListener('keydown',e=>{if(e.key==='Enter'&&q.value.trim())go('#/search?q='+encodeURIComponent(q.value.trim()))});
+  if(q)q.addEventListener('input',()=>{if(q.value.trim().length>=2){clearTimeout(bind._t);bind._t=setTimeout(()=>go('#/search?q='+encodeURIComponent(q.value.trim())),600)}});
+  const r=$('#rand');if(r)r.onclick=()=>go('#/d/'+DUAS[Math.floor(Math.random()*DUAS.length)].id);
+  if(parts[0]==='c'){const k=parts[1];const st=catState[k];renderCatList(k,st);
+    const cq=$('#cq');if(cq)cq.oninput=()=>{st.q=cq.value;renderCatList(k,st)};
+    document.querySelectorAll('[data-tag]').forEach(b=>b.onclick=()=>{st.tag=b.dataset.tag;document.querySelectorAll('[data-tag]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderCatList(k,st)});}
+  if(parts[0]==='search'){const sq=$('#sq');const val=decodeURIComponent((qs||'').replace(/^q=/,''));renderSearch(val);
+    if(sq){sq.focus();sq.setSelectionRange(sq.value.length,sq.value.length);sq.oninput=()=>{renderSearch(sq.value);history.replaceState(null,'','#/search?q='+encodeURIComponent(sq.value))}}
+    document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{sq.value=b.dataset.q;sq.oninput()});}
+  if(parts[0]==='d'){const d=byId[parts[1]];if(!d)return;
+    const full=`${d.title}\n\n${d.ar}\n\n${d.tr}\n\n"${d.en}"\n\n— ${d.src}\n\nvia Nur Du'a`;
+    $('#favb').onclick=e=>{const b=e.currentTarget;if(favs.has(d.id)){favs.delete(d.id);toast('Removed from favourites')}else{favs.add(d.id);toast('Saved to favourites')}store.set('favs',[...favs]);b.setAttribute('aria-pressed',favs.has(d.id));b.firstElementChild.outerHTML=favs.has(d.id)?I.starf:I.star};
+    $('#copyb').onclick=()=>copy(full,"Du'a copied");
+    $('#copyar').onclick=()=>copy(d.ar,'Arabic copied');
+    $('#shareb').onclick=async()=>{if(navigator.share){try{await navigator.share({title:d.title,text:full});return}catch(e){if(e&&e.name==='AbortError')return}}copy(full,'Copied — ready to share')};}
+  if(parts[0]==='settings'){
+    const ar=$('#ar'),tx=$('#tx');ar.oninput=()=>{settings.ar=+ar.value;ar.previousElementSibling.querySelector('small').textContent=ar.value+'px';saveSettings()};
+    tx.oninput=()=>{settings.tx=+tx.value;tx.previousElementSibling.querySelector('small').textContent=tx.value+'px';saveSettings()};
+    $('#tl').onclick=e=>{settings.translit=!settings.translit;e.currentTarget.setAttribute('aria-checked',settings.translit);saveSettings()};
+    document.querySelectorAll('[data-theme-opt]').forEach(b=>b.onclick=()=>{settings.theme=b.dataset.themeOpt;document.querySelectorAll('[data-theme-opt]').forEach(x=>x.setAttribute('aria-pressed',x===b));saveSettings()});
+    $('#clr').onclick=()=>{recent=[];store.set('recent',recent);toast('Cleared');route()};}
+}
+async function copy(text,msg){try{await navigator.clipboard.writeText(text);toast(msg)}catch(e){const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');toast(msg)}catch(_){toast('Copy not available')}t.remove()}}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
+  if(e.target.closest('[data-back]')){if(navStack.length>1)history.back();else go('#/')}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('[role=button][data-go]'))go(e.target.dataset.go)});
+const navStack=[location.hash||'#/'];window.addEventListener('hashchange',()=>{const h=location.hash||'#/';if(navStack.length>1&&navStack[navStack.length-2]===h)navStack.pop();else if(navStack[navStack.length-1]!==h)navStack.push(h);route()});
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',applySettings);
+applySettings();route();
+if('serviceWorker' in navigator && location.protocol==='https:' && !/claudeusercontent|claude\.ai/.test(location.host)){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+})();
+</script>
+</body>
+</html>

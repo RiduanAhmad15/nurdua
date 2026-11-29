@@ -1,0 +1,11 @@
+{
+  "name": "Nur Du'a",
+  "short_name": "Nur Du'a",
+  "description": "A pocket app for ease of access and daily asking Allah for help. v1.0 by MohdRiduan.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#123f45",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

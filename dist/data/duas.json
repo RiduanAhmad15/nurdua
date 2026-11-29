@@ -1,0 +1,4251 @@
+[
+ {
+  "id": "daily-001",
+  "cat": "daily",
+  "sub": "Waking Up",
+  "tags": [
+   "Morning",
+   "Gratitude"
+  ],
+  "title": "Upon waking up",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+  "tr": "Alḥamdu lillāhil-ladhī aḥyānā ba'da mā amātanā wa ilayhin-nushūr",
+  "en": "All praise is for Allah who gave us life after having taken it from us, and unto Him is the resurrection.",
+  "ex": "Said as soon as you wake. Sleep is likened to a small death, so we thank Allah for returning our soul.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6312"
+ },
+ {
+  "id": "daily-002",
+  "cat": "daily",
+  "sub": "Waking Up",
+  "tags": [
+   "Morning",
+   "Gratitude",
+   "Health"
+  ],
+  "title": "Thanking Allah for health on waking",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لِي بِذِكْرِهِ",
+  "tr": "Alḥamdu lillāhil-ladhī 'āfānī fī jasadī, wa radda 'alayya rūḥī, wa adhina lī bidhikrih",
+  "en": "All praise is for Allah who restored my body to health, returned my soul to me and permitted me to remember Him.",
+  "ex": "A short morning thanksgiving for health, life and the ability to remember Allah.",
+  "src": "Jāmi' at-Tirmidhī 3401 (ḥasan)"
+ },
+ {
+  "id": "daily-003",
+  "cat": "daily",
+  "sub": "Waking Up",
+  "tags": [
+   "Forgiveness",
+   "Sleep"
+  ],
+  "title": "Waking up during the night",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، رَبِّ اغْفِرْ لِي",
+  "tr": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamd, wa huwa 'alā kulli shay'in qadīr. Subḥānallāh, walḥamdu lillāh, wa lā ilāha illallāh, wallāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Rabbighfir lī",
+  "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and His is the praise, and He is over all things capable. Glory be to Allah, praise be to Allah, none is worthy of worship but Allah, Allah is the Greatest, and there is no might nor power except with Allah. My Lord, forgive me.",
+  "ex": "Whoever wakes at night and says this, then asks forgiveness or makes du'a, will be answered; if he prays, his prayer is accepted.",
+  "src": "Ṣaḥīḥ al-Bukhārī 1154"
+ },
+ {
+  "id": "daily-004",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Evening"
+  ],
+  "title": "Before sleeping",
+  "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  "tr": "Bismika Allāhumma amūtu wa aḥyā",
+  "en": "In Your name, O Allah, I die and I live.",
+  "ex": "Said when lying down to sleep, entrusting your life to Allah.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6324"
+ },
+ {
+  "id": "daily-005",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Protection"
+  ],
+  "title": "Lying down on the bed",
+  "ar": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+  "tr": "Bismika Rabbī waḍa'tu janbī, wa bika arfa'uh, fa in amsakta nafsī farḥamhā, wa in arsaltahā faḥfaẓhā bimā taḥfaẓu bihi 'ibādakaṣ-ṣāliḥīn",
+  "en": "In Your name, my Lord, I lay down my side and by You I raise it. If You take my soul, have mercy on it; and if You release it, protect it as You protect Your righteous servants.",
+  "ex": "The Prophet ﷺ taught to dust the bed three times and then say this.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6320; Ṣaḥīḥ Muslim 2714"
+ },
+ {
+  "id": "daily-006",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Protection"
+  ],
+  "title": "Protection from punishment before sleep",
+  "ar": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+  "tr": "Allāhumma qinī 'adhābaka yawma tab'athu 'ibādak",
+  "en": "O Allah, protect me from Your punishment on the Day You resurrect Your servants.",
+  "ex": "The Prophet ﷺ would place his right hand under his cheek and say this three times.",
+  "src": "Sunan Abī Dāwūd 5045 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-007",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Guidance"
+  ],
+  "title": "Entrusting yourself to Allah at night",
+  "ar": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+  "tr": "Allāhumma aslamtu nafsī ilayk, wa fawwaḍtu amrī ilayk, wa wajjahtu wajhī ilayk, wa alja'tu ẓahrī ilayk, raghbatan wa rahbatan ilayk, lā malja'a wa lā manjā minka illā ilayk, āmantu bikitābikal-ladhī anzalt, wa binabiyyikal-ladhī arsalt",
+  "en": "O Allah, I submit myself to You, entrust my affairs to You, turn my face to You and rely completely on You, out of hope and fear of You. There is no refuge and no escape from You except to You. I believe in Your Book which You revealed and in Your Prophet whom You sent.",
+  "ex": "Recite after wudu, lying on your right side; make it the last thing you say. Whoever dies that night dies upon the fitrah.",
+  "src": "Ṣaḥīḥ al-Bukhārī 247; Ṣaḥīḥ Muslim 2710"
+ },
+ {
+  "id": "daily-008",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Health"
+  ],
+  "title": "Asking for wellbeing before sleep",
+  "ar": "اللَّهُمَّ إِنَّكَ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+  "tr": "Allāhumma innaka khalaqta nafsī wa anta tawaffāhā, laka mamātuhā wa maḥyāhā, in aḥyaytahā faḥfaẓhā, wa in amattahā faghfir lahā. Allāhumma innī as'alukal-'āfiyah",
+  "en": "O Allah, You created my soul and You take it back. Its death and its life belong to You. If You keep it alive, protect it; and if You cause it to die, forgive it. O Allah, I ask You for well-being.",
+  "ex": "Taught by the Prophet ﷺ for bedtime.",
+  "src": "Ṣaḥīḥ Muslim 2712"
+ },
+ {
+  "id": "daily-009",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep"
+  ],
+  "title": "Tasbih before sleep",
+  "ar": "سُبْحَانَ اللَّهِ (٣٣) — الْحَمْدُ لِلَّهِ (٣٣) — اللَّهُ أَكْبَرُ (٣٤)",
+  "tr": "Subḥānallāh (33) — Alḥamdu lillāh (33) — Allāhu akbar (34)",
+  "en": "Glory be to Allah (33 times), All praise is for Allah (33 times), Allah is the Greatest (34 times).",
+  "ex": "The Prophet ﷺ taught this to Fatimah and Ali as better for them than a servant.",
+  "src": "Ṣaḥīḥ al-Bukhārī 3705; Ṣaḥīḥ Muslim 2727"
+ },
+ {
+  "id": "daily-010",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Provision"
+  ],
+  "title": "Comprehensive bedtime du'a",
+  "ar": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَرَبَّ الْأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ، وَأَغْنِنَا مِنَ الْفَقْرِ",
+  "tr": "Allāhumma Rabbas-samāwāti wa Rabbal-arḍi wa Rabbal-'arshil-'aẓīm, Rabbanā wa Rabba kulli shay', fāliqal-ḥabbi wan-nawā, wa munzilat-Tawrāti wal-Injīli wal-Furqān, a'ūdhu bika min sharri kulli shay'in anta ākhidhun bināṣiyatih. Allāhumma antal-awwalu falaysa qablaka shay', wa antal-ākhiru falaysa ba'daka shay', wa antaẓ-ẓāhiru falaysa fawqaka shay', wa antal-bāṭinu falaysa dūnaka shay', iqḍi 'annad-dayna wa aghninā minal-faqr",
+  "en": "O Allah, Lord of the heavens, the earth and the Mighty Throne, our Lord and Lord of all things, Splitter of the seed and the date-stone, Revealer of the Torah, the Injil and the Furqan: I seek refuge in You from the evil of everything whose forelock You hold. You are the First, nothing is before You; the Last, nothing is after You; the Most High, nothing is above You; the Most Near, nothing is beyond You. Settle our debt and free us from poverty.",
+  "ex": "Said lying on the right side at bedtime — a powerful du'a for relief from debt.",
+  "src": "Ṣaḥīḥ Muslim 2713"
+ },
+ {
+  "id": "daily-011",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Protection"
+  ],
+  "title": "After a bad dream",
+  "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "tr": "A'ūdhu billāhi minash-shayṭānir-rajīm",
+  "en": "I seek refuge in Allah from Satan, the accursed.",
+  "ex": "Spit lightly to the left three times, seek refuge in Allah three times, turn onto the other side, and do not tell anyone about the dream.",
+  "src": "Ṣaḥīḥ Muslim 2261, 2262"
+ },
+ {
+  "id": "daily-012",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep",
+   "Protection",
+   "Anxiety"
+  ],
+  "title": "Waking frightened at night",
+  "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ",
+  "tr": "A'ūdhu bikalimātillāhit-tāmmati min ghaḍabihi wa 'iqābihi wa sharri 'ibādih, wa min hamazātish-shayāṭīni wa an yaḥḍurūn",
+  "en": "I seek refuge in the perfect words of Allah from His anger and His punishment, from the evil of His servants, and from the whispers of the devils and their presence.",
+  "ex": "Taught by the Prophet ﷺ for fear or alarm during sleep.",
+  "src": "Jāmi' at-Tirmidhī 3528 (ḥasan per al-Albānī); Sunan Abī Dāwūd 3893"
+ },
+ {
+  "id": "daily-013",
+  "cat": "daily",
+  "sub": "Sleeping",
+  "tags": [
+   "Sleep"
+  ],
+  "title": "Turning over in bed at night",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ الْوَاحِدُ الْقَهَّارُ، رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا الْعَزِيزُ الْغَفَّارُ",
+  "tr": "Lā ilāha illallāhul-wāḥidul-qahhār, Rabbus-samāwāti wal-arḍi wa mā baynahumal-'azīzul-ghaffār",
+  "en": "None has the right to be worshipped but Allah, the One, the Irresistible, Lord of the heavens and the earth and all between them, the Almighty, the Ever-Forgiving.",
+  "ex": "The Prophet ﷺ would say this when turning over in bed at night.",
+  "src": "al-Ḥākim 1/540; an-Nasā'ī, 'Amal al-Yawm wal-Laylah (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-014",
+  "cat": "daily",
+  "sub": "Dressing",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "Getting dressed",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+  "tr": "Alḥamdu lillāhil-ladhī kasānī hādhath-thawba wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah",
+  "en": "All praise is for Allah who clothed me with this garment and provided it for me, with no power or might from myself.",
+  "ex": "Whoever says this when dressing, his previous minor sins are forgiven.",
+  "src": "Sunan Abī Dāwūd 4023 (ḥasan)"
+ },
+ {
+  "id": "daily-015",
+  "cat": "daily",
+  "sub": "Dressing",
+  "tags": [
+   "Gratitude",
+   "Protection"
+  ],
+  "title": "Wearing new clothes",
+  "ar": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+  "tr": "Allāhumma lakal-ḥamdu anta kasawtanīh, as'aluka min khayrihi wa khayri mā ṣuni'a lah, wa a'ūdhu bika min sharrihi wa sharri mā ṣuni'a lah",
+  "en": "O Allah, to You belongs all praise; You have clothed me with it. I ask You for its good and the good for which it was made, and I seek refuge in You from its evil and the evil for which it was made.",
+  "ex": "For a new garment, shoes or anything newly worn.",
+  "src": "Sunan Abī Dāwūd 4020; Jāmi' at-Tirmidhī 1767 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-016",
+  "cat": "daily",
+  "sub": "Dressing",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Undressing",
+  "ar": "بِسْمِ اللَّهِ",
+  "tr": "Bismillāh",
+  "en": "In the name of Allah.",
+  "ex": "Saying Bismillah when undressing is a screen between the jinn and one's 'awrah.",
+  "src": "Jāmi' at-Tirmidhī 606 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-017",
+  "cat": "daily",
+  "sub": "Dressing",
+  "tags": [
+   "Family"
+  ],
+  "title": "To someone wearing new clothes",
+  "ar": "الْبَسْ جَدِيدًا، وَعِشْ حَمِيدًا، وَمُتْ شَهِيدًا",
+  "tr": "Ilbas jadīdan, wa 'ish ḥamīdan, wa mut shahīdā",
+  "en": "Wear new, live praiseworthy, and die a martyr.",
+  "ex": "The Prophet ﷺ said this to Umar when he saw him in a new garment.",
+  "src": "Sunan Ibn Mājah 3558 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-018",
+  "cat": "daily",
+  "sub": "Bathroom",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Entering the toilet",
+  "ar": "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+  "tr": "Bismillāh. Allāhumma innī a'ūdhu bika minal-khubuthi wal-khabā'ith",
+  "en": "In the name of Allah. O Allah, I seek refuge in You from the male and female evil ones.",
+  "ex": "Said before entering the toilet, stepping in with the left foot.",
+  "src": "Ṣaḥīḥ al-Bukhārī 142; Ṣaḥīḥ Muslim 375"
+ },
+ {
+  "id": "daily-019",
+  "cat": "daily",
+  "sub": "Bathroom",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Leaving the toilet",
+  "ar": "غُفْرَانَكَ",
+  "tr": "Ghufrānak",
+  "en": "I seek Your forgiveness.",
+  "ex": "Said when leaving, stepping out with the right foot.",
+  "src": "Sunan Abī Dāwūd 30; Jāmi' at-Tirmidhī 7 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-020",
+  "cat": "daily",
+  "sub": "Wudu",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "Before wudu",
+  "ar": "بِسْمِ اللَّهِ",
+  "tr": "Bismillāh",
+  "en": "In the name of Allah.",
+  "ex": "Begin ablution with the name of Allah.",
+  "src": "Sunan Abī Dāwūd 101; Sunan Ibn Mājah 399 (ḥasan)"
+ },
+ {
+  "id": "daily-021",
+  "cat": "daily",
+  "sub": "Wudu",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "After completing wudu",
+  "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+  "tr": "Ashhadu an lā ilāha illallāhu waḥdahu lā sharīka lah, wa ashhadu anna Muḥammadan 'abduhu wa rasūluh",
+  "en": "I bear witness that none has the right to be worshipped but Allah alone, without partner, and I bear witness that Muhammad is His servant and Messenger.",
+  "ex": "Whoever says this after a complete wudu, the eight gates of Paradise are opened for him.",
+  "src": "Ṣaḥīḥ Muslim 234"
+ },
+ {
+  "id": "daily-022",
+  "cat": "daily",
+  "sub": "Wudu",
+  "tags": [
+   "Prayer",
+   "Forgiveness"
+  ],
+  "title": "Asking for purity after wudu",
+  "ar": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ، وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+  "tr": "Allāhummaj'alnī minat-tawwābīn, waj'alnī minal-mutaṭahhirīn",
+  "en": "O Allah, make me among those who repent and make me among those who purify themselves.",
+  "ex": "An addition to the testimony after wudu.",
+  "src": "Jāmi' at-Tirmidhī 55 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-023",
+  "cat": "daily",
+  "sub": "Home",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Leaving the home",
+  "ar": "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "tr": "Bismillāh, tawakkaltu 'alallāh, wa lā ḥawla wa lā quwwata illā billāh",
+  "en": "In the name of Allah, I place my trust in Allah, and there is no might nor power except with Allah.",
+  "ex": "It is said to the one who says this: you are guided, sufficed and protected — and Satan moves away from him.",
+  "src": "Sunan Abī Dāwūd 5095; Jāmi' at-Tirmidhī 3426 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-024",
+  "cat": "daily",
+  "sub": "Home",
+  "tags": [
+   "Protection",
+   "Guidance"
+  ],
+  "title": "Leaving home — protection from going astray",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ، أَوْ أَزِلَّ أَوْ أُزَلَّ، أَوْ أَظْلِمَ أَوْ أُظْلَمَ، أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ",
+  "tr": "Allāhumma innī a'ūdhu bika an aḍilla aw uḍall, aw azilla aw uzall, aw aẓlima aw uẓlam, aw ajhala aw yujhala 'alayy",
+  "en": "O Allah, I seek refuge in You lest I go astray or be led astray, slip or be made to slip, wrong others or be wronged, behave foolishly or be treated foolishly.",
+  "ex": "The Prophet ﷺ never left his house without raising his gaze to the sky and saying this.",
+  "src": "Sunan Abī Dāwūd 5094 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-025",
+  "cat": "daily",
+  "sub": "Home",
+  "tags": [
+   "Family",
+   "Protection"
+  ],
+  "title": "Entering the home",
+  "ar": "بِسْمِ اللَّهِ",
+  "tr": "Bismillāh",
+  "en": "In the name of Allah.",
+  "ex": "Mention Allah on entering your home and at meals — Satan then says to his companions: no place to stay and no dinner tonight. Then greet your family with salam. (The longer wording 'Bismillāhi walajnā…' is in Abū Dāwūd 5096, graded weak by al-Albānī.)",
+  "src": "Ṣaḥīḥ Muslim 2018"
+ },
+ {
+  "id": "daily-026",
+  "cat": "daily",
+  "sub": "Home",
+  "tags": [
+   "Family"
+  ],
+  "title": "Entering an empty house",
+  "ar": "السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+  "tr": "As-salāmu 'alaynā wa 'alā 'ibādillāhiṣ-ṣāliḥīn",
+  "en": "Peace be upon us and upon the righteous servants of Allah.",
+  "ex": "Reported from Ibn Umar (a Companion) when entering a house with no one inside.",
+  "src": "al-Adab al-Mufrad 1055 (athar, ḥasan)"
+ },
+ {
+  "id": "daily-027",
+  "cat": "daily",
+  "sub": "Mosque",
+  "tags": [
+   "Prayer",
+   "Guidance"
+  ],
+  "title": "Walking to the mosque (Du'a of Light)",
+  "ar": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ أَمَامِي نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا",
+  "tr": "Allāhummaj'al fī qalbī nūrā, wa fī lisānī nūrā, wa fī sam'ī nūrā, wa fī baṣarī nūrā, wa min fawqī nūrā, wa min taḥtī nūrā, wa 'an yamīnī nūrā, wa 'an shimālī nūrā, wa min amāmī nūrā, wa min khalfī nūrā, waj'al lī nūrā",
+  "en": "O Allah, place light in my heart, light on my tongue, light in my hearing, light in my sight, light above me, light below me, light on my right, light on my left, light before me, light behind me, and grant me light.",
+  "ex": "The du'a of light (nur), said on the way to prayer — the heart of this app's name.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6316; Ṣaḥīḥ Muslim 763"
+ },
+ {
+  "id": "daily-028",
+  "cat": "daily",
+  "sub": "Mosque",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "Entering the mosque",
+  "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+  "tr": "Allāhummaftaḥ lī abwāba raḥmatik",
+  "en": "O Allah, open for me the gates of Your mercy.",
+  "ex": "Enter with the right foot, send salawat on the Prophet ﷺ, then say this.",
+  "src": "Ṣaḥīḥ Muslim 713"
+ },
+ {
+  "id": "daily-029",
+  "cat": "daily",
+  "sub": "Mosque",
+  "tags": [
+   "Prayer",
+   "Protection"
+  ],
+  "title": "Seeking refuge on entering the mosque",
+  "ar": "أَعُوذُ بِاللَّهِ الْعَظِيمِ، وَبِوَجْهِهِ الْكَرِيمِ، وَسُلْطَانِهِ الْقَدِيمِ، مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "tr": "A'ūdhu billāhil-'aẓīm, wa biwajhihil-karīm, wa sulṭānihil-qadīm, minash-shayṭānir-rajīm",
+  "en": "I seek refuge in Allah the Supreme, in His Noble Face and His eternal authority, from Satan the accursed.",
+  "ex": "Satan says: he is protected from me for the rest of the day.",
+  "src": "Sunan Abī Dāwūd 466 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-030",
+  "cat": "daily",
+  "sub": "Mosque",
+  "tags": [
+   "Prayer",
+   "Provision"
+  ],
+  "title": "Leaving the mosque",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+  "tr": "Allāhumma innī as'aluka min faḍlik",
+  "en": "O Allah, I ask You of Your bounty.",
+  "ex": "Leave with the left foot, send salawat on the Prophet ﷺ, then say this.",
+  "src": "Ṣaḥīḥ Muslim 713"
+ },
+ {
+  "id": "daily-031",
+  "cat": "daily",
+  "sub": "Adhan",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "After the adhan",
+  "ar": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+  "tr": "Allāhumma Rabba hādhihid-da'watit-tāmmah, waṣ-ṣalātil-qā'imah, āti Muḥammadanil-wasīlata wal-faḍīlah, wab'ath-hu maqāman maḥmūdanil-ladhī wa'adtah",
+  "en": "O Allah, Lord of this perfect call and the prayer about to be established, grant Muhammad al-Wasilah and virtue, and raise him to the praised station You promised him.",
+  "ex": "Whoever says this after the adhan, the Prophet's ﷺ intercession becomes due for him on the Day of Resurrection.",
+  "src": "Ṣaḥīḥ al-Bukhārī 614"
+ },
+ {
+  "id": "daily-032",
+  "cat": "daily",
+  "sub": "Adhan",
+  "tags": [
+   "Prayer",
+   "Forgiveness"
+  ],
+  "title": "Testimony on hearing the adhan",
+  "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللَّهِ رَبًّا، وَبِمُحَمَّدٍ رَسُولًا، وَبِالْإِسْلَامِ دِينًا",
+  "tr": "Ashhadu an lā ilāha illallāhu waḥdahu lā sharīka lah, wa anna Muḥammadan 'abduhu wa rasūluh, raḍītu billāhi rabbā, wa bi Muḥammadin rasūlā, wa bil-islāmi dīnā",
+  "en": "I bear witness that none has the right to be worshipped but Allah alone, without partner, and that Muhammad is His servant and Messenger. I am pleased with Allah as Lord, Muhammad as Messenger and Islam as religion.",
+  "ex": "Whoever says this on hearing the muadhdhin, his sins are forgiven.",
+  "src": "Ṣaḥīḥ Muslim 386"
+ },
+ {
+  "id": "daily-033",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food"
+  ],
+  "title": "Before eating",
+  "ar": "بِسْمِ اللَّهِ",
+  "tr": "Bismillāh",
+  "en": "In the name of Allah.",
+  "ex": "Say Bismillah, eat with your right hand, and eat from what is nearest to you.",
+  "src": "Ṣaḥīḥ al-Bukhārī 5376; Ṣaḥīḥ Muslim 2022"
+ },
+ {
+  "id": "daily-034",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food"
+  ],
+  "title": "If you forgot Bismillah",
+  "ar": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+  "tr": "Bismillāhi awwalahu wa ākhirah",
+  "en": "In the name of Allah at its beginning and at its end.",
+  "ex": "Said when you remember part-way through the meal.",
+  "src": "Sunan Abī Dāwūd 3767; Jāmi' at-Tirmidhī 1858 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-035",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food",
+   "Gratitude"
+  ],
+  "title": "After eating",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا، وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+  "tr": "Alḥamdu lillāhil-ladhī aṭ'amanī hādhā, wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah",
+  "en": "All praise is for Allah who fed me this and provided it for me, with no power or might from myself.",
+  "ex": "Whoever says this after eating, his previous minor sins are forgiven.",
+  "src": "Jāmi' at-Tirmidhī 3458; Sunan Abī Dāwūd 4023 (ḥasan)"
+ },
+ {
+  "id": "daily-036",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food",
+   "Gratitude"
+  ],
+  "title": "Abundant praise after a meal",
+  "ar": "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا",
+  "tr": "Alḥamdu lillāhi ḥamdan kathīran ṭayyiban mubārakan fīh, ghayra makfiyyin wa lā muwadda'in wa lā mustaghnan 'anhu Rabbanā",
+  "en": "All praise is for Allah — abundant, pure, blessed praise; praise that is never enough, never abandoned and never dispensed with, our Lord.",
+  "ex": "The Prophet ﷺ said this when the meal was cleared away.",
+  "src": "Ṣaḥīḥ al-Bukhārī 5458"
+ },
+ {
+  "id": "daily-037",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food",
+   "Family"
+  ],
+  "title": "For the host after a meal",
+  "ar": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+  "tr": "Allāhumma bārik lahum fīmā razaqtahum, waghfir lahum warḥamhum",
+  "en": "O Allah, bless them in what You have provided them, forgive them and have mercy on them.",
+  "ex": "A guest's du'a for the family that hosted them.",
+  "src": "Ṣaḥīḥ Muslim 2042"
+ },
+ {
+  "id": "daily-038",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food"
+  ],
+  "title": "For one who gives you food or drink",
+  "ar": "اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَاسْقِ مَنْ سَقَانِي",
+  "tr": "Allāhumma aṭ'im man aṭ'amanī, wasqi man saqānī",
+  "en": "O Allah, feed the one who fed me and give drink to the one who gave me drink.",
+  "ex": "A simple du'a of gratitude for anyone who serves you.",
+  "src": "Ṣaḥīḥ Muslim 2055"
+ },
+ {
+  "id": "daily-039",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food",
+   "Gratitude"
+  ],
+  "title": "Breaking the fast",
+  "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+  "tr": "Dhahabaẓ-ẓama'u wabtallatil-'urūq, wa thabatal-ajru in shā' Allāh",
+  "en": "The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.",
+  "ex": "Said by the Prophet ﷺ at iftar.",
+  "src": "Sunan Abī Dāwūd 2357 (ḥasan)"
+ },
+ {
+  "id": "daily-040",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food"
+  ],
+  "title": "When drinking milk",
+  "ar": "اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَزِدْنَا مِنْهُ",
+  "tr": "Allāhumma bārik lanā fīhi wa zidnā minh",
+  "en": "O Allah, bless it for us and give us more of it.",
+  "ex": "Taught for milk, which suffices as both food and drink.",
+  "src": "Jāmi' at-Tirmidhī 3455 (ḥasan)"
+ },
+ {
+  "id": "daily-041",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food",
+   "Family"
+  ],
+  "title": "Du'a for hosts of iftar",
+  "ar": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+  "tr": "Afṭara 'indakumuṣ-ṣā'imūn, wa akala ṭa'āmakumul-abrār, wa ṣallat 'alaykumul-malā'ikah",
+  "en": "May fasting people break their fast with you, may the righteous eat your food, and may the angels pray for you.",
+  "ex": "The Prophet ﷺ said this to hosts after eating with them.",
+  "src": "Sunan Abī Dāwūd 3854 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-042",
+  "cat": "daily",
+  "sub": "Food & Drink",
+  "tags": [
+   "Food",
+   "Provision"
+  ],
+  "title": "Seeing the first fruits of the season",
+  "ar": "اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا، وَبَارِكْ لَنَا فِي مَدِينَتِنَا، وَبَارِكْ لَنَا فِي صَاعِنَا، وَبَارِكْ لَنَا فِي مُدِّنَا",
+  "tr": "Allāhumma bārik lanā fī thamarinā, wa bārik lanā fī madīnatinā, wa bārik lanā fī ṣā'inā, wa bārik lanā fī muddinā",
+  "en": "O Allah, bless us in our fruit, bless us in our city, and bless us in our measures (sa' and mudd).",
+  "ex": "Said when the first fruit of the season was brought to the Prophet ﷺ.",
+  "src": "Ṣaḥīḥ Muslim 1373"
+ },
+ {
+  "id": "daily-043",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Family"
+  ],
+  "title": "Sneezing and its reply",
+  "ar": "الْحَمْدُ لِلَّهِ — يَرْحَمُكَ اللَّهُ — يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+  "tr": "Alḥamdu lillāh — Yarḥamukallāh — Yahdīkumullāhu wa yuṣliḥu bālakum",
+  "en": "Sneezer: All praise is for Allah. Listener: May Allah have mercy on you. Sneezer: May Allah guide you and set your affairs right.",
+  "ex": "A three-part exchange the Prophet ﷺ taught for sneezing.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6224"
+ },
+ {
+  "id": "daily-044",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Family"
+  ],
+  "title": "Greeting with salam",
+  "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+  "tr": "As-salāmu 'alaykum wa raḥmatullāhi wa barakātuh",
+  "en": "Peace be upon you, and the mercy of Allah and His blessings.",
+  "ex": "The complete greeting earns thirty rewards.",
+  "src": "Sunan Abī Dāwūd 5195; Jāmi' at-Tirmidhī 2689 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-045",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "Thanking someone",
+  "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+  "tr": "Jazākallāhu khayrā",
+  "en": "May Allah reward you with good.",
+  "ex": "Whoever says this to one who did him a favour has praised him fully.",
+  "src": "Jāmi' at-Tirmidhī 2035 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-046",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Family"
+  ],
+  "title": "When told 'I love you for Allah's sake'",
+  "ar": "أَحَبَّكَ الَّذِي أَحْبَبْتَنِي لَهُ",
+  "tr": "Aḥabbakal-ladhī aḥbabtanī lah",
+  "en": "May the One for whose sake you love me, love you.",
+  "ex": "The reply to someone who expresses love for the sake of Allah.",
+  "src": "Sunan Abī Dāwūd 5125 (ḥasan)"
+ },
+ {
+  "id": "daily-047",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Closing a gathering (Kaffarat al-Majlis)",
+  "ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+  "tr": "Subḥānakallāhumma wa biḥamdik, ashhadu an lā ilāha illā ant, astaghfiruka wa atūbu ilayk",
+  "en": "Glory be to You, O Allah, and praise. I bear witness that none has the right to be worshipped but You. I seek Your forgiveness and repent to You.",
+  "ex": "Expiates whatever idle talk occurred in a sitting.",
+  "src": "Sunan Abī Dāwūd 4859; Jāmi' at-Tirmidhī 3433 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-048",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Protection",
+   "Anxiety"
+  ],
+  "title": "When angry",
+  "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "tr": "A'ūdhu billāhi minash-shayṭānir-rajīm",
+  "en": "I seek refuge in Allah from Satan, the accursed.",
+  "ex": "The Prophet ﷺ said that if an angry man said this, his anger would leave him.",
+  "src": "Ṣaḥīḥ al-Bukhārī 3282; Ṣaḥīḥ Muslim 2610"
+ },
+ {
+  "id": "daily-049",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Gratitude",
+   "Health"
+  ],
+  "title": "Seeing someone in difficulty",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلَاكَ بِهِ، وَفَضَّلَنِي عَلَى كَثِيرٍ مِمَّنْ خَلَقَ تَفْضِيلًا",
+  "tr": "Alḥamdu lillāhil-ladhī 'āfānī mimmabtalāka bih, wa faḍḍalanī 'alā kathīrin mimman khalaqa tafḍīlā",
+  "en": "All praise is for Allah who spared me what He tested you with and favoured me over much of His creation.",
+  "ex": "Said quietly — so as not to hurt the person — when you see someone afflicted.",
+  "src": "Jāmi' at-Tirmidhī 3432 (ḥasan)"
+ },
+ {
+  "id": "daily-050",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Provision",
+   "Family"
+  ],
+  "title": "To someone who lends or helps you",
+  "ar": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ",
+  "tr": "Bārakallāhu laka fī ahlika wa mālik",
+  "en": "May Allah bless you in your family and your wealth.",
+  "ex": "Said by the Prophet ﷺ when repaying a loan.",
+  "src": "Sunan an-Nasā'ī 4683; Sunan Ibn Mājah 2424 (ḥasan)"
+ },
+ {
+  "id": "daily-051",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "Hearing pleasing news",
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ",
+  "tr": "Alḥamdu lillāhil-ladhī bini'matihi tatimmuṣ-ṣāliḥāt",
+  "en": "All praise is for Allah, by whose favour good things are completed.",
+  "ex": "The Prophet ﷺ said this when something pleased him.",
+  "src": "Sunan Ibn Mājah 3803 (ḥasan)"
+ },
+ {
+  "id": "daily-052",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Protection",
+   "Character"
+  ],
+  "title": "When praised by others",
+  "ar": "اللَّهُمَّ لَا تُؤَاخِذْنِي بِمَا يَقُولُونَ، وَاغْفِرْ لِي مَا لَا يَعْلَمُونَ، وَاجْعَلْنِي خَيْرًا مِمَّا يَظُنُّونَ",
+  "tr": "Allāhumma lā tu'ākhidhnī bimā yaqūlūn, waghfir lī mā lā ya'lamūn, waj'alnī khayran mimmā yaẓunnūn",
+  "en": "O Allah, do not hold me accountable for what they say, forgive me for what they do not know, and make me better than they think.",
+  "ex": "Said by Abu Bakr when praised — a guard against pride.",
+  "src": "al-Adab al-Mufrad 761 (athar)"
+ },
+ {
+  "id": "daily-053",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Family"
+  ],
+  "title": "When someone smiles at you",
+  "ar": "أَضْحَكَ اللَّهُ سِنَّكَ",
+  "tr": "Aḍḥakallāhu sinnak",
+  "en": "May Allah keep you smiling.",
+  "ex": "Said by Umar to the Prophet ﷺ when he smiled.",
+  "src": "Ṣaḥīḥ al-Bukhārī 3294"
+ },
+ {
+  "id": "daily-054",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Provision"
+  ],
+  "title": "Entering the market",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamd, yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, biyadihil-khayr, wa huwa 'alā kulli shay'in qadīr",
+  "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise; He gives life and causes death, and He is Ever-Living and never dies; in His hand is all good, and He is over all things capable.",
+  "ex": "Said on entering a market or shopping place — where Allah is often forgotten.",
+  "src": "Jāmi' at-Tirmidhī 3428 (ḥasan)"
+ },
+ {
+  "id": "daily-055",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Protection",
+   "Gratitude"
+  ],
+  "title": "Seeing something you admire",
+  "ar": "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "tr": "Mā shā' Allāhu lā quwwata illā billāh",
+  "en": "What Allah wills [comes to pass]; there is no power except with Allah.",
+  "ex": "Said when admiring your own or another's blessings, as taught in Surah al-Kahf.",
+  "src": "Qur'an 18:39"
+ },
+ {
+  "id": "daily-056",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Character"
+  ],
+  "title": "Looking in the mirror",
+  "ar": "اللَّهُمَّ أَنْتَ حَسَّنْتَ خَلْقِي فَحَسِّنْ خُلُقِي",
+  "tr": "Allāhumma anta ḥassanta khalqī fa ḥassin khuluqī",
+  "en": "O Allah, You have made my outward form beautiful, so make my character beautiful.",
+  "ex": "A reminder that inner character matters more than appearance.",
+  "src": "Musnad Aḥmad 3823 (ṣaḥīḥ per al-Albānī)"
+ },
+ {
+  "id": "daily-057",
+  "cat": "daily",
+  "sub": "Social Life",
+  "tags": [
+   "Protection",
+   "Provision"
+  ],
+  "title": "Hearing a rooster, donkey or dog",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ — أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "tr": "Allāhumma innī as'aluka min faḍlik — A'ūdhu billāhi minash-shayṭānir-rajīm",
+  "en": "Rooster crowing: O Allah, I ask You of Your bounty. Donkey braying or dogs barking at night: I seek refuge in Allah from Satan, the accursed.",
+  "ex": "The rooster sees an angel; the donkey sees a devil.",
+  "src": "Ṣaḥīḥ al-Bukhārī 3303; Ṣaḥīḥ Muslim 2729"
+ },
+ {
+  "id": "daily-058",
+  "cat": "daily",
+  "sub": "Transport",
+  "tags": [
+   "Travel",
+   "Gratitude"
+  ],
+  "title": "Riding a vehicle",
+  "ar": "بِسْمِ اللَّهِ، الْحَمْدُ لِلَّهِ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+  "tr": "Bismillāh, alḥamdu lillāh, subḥānal-ladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn, wa innā ilā Rabbinā lamunqalibūn",
+  "en": "In the name of Allah, all praise is for Allah. Glory be to the One who has subjected this to us, for we could never have done it ourselves, and to our Lord we shall surely return.",
+  "ex": "For your car, bus, train or any ride — the daily commute included.",
+  "src": "Sunan Abī Dāwūd 2602; Jāmi' at-Tirmidhī 3446 (ṣaḥīḥ); Qur'an 43:13–14"
+ },
+ {
+  "id": "daily-059",
+  "cat": "daily",
+  "sub": "Study & Work",
+  "tags": [
+   "Knowledge"
+  ],
+  "title": "Seeking beneficial knowledge",
+  "ar": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي، وَعَلِّمْنِي مَا يَنْفَعُنِي، وَزِدْنِي عِلْمًا",
+  "tr": "Allāhummanfa'nī bimā 'allamtanī, wa 'allimnī mā yanfa'unī, wa zidnī 'ilmā",
+  "en": "O Allah, benefit me with what You have taught me, teach me what will benefit me, and increase me in knowledge.",
+  "ex": "Perfect before study, class or reading.",
+  "src": "Jāmi' at-Tirmidhī 3599; Sunan Ibn Mājah 251 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-060",
+  "cat": "daily",
+  "sub": "Study & Work",
+  "tags": [
+   "Knowledge",
+   "Protection"
+  ],
+  "title": "Before reciting the Qur'an",
+  "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "tr": "A'ūdhu billāhi minash-shayṭānir-rajīm",
+  "en": "I seek refuge in Allah from Satan, the accursed.",
+  "ex": "Allah commands seeking refuge before reciting the Qur'an.",
+  "src": "Qur'an 16:98"
+ },
+ {
+  "id": "daily-061",
+  "cat": "daily",
+  "sub": "Study & Work",
+  "tags": [
+   "Knowledge",
+   "Hardship"
+  ],
+  "title": "When a task feels difficult",
+  "ar": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+  "tr": "Allāhumma lā sahla illā mā ja'altahu sahlā, wa anta taj'alul-ḥazna idhā shi'ta sahlā",
+  "en": "O Allah, nothing is easy except what You make easy, and You make the difficult easy if You will.",
+  "ex": "Before an exam, a hard meeting or any task that feels heavy.",
+  "src": "Ṣaḥīḥ Ibn Ḥibbān 974; Ibn as-Sunnī 351 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-062",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning"
+  ],
+  "title": "Morning: the dominion belongs to Allah",
+  "ar": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+  "tr": "Aṣbaḥnā wa aṣbaḥal-mulku lillāh, walḥamdu lillāh, lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa huwa 'alā kulli shay'in qadīr. Rabbi as'aluka khayra mā fī hādhal-yawmi wa khayra mā ba'dah, wa a'ūdhu bika min sharri mā fī hādhal-yawmi wa sharri mā ba'dah. Rabbi a'ūdhu bika minal-kasali wa sū'il-kibar. Rabbi a'ūdhu bika min 'adhābin fin-nāri wa 'adhābin fil-qabr",
+  "en": "We have reached the morning and the dominion belongs to Allah; all praise is for Allah. None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He is over all things capable. My Lord, I ask You for the good of this day and what follows it, and seek refuge in You from the evil of this day and what follows it. My Lord, I seek refuge in You from laziness and the misery of old age, and from punishment in the Fire and in the grave.",
+  "ex": "Recited each morning after Fajr.",
+  "src": "Ṣaḥīḥ Muslim 2723"
+ },
+ {
+  "id": "daily-063",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Evening"
+  ],
+  "title": "Evening: the dominion belongs to Allah",
+  "ar": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+  "tr": "Amsaynā wa amsal-mulku lillāh, walḥamdu lillāh, lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa huwa 'alā kulli shay'in qadīr. Rabbi as'aluka khayra mā fī hādhihil-laylati wa khayra mā ba'dahā, wa a'ūdhu bika min sharri mā fī hādhihil-laylati wa sharri mā ba'dahā. Rabbi a'ūdhu bika minal-kasali wa sū'il-kibar. Rabbi a'ūdhu bika min 'adhābin fin-nāri wa 'adhābin fil-qabr",
+  "en": "We have reached the evening and the dominion belongs to Allah... My Lord, I ask You for the good of this night and what follows it, and seek refuge in You from the evil of this night and what follows it; from laziness and the misery of old age; and from punishment in the Fire and in the grave.",
+  "ex": "The evening version, recited after 'Asr or Maghrib.",
+  "src": "Ṣaḥīḥ Muslim 2723"
+ },
+ {
+  "id": "daily-064",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning"
+  ],
+  "title": "Morning: by You we live and die",
+  "ar": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+  "tr": "Allāhumma bika aṣbaḥnā, wa bika amsaynā, wa bika naḥyā, wa bika namūtu, wa ilaykan-nushūr",
+  "en": "O Allah, by You we enter the morning and by You we enter the evening, by You we live and by You we die, and to You is the resurrection.",
+  "ex": "Morning remembrance.",
+  "src": "Jāmi' at-Tirmidhī 3391; Sunan Abī Dāwūd 5068 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-065",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Evening"
+  ],
+  "title": "Evening: by You we live and die",
+  "ar": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
+  "tr": "Allāhumma bika amsaynā, wa bika aṣbaḥnā, wa bika naḥyā, wa bika namūtu, wa ilaykal-maṣīr",
+  "en": "O Allah, by You we enter the evening and by You we enter the morning, by You we live and by You we die, and to You is the final return.",
+  "ex": "Evening remembrance.",
+  "src": "Jāmi' at-Tirmidhī 3391 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-066",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Evening",
+   "Health"
+  ],
+  "title": "Wellbeing in body, hearing and sight",
+  "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
+  "tr": "Allāhumma 'āfinī fī badanī, Allāhumma 'āfinī fī sam'ī, Allāhumma 'āfinī fī baṣarī, lā ilāha illā ant. Allāhumma innī a'ūdhu bika minal-kufri wal-faqr, wa a'ūdhu bika min 'adhābil-qabr, lā ilāha illā ant",
+  "en": "O Allah, grant me wellbeing in my body, my hearing and my sight; none has the right to be worshipped but You. O Allah, I seek refuge in You from disbelief and poverty, and from the punishment of the grave; none has the right to be worshipped but You.",
+  "ex": "Recited three times morning and evening.",
+  "src": "Sunan Abī Dāwūd 5090 (ḥasan)"
+ },
+ {
+  "id": "daily-067",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Evening",
+   "Protection"
+  ],
+  "title": "Pardon and complete protection",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+  "tr": "Allāhumma innī as'alukal-'afwa wal-'āfiyata fid-dunyā wal-ākhirah. Allāhumma innī as'alukal-'afwa wal-'āfiyata fī dīnī wa dunyāya wa ahlī wa mālī. Allāhummastur 'awrātī wa āmin raw'ātī. Allāhummaḥfaẓnī min bayni yadayya wa min khalfī wa 'an yamīnī wa 'an shimālī wa min fawqī, wa a'ūdhu bi'aẓamatika an ughtāla min taḥtī",
+  "en": "O Allah, I ask You for pardon and wellbeing in this world and the Hereafter; in my religion, my worldly life, my family and my wealth. O Allah, conceal my faults and calm my fears. Protect me from in front, behind, my right, my left and above me, and I seek refuge in Your greatness from being struck from beneath me.",
+  "ex": "The Prophet ﷺ never left saying this morning and evening.",
+  "src": "Sunan Abī Dāwūd 5074; Sunan Ibn Mājah 3871 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-068",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Evening",
+   "Protection"
+  ],
+  "title": "Knower of the unseen and the seen",
+  "ar": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+  "tr": "Allāhumma 'ālimal-ghaybi wash-shahādah, fāṭiras-samāwāti wal-arḍ, Rabba kulli shay'in wa malīkah, ashhadu an lā ilāha illā ant, a'ūdhu bika min sharri nafsī, wa min sharrish-shayṭāni wa shirkih, wa an aqtarifa 'alā nafsī sū'an aw ajurrahu ilā muslim",
+  "en": "O Allah, Knower of the unseen and the seen, Originator of the heavens and the earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped but You. I seek refuge in You from the evil of my soul, from the evil of Satan and his call to shirk, and from bringing evil upon myself or upon any Muslim.",
+  "ex": "Taught to Abu Bakr for morning, evening and bedtime.",
+  "src": "Jāmi' at-Tirmidhī 3392; Sunan Abī Dāwūd 5067 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-069",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Evening",
+   "Protection"
+  ],
+  "title": "Nothing harms with His name",
+  "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "tr": "Bismillāhil-ladhī lā yaḍurru ma'asmihi shay'un fil-arḍi wa lā fis-samā', wa huwas-samī'ul-'alīm",
+  "en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
+  "ex": "Whoever says it three times morning and evening, nothing will harm him.",
+  "src": "Sunan Abī Dāwūd 5088; Jāmi' at-Tirmidhī 3388 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-070",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Evening"
+  ],
+  "title": "Pleased with Allah as Lord",
+  "ar": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ ﷺ نَبِيًّا",
+  "tr": "Raḍītu billāhi Rabbā, wa bil-islāmi dīnā, wa bi Muḥammadin ﷺ nabiyyā",
+  "en": "I am pleased with Allah as my Lord, Islam as my religion and Muhammad ﷺ as my Prophet.",
+  "ex": "Three times morning and evening; Allah will please the one who says it on the Day of Resurrection.",
+  "src": "Sunan Abī Dāwūd 5072; Jāmi' at-Tirmidhī 3389 (ḥasan per some scholars, weak per al-Albānī; the words themselves are in Ṣaḥīḥ Muslim 386)"
+ },
+ {
+  "id": "daily-071",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Evening",
+   "Anxiety"
+  ],
+  "title": "O Ever-Living, O Sustainer",
+  "ar": "يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+  "tr": "Yā Ḥayyu yā Qayyūm, biraḥmatika astaghīth, aṣliḥ lī sha'nī kullah, wa lā takilnī ilā nafsī ṭarfata 'ayn",
+  "en": "O Ever-Living, O Self-Sustaining, by Your mercy I seek help. Set right all my affairs and do not leave me to myself even for the blink of an eye.",
+  "ex": "The Prophet ﷺ advised Fatimah to say this morning and evening.",
+  "src": "an-Nasā'ī, as-Sunan al-Kubrā 10405; al-Ḥākim 1/545 (ḥasan)"
+ },
+ {
+  "id": "daily-072",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning"
+  ],
+  "title": "Upon the fitrah of Islam",
+  "ar": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا، وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+  "tr": "Aṣbaḥnā 'alā fiṭratil-islām, wa 'alā kalimatil-ikhlāṣ, wa 'alā dīni nabiyyinā Muḥammadin ﷺ, wa 'alā millati abīnā Ibrāhīma ḥanīfan muslimā, wa mā kāna minal-mushrikīn",
+  "en": "We have entered the morning upon the natural way of Islam, the word of sincerity, the religion of our Prophet Muhammad ﷺ, and the way of our father Ibrahim — upright and Muslim, not of the polytheists.",
+  "ex": "In the evening say 'Amsaynā' instead of 'Aṣbaḥnā'.",
+  "src": "Musnad Aḥmad 15360 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-073",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Evening",
+   "Forgiveness"
+  ],
+  "title": "Glory and praise (100 times)",
+  "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "tr": "Subḥānallāhi wa biḥamdih",
+  "en": "Glory be to Allah and praise be to Him.",
+  "ex": "Said 100 times a day, sins are wiped away even if like the foam of the sea.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6405; Ṣaḥīḥ Muslim 2692"
+ },
+ {
+  "id": "daily-074",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Protection"
+  ],
+  "title": "The tahlil (10 or 100 times)",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamd, wa huwa 'alā kulli shay'in qadīr",
+  "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and His is the praise, and He is over all things capable.",
+  "ex": "100 times a day: equal to freeing ten slaves, 100 good deeds written, 100 sins erased, and protection from Satan that day.",
+  "src": "Ṣaḥīḥ al-Bukhārī 3293; Ṣaḥīḥ Muslim 2691"
+ },
+ {
+  "id": "daily-075",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Morning",
+   "Gratitude"
+  ],
+  "title": "Weighty words of praise",
+  "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+  "tr": "Subḥānallāhi wa biḥamdih, 'adada khalqih, wa riḍā nafsih, wa zinata 'arshih, wa midāda kalimātih",
+  "en": "Glory be to Allah and praise be to Him — as many as His creation, as much as pleases Him, as heavy as His Throne, and as much as the ink of His words.",
+  "ex": "Said three times, these words outweigh a whole morning of dhikr.",
+  "src": "Ṣaḥīḥ Muslim 2726"
+ },
+ {
+  "id": "daily-076",
+  "cat": "daily",
+  "sub": "Morning & Evening",
+  "tags": [
+   "Evening",
+   "Protection"
+  ],
+  "title": "Evening refuge in Allah's perfect words",
+  "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+  "tr": "A'ūdhu bikalimātillāhit-tāmmāti min sharri mā khalaq",
+  "en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+  "ex": "Three times in the evening — protection from stings and harm that night.",
+  "src": "Ṣaḥīḥ Muslim 2709"
+ },
+ {
+  "id": "daily-077",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Seeking forgiveness 100 times a day",
+  "ar": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+  "tr": "Astaghfirullāha wa atūbu ilayh",
+  "en": "I seek Allah's forgiveness and repent to Him.",
+  "ex": "The Prophet ﷺ sought forgiveness more than seventy — up to a hundred — times a day.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6307; Ṣaḥīḥ Muslim 2702"
+ },
+ {
+  "id": "daily-078",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "Sending salawat on the Prophet ﷺ",
+  "ar": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
+  "tr": "Allāhumma ṣalli wa sallim 'alā nabiyyinā Muḥammad",
+  "en": "O Allah, send blessings and peace upon our Prophet Muhammad.",
+  "ex": "Whoever sends one salawat, Allah sends ten upon him.",
+  "src": "Ṣaḥīḥ Muslim 408 (virtue); Qur'an 33:56"
+ },
+ {
+  "id": "daily-079",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "Two words beloved to the Most Merciful",
+  "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+  "tr": "Subḥānallāhi wa biḥamdih, subḥānallāhil-'aẓīm",
+  "en": "Glory be to Allah and praise be to Him; glory be to Allah, the Supreme.",
+  "ex": "Light on the tongue, heavy on the scale, beloved to the Most Merciful.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6406; Ṣaḥīḥ Muslim 2694"
+ },
+ {
+  "id": "daily-080",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Protection"
+  ],
+  "title": "A treasure of Paradise",
+  "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "tr": "Lā ḥawla wa lā quwwata illā billāh",
+  "en": "There is no might nor power except with Allah.",
+  "ex": "Described by the Prophet ﷺ as one of the treasures of Paradise.",
+  "src": "Ṣaḥīḥ al-Bukhārī 4205; Ṣaḥīḥ Muslim 2704"
+ },
+ {
+  "id": "daily-081",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "The four most beloved words",
+  "ar": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ",
+  "tr": "Subḥānallāh, walḥamdu lillāh, wa lā ilāha illallāh, wallāhu akbar",
+  "en": "Glory be to Allah, all praise is for Allah, none is worthy of worship but Allah, and Allah is the Greatest.",
+  "ex": "The most beloved words to Allah; it does not matter which you begin with.",
+  "src": "Ṣaḥīḥ Muslim 2137"
+ },
+ {
+  "id": "daily-082",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "The best remembrance",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ",
+  "tr": "Lā ilāha illallāh",
+  "en": "None has the right to be worshipped but Allah.",
+  "ex": "The Prophet ﷺ called this the best remembrance.",
+  "src": "Jāmi' at-Tirmidhī 3383; Sunan Ibn Mājah 3800 (ḥasan)"
+ },
+ {
+  "id": "daily-083",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "A palm tree planted in Paradise",
+  "ar": "سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ",
+  "tr": "Subḥānallāhil-'aẓīmi wa biḥamdih",
+  "en": "Glory be to Allah, the Supreme, and praise be to Him.",
+  "ex": "Whoever says this, a palm tree is planted for him in Paradise.",
+  "src": "Jāmi' at-Tirmidhī 3464 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-084",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "Takbir, praise and glorification",
+  "ar": "اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا",
+  "tr": "Allāhu akbaru kabīrā, walḥamdu lillāhi kathīrā, wa subḥānallāhi bukratan wa aṣīlā",
+  "en": "Allah is the Greatest, truly great; much praise be to Allah; glory be to Allah morning and evening.",
+  "ex": "The Prophet ﷺ said the gates of heaven were opened for these words.",
+  "src": "Ṣaḥīḥ Muslim 601"
+ },
+ {
+  "id": "daily-085",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Glory with forgiveness",
+  "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+  "tr": "Subḥānallāhi wa biḥamdih, astaghfirullāha wa atūbu ilayh",
+  "en": "Glory be to Allah and praise be to Him; I seek Allah's forgiveness and repent to Him.",
+  "ex": "Aishah reported the Prophet ﷺ said this frequently in his later life.",
+  "src": "Ṣaḥīḥ Muslim 484"
+ },
+ {
+  "id": "daily-086",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Protection",
+   "Guidance"
+  ],
+  "title": "Protection from hidden shirk",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ",
+  "tr": "Allāhumma innī a'ūdhu bika an ushrika bika wa ana a'lam, wa astaghfiruka limā lā a'lam",
+  "en": "O Allah, I seek refuge in You from knowingly associating partners with You, and I seek Your forgiveness for what I do unknowingly.",
+  "ex": "Taught to protect from riya' (showing off), which is subtler than an ant's footsteps.",
+  "src": "al-Adab al-Mufrad 716 (ṣaḥīḥ)"
+ },
+ {
+  "id": "daily-087",
+  "cat": "daily",
+  "sub": "Daily Remembrance",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "Words heavier than a morning of dhikr — tasbih 100",
+  "ar": "سُبْحَانَ اللَّهِ",
+  "tr": "Subḥānallāh",
+  "en": "Glory be to Allah.",
+  "ex": "Whoever glorifies Allah 100 times, a thousand good deeds are written or a thousand sins removed.",
+  "src": "Ṣaḥīḥ Muslim 2698"
+ },
+ {
+  "id": "afterprayer-001",
+  "cat": "afterprayer",
+  "sub": "After Salam",
+  "tags": [
+   "Prayer",
+   "Forgiveness"
+  ],
+  "title": "Immediately after salam",
+  "ar": "أَسْتَغْفِرُ اللَّهَ (٣)، اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+  "tr": "Astaghfirullāh (3x). Allāhumma antas-salāmu wa minkas-salām, tabārakta yā dhal-jalāli wal-ikrām",
+  "en": "I seek Allah's forgiveness (three times). O Allah, You are Peace and from You comes peace. Blessed are You, O Possessor of majesty and honour.",
+  "ex": "The first words the Prophet ﷺ said after finishing every obligatory prayer.",
+  "src": "Ṣaḥīḥ Muslim 591"
+ },
+ {
+  "id": "afterprayer-002",
+  "cat": "afterprayer",
+  "sub": "After Salam",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "None can withhold what You give",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+  "tr": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa huwa 'alā kulli shay'in qadīr. Allāhumma lā māni'a limā a'ṭayt, wa lā mu'ṭiya limā mana't, wa lā yanfa'u dhal-jaddi minkal-jadd",
+  "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He is over all things capable. O Allah, none can withhold what You give, none can give what You withhold, and the wealth of the wealthy cannot avail him against You.",
+  "ex": "The Prophet ﷺ said this at the end of every obligatory prayer.",
+  "src": "Ṣaḥīḥ al-Bukhārī 844; Ṣaḥīḥ Muslim 593"
+ },
+ {
+  "id": "afterprayer-003",
+  "cat": "afterprayer",
+  "sub": "After Salam",
+  "tags": [
+   "Prayer",
+   "Gratitude"
+  ],
+  "title": "Sincere devotion to Allah alone",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ",
+  "tr": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa huwa 'alā kulli shay'in qadīr. Lā ḥawla wa lā quwwata illā billāh. Lā ilāha illallāh, wa lā na'budu illā iyyāh, lahun-ni'matu wa lahul-faḍlu wa lahuth-thanā'ul-ḥasan. Lā ilāha illallāhu mukhliṣīna lahud-dīna wa law karihal-kāfirūn",
+  "en": "None has the right to be worshipped but Allah alone... There is no might nor power except with Allah. None is worthy of worship but Allah, and we worship none but Him. His are all blessings, all favour and all beautiful praise. None is worthy of worship but Allah; we are sincere in our religion to Him, even though the disbelievers dislike it.",
+  "ex": "Ibn al-Zubayr reported the Prophet ﷺ declared this aloud after every prayer.",
+  "src": "Ṣaḥīḥ Muslim 594"
+ },
+ {
+  "id": "afterprayer-004",
+  "cat": "afterprayer",
+  "sub": "Tasbih",
+  "tags": [
+   "Prayer",
+   "Forgiveness"
+  ],
+  "title": "Tasbih 33-33-33 completing 100",
+  "ar": "سُبْحَانَ اللَّهِ (٣٣)، الْحَمْدُ لِلَّهِ (٣٣)، اللَّهُ أَكْبَرُ (٣٣)، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Subḥānallāh (33), Alḥamdu lillāh (33), Allāhu akbar (33), then: Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa huwa 'alā kulli shay'in qadīr",
+  "en": "Glory be to Allah (33), praise be to Allah (33), Allah is the Greatest (33), then to complete 100: None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He is over all things capable.",
+  "ex": "Whoever does this after every prayer, his sins are forgiven even if they are like the foam of the sea.",
+  "src": "Ṣaḥīḥ Muslim 597"
+ },
+ {
+  "id": "afterprayer-005",
+  "cat": "afterprayer",
+  "sub": "Tasbih",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "Short tasbih — 10 each",
+  "ar": "سُبْحَانَ اللَّهِ (١٠)، الْحَمْدُ لِلَّهِ (١٠)، اللَّهُ أَكْبَرُ (١٠)",
+  "tr": "Subḥānallāh (10), Alḥamdu lillāh (10), Allāhu akbar (10)",
+  "en": "Glory be to Allah (10), praise be to Allah (10), Allah is the Greatest (10).",
+  "ex": "A shorter form for busy moments — two easy deeds that few people keep up.",
+  "src": "Sunan Abī Dāwūd 5065; Jāmi' at-Tirmidhī 3410 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-006",
+  "cat": "afterprayer",
+  "sub": "Qur'anic Recitation",
+  "tags": [
+   "Protection",
+   "Prayer"
+  ],
+  "title": "Ayat al-Kursi after each prayer",
+  "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+  "tr": "Allāhu lā ilāha illā huwal-Ḥayyul-Qayyūm. Lā ta'khudhuhū sinatun wa lā nawm. Lahū mā fis-samāwāti wa mā fil-arḍ. Man dhal-ladhī yashfa'u 'indahū illā bi-idhnih. Ya'lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bishay'im-min 'ilmihī illā bimā shā'. Wasi'a kursiyyuhus-samāwāti wal-arḍ, wa lā ya'ūduhū ḥifẓuhumā, wa huwal-'Aliyyul-'Aẓīm",
+  "en": "Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and the earth. Who can intercede with Him except by His permission? He knows what is before them and what is behind them, and they encompass nothing of His knowledge except what He wills. His Kursi extends over the heavens and the earth, and preserving them does not tire Him. He is the Most High, the Most Great.",
+  "ex": "Whoever recites it after every obligatory prayer, nothing prevents him from entering Paradise except death. Also recited before sleep for protection.",
+  "src": "Qur'an 2:255; an-Nasā'ī, as-Sunan al-Kubrā 9928 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-007",
+  "cat": "afterprayer",
+  "sub": "Qur'anic Recitation",
+  "tags": [
+   "Protection",
+   "Prayer"
+  ],
+  "title": "Surah al-Ikhlas",
+  "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+  "tr": "Qul huwallāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul-lahū kufuwan aḥad",
+  "en": "Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born. Nor is there to Him any equivalent.",
+  "ex": "Recited once after each prayer, and three times after Fajr and Maghrib along with al-Falaq and an-Nas.",
+  "src": "Qur'an 112; Sunan Abī Dāwūd 1523, 5082 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-008",
+  "cat": "afterprayer",
+  "sub": "Qur'anic Recitation",
+  "tags": [
+   "Protection",
+   "Prayer"
+  ],
+  "title": "Surah al-Falaq",
+  "ar": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+  "tr": "Qul a'ūdhu birabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fil-'uqad. Wa min sharri ḥāsidin idhā ḥasad",
+  "en": "Say: I seek refuge in the Lord of daybreak, from the evil of what He created, from the evil of darkness when it settles, from the evil of those who blow on knots, and from the evil of an envier when he envies.",
+  "ex": "One of the two 'refuges' (al-Mu'awwidhatayn) — protection from envy, magic and the evil eye.",
+  "src": "Qur'an 113; Sunan Abī Dāwūd 1523 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-009",
+  "cat": "afterprayer",
+  "sub": "Qur'anic Recitation",
+  "tags": [
+   "Protection",
+   "Prayer"
+  ],
+  "title": "Surah an-Nas",
+  "ar": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+  "tr": "Qul a'ūdhu birabbin-nās. Malikin-nās. Ilāhin-nās. Min sharril-waswāsil-khannās. Alladhī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās",
+  "en": "Say: I seek refuge in the Lord of mankind, the King of mankind, the God of mankind, from the evil of the retreating whisperer who whispers into the hearts of mankind — from among the jinn and mankind.",
+  "ex": "Protection from the whispers of Satan.",
+  "src": "Qur'an 114; Sunan Abī Dāwūd 1523 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-010",
+  "cat": "afterprayer",
+  "sub": "After Salam",
+  "tags": [
+   "Prayer",
+   "Guidance"
+  ],
+  "title": "Help me remember and thank You",
+  "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+  "tr": "Allāhumma a'innī 'alā dhikrika wa shukrika wa ḥusni 'ibādatik",
+  "en": "O Allah, help me to remember You, to thank You and to worship You in the best way.",
+  "ex": "The Prophet ﷺ told Mu'adh: 'I love you — never leave saying this after every prayer.'",
+  "src": "Sunan Abī Dāwūd 1522; an-Nasā'ī 1303 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-011",
+  "cat": "afterprayer",
+  "sub": "After Fajr",
+  "tags": [
+   "Morning",
+   "Knowledge",
+   "Provision"
+  ],
+  "title": "After Fajr: knowledge, provision, deeds",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+  "tr": "Allāhumma innī as'aluka 'ilman nāfi'ā, wa rizqan ṭayyibā, wa 'amalan mutaqabbalā",
+  "en": "O Allah, I ask You for beneficial knowledge, wholesome provision and accepted deeds.",
+  "ex": "The Prophet ﷺ said this after the salam of Fajr.",
+  "src": "Sunan Ibn Mājah 925 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-012",
+  "cat": "afterprayer",
+  "sub": "After Fajr",
+  "tags": [
+   "Morning",
+   "Evening",
+   "Protection"
+  ],
+  "title": "After Fajr and Maghrib (10 times)",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamd, yuḥyī wa yumīt, wa huwa 'alā kulli shay'in qadīr",
+  "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise; He gives life and causes death, and He is over all things capable.",
+  "ex": "Ten times after Fajr and Maghrib: ten good deeds written, ten sins erased, raised ten degrees, and protected from Satan.",
+  "src": "Jāmi' at-Tirmidhī 3474; Musnad Aḥmad 17990 (individual chains weak; strengthened by supporting narrations per several scholars)"
+ },
+ {
+  "id": "afterprayer-013",
+  "cat": "afterprayer",
+  "sub": "After Salam",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Protect me on the Day of Resurrection",
+  "ar": "رَبِّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+  "tr": "Rabbi qinī 'adhābaka yawma tab'athu 'ibādak",
+  "en": "My Lord, protect me from Your punishment on the Day You resurrect Your servants.",
+  "ex": "Al-Bara' heard the Prophet ﷺ say this when he turned towards the people after prayer.",
+  "src": "Ṣaḥīḥ Muslim 709"
+ },
+ {
+  "id": "afterprayer-014",
+  "cat": "afterprayer",
+  "sub": "Before Salam",
+  "tags": [
+   "Protection",
+   "Prayer"
+  ],
+  "title": "Refuge from four trials",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+  "tr": "Allāhumma innī a'ūdhu bika min 'adhābil-qabr, wa min 'adhābi jahannam, wa min fitnatil-maḥyā wal-mamāt, wa min sharri fitnatil-masīḥid-dajjāl",
+  "en": "O Allah, I seek refuge in You from the punishment of the grave, the punishment of Hell, the trials of life and death, and the evil of the trial of the False Messiah.",
+  "ex": "The Prophet ﷺ instructed this after the final tashahhud, before salam.",
+  "src": "Ṣaḥīḥ Muslim 588"
+ },
+ {
+  "id": "afterprayer-015",
+  "cat": "afterprayer",
+  "sub": "Before Salam",
+  "tags": [
+   "Forgiveness",
+   "Prayer"
+  ],
+  "title": "Du'a of Abu Bakr before salam",
+  "ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ",
+  "tr": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfirudh-dhunūba illā ant, faghfir lī maghfiratan min 'indik, warḥamnī, innaka antal-Ghafūrur-Raḥīm",
+  "en": "O Allah, I have wronged myself greatly and none forgives sins but You, so forgive me with forgiveness from You and have mercy on me. You are the Forgiving, the Merciful.",
+  "ex": "Taught by the Prophet ﷺ to Abu Bakr to say in his prayer.",
+  "src": "Ṣaḥīḥ al-Bukhārī 834; Ṣaḥīḥ Muslim 2705"
+ },
+ {
+  "id": "afterprayer-016",
+  "cat": "afterprayer",
+  "sub": "Before Salam",
+  "tags": [
+   "Forgiveness",
+   "Prayer"
+  ],
+  "title": "Forgive what I did before and after",
+  "ar": "اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَسْرَفْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ",
+  "tr": "Allāhummaghfir lī mā qaddamtu wa mā akhkhart, wa mā asrartu wa mā a'lant, wa mā asraft, wa mā anta a'lamu bihi minnī, antal-Muqaddimu wa antal-Mu'akhkhir, lā ilāha illā ant",
+  "en": "O Allah, forgive me what I have done before and after, what I did in secret and in public, what I did in excess, and what You know better than I. You are the One who brings forward and the One who holds back; none has the right to be worshipped but You.",
+  "ex": "Among the last things the Prophet ﷺ said between the tashahhud and salam.",
+  "src": "Ṣaḥīḥ Muslim 771"
+ },
+ {
+  "id": "afterprayer-017",
+  "cat": "afterprayer",
+  "sub": "After Salam",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Refuge from cowardice and trials",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْجُبْنِ، وَأَعُوذُ بِكَ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-jubn, wa a'ūdhu bika an uradda ilā ardhalil-'umur, wa a'ūdhu bika min fitnatid-dunyā, wa a'ūdhu bika min 'adhābil-qabr",
+  "en": "O Allah, I seek refuge in You from cowardice, from being returned to the worst stage of old age, from the trials of this world, and from the punishment of the grave.",
+  "ex": "Sa'd taught these words to his children; the Prophet ﷺ sought refuge with them after prayer.",
+  "src": "Ṣaḥīḥ al-Bukhārī 2822"
+ },
+ {
+  "id": "afterprayer-018",
+  "cat": "afterprayer",
+  "sub": "Witr",
+  "tags": [
+   "Prayer",
+   "Guidance"
+  ],
+  "title": "Qunut in Witr",
+  "ar": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+  "tr": "Allāhummahdinī fīman hadayt, wa 'āfinī fīman 'āfayt, wa tawallanī fīman tawallayt, wa bārik lī fīmā a'ṭayt, wa qinī sharra mā qaḍayt, fa innaka taqḍī wa lā yuqḍā 'alayk, wa innahu lā yadhillu man wālayt, wa lā ya'izzu man 'ādayt, tabārakta Rabbanā wa ta'ālayt",
+  "en": "O Allah, guide me among those You have guided, grant me wellbeing among those You have granted, take me into Your care among those You care for, bless me in what You have given, and protect me from the evil You have decreed. For You decree and none decrees over You. Whoever You befriend is never humbled, and whoever You oppose is never honoured. Blessed are You, our Lord, and Exalted.",
+  "ex": "Taught by the Prophet ﷺ to al-Hasan ibn Ali for the Witr prayer.",
+  "src": "Sunan Abī Dāwūd 1425; Jāmi' at-Tirmidhī 464 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-019",
+  "cat": "afterprayer",
+  "sub": "Witr",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "After Witr",
+  "ar": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ (٣)",
+  "tr": "Subḥānal-Malikil-Quddūs (3x)",
+  "en": "Glory be to the King, the Most Holy (three times).",
+  "ex": "The Prophet ﷺ said this three times after Witr, raising his voice on the third.",
+  "src": "Sunan an-Nasā'ī 1699; Sunan Abī Dāwūd 1430 (ṣaḥīḥ)"
+ },
+ {
+  "id": "afterprayer-020",
+  "cat": "afterprayer",
+  "sub": "Tashahhud",
+  "tags": [
+   "Prayer",
+   "Gratitude"
+  ],
+  "title": "As-Salat al-Ibrahimiyyah",
+  "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+  "tr": "Allāhumma ṣalli 'alā Muḥammadin wa 'alā āli Muḥammad, kamā ṣallayta 'alā Ibrāhīma wa 'alā āli Ibrāhīm, innaka Ḥamīdum-Majīd. Allāhumma bārik 'alā Muḥammadin wa 'alā āli Muḥammad, kamā bārakta 'alā Ibrāhīma wa 'alā āli Ibrāhīm, innaka Ḥamīdum-Majīd",
+  "en": "O Allah, send prayers upon Muhammad and the family of Muhammad as You sent prayers upon Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad as You blessed Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious.",
+  "ex": "Recited in the final tashahhud of every prayer.",
+  "src": "Ṣaḥīḥ al-Bukhārī 3370; Ṣaḥīḥ Muslim 406"
+ },
+ {
+  "id": "afterprayer-021",
+  "cat": "afterprayer",
+  "sub": "Tashahhud",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "At-Tashahhud",
+  "ar": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+  "tr": "At-taḥiyyātu lillāhi waṣ-ṣalawātu waṭ-ṭayyibāt. As-salāmu 'alayka ayyuhan-nabiyyu wa raḥmatullāhi wa barakātuh. As-salāmu 'alaynā wa 'alā 'ibādillāhiṣ-ṣāliḥīn. Ashhadu an lā ilāha illallāh, wa ashhadu anna Muḥammadan 'abduhu wa rasūluh",
+  "en": "All greetings, prayers and good things are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that none has the right to be worshipped but Allah, and I bear witness that Muhammad is His servant and Messenger.",
+  "ex": "The tashahhud taught by the Prophet ﷺ to Ibn Mas'ud, recited while sitting in prayer.",
+  "src": "Ṣaḥīḥ al-Bukhārī 831; Ṣaḥīḥ Muslim 402"
+ },
+ {
+  "id": "prophetic-001",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Morning",
+   "Evening"
+  ],
+  "title": "Sayyid al-Istighfar — the master of forgiveness",
+  "ar": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+  "tr": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa ana 'abduk, wa ana 'alā 'ahdika wa wa'dika mastaṭa't, a'ūdhu bika min sharri mā ṣana't, abū'u laka bini'matika 'alayy, wa abū'u bidhanbī, faghfir lī, fa innahu lā yaghfirudh-dhunūba illā ant",
+  "en": "O Allah, You are my Lord; none has the right to be worshipped but You. You created me and I am Your servant, and I keep Your covenant and promise as best I can. I seek refuge in You from the evil I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins but You.",
+  "ex": "Whoever says it with conviction in the day and dies before evening, or at night and dies before morning, is among the people of Paradise.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6306"
+ },
+ {
+  "id": "prophetic-002",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Forgive me and accept my repentance",
+  "ar": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
+  "tr": "Rabbighfir lī wa tub 'alayya, innaka antat-Tawwābur-Raḥīm",
+  "en": "My Lord, forgive me and accept my repentance; You are the Accepter of repentance, the Merciful.",
+  "ex": "Companions counted the Prophet ﷺ saying this 100 times in one sitting.",
+  "src": "Sunan Abī Dāwūd 1516; Jāmi' at-Tirmidhī 3434 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-003",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Forgive my mistakes, ignorance and excess",
+  "ar": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي، وَخَطَئِي وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي",
+  "tr": "Allāhummaghfir lī khaṭī'atī wa jahlī, wa isrāfī fī amrī, wa mā anta a'lamu bihi minnī. Allāhummaghfir lī jiddī wa hazlī, wa khaṭa'ī wa 'amdī, wa kullu dhālika 'indī",
+  "en": "O Allah, forgive my sins, my ignorance, my excess in my affairs, and what You know better than I. O Allah, forgive what I did seriously and in jest, by mistake and deliberately — all of that is in me.",
+  "ex": "A comprehensive du'a of repentance the Prophet ﷺ used to make.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6398; Ṣaḥīḥ Muslim 2719"
+ },
+ {
+  "id": "prophetic-004",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Istighfar — the Ever-Living, the Sustainer",
+  "ar": "أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ",
+  "tr": "Astaghfirullāhal-ladhī lā ilāha illā huwal-Ḥayyal-Qayyūma wa atūbu ilayh",
+  "en": "I seek forgiveness from Allah, besides whom none has the right to be worshipped, the Ever-Living, the Sustainer, and I repent to Him.",
+  "ex": "Whoever says this is forgiven, even if he had fled from the battlefield.",
+  "src": "Sunan Abī Dāwūd 1517; Jāmi' at-Tirmidhī 3577 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-005",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Prayer"
+  ],
+  "title": "Forgive all my sins, small and great",
+  "ar": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+  "tr": "Allāhummaghfir lī dhanbī kullah, diqqahu wa jillah, wa awwalahu wa ākhirah, wa 'alāniyatahu wa sirrah",
+  "en": "O Allah, forgive me all my sins — the small and the great, the first and the last, the open and the secret.",
+  "ex": "The Prophet ﷺ said this in his sujud.",
+  "src": "Ṣaḥīḥ Muslim 483"
+ },
+ {
+  "id": "prophetic-006",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Prayer"
+  ],
+  "title": "Wash my sins with water, snow and hail",
+  "ar": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
+  "tr": "Allāhumma bā'id baynī wa bayna khaṭāyāya kamā bā'adta baynal-mashriqi wal-maghrib. Allāhumma naqqinī min khaṭāyāya kamā yunaqqath-thawbul-abyaḍu minad-danas. Allāhummaghsil khaṭāyāya bil-mā'i wath-thalji wal-barad",
+  "en": "O Allah, distance me from my sins as You have distanced the East from the West. O Allah, cleanse me of my sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail.",
+  "ex": "The opening du'a the Prophet ﷺ said silently after the first takbir.",
+  "src": "Ṣaḥīḥ al-Bukhārī 744; Ṣaḥīḥ Muslim 598"
+ },
+ {
+  "id": "prophetic-007",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Provision",
+   "Health"
+  ],
+  "title": "Five things in one du'a",
+  "ar": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي",
+  "tr": "Allāhummaghfir lī, warḥamnī, wahdinī, wa 'āfinī, warzuqnī",
+  "en": "O Allah, forgive me, have mercy on me, guide me, grant me wellbeing and provide for me.",
+  "ex": "The Prophet ﷺ taught this to new Muslims; it gathers the good of this world and the next.",
+  "src": "Ṣaḥīḥ Muslim 2697"
+ },
+ {
+  "id": "prophetic-008",
+  "cat": "prophetic",
+  "sub": "Anxiety & Distress",
+  "tags": [
+   "Anxiety",
+   "Protection"
+  ],
+  "title": "Refuge from worry, grief and debt",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-hammi wal-ḥazan, wal-'ajzi wal-kasal, wal-bukhli wal-jubn, wa ḍala'id-dayni wa ghalabatir-rijāl",
+  "en": "O Allah, I seek refuge in You from worry and grief, from helplessness and laziness, from miserliness and cowardice, and from the burden of debt and being overpowered by men.",
+  "ex": "Anas said he often heard the Prophet ﷺ say this.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6369"
+ },
+ {
+  "id": "prophetic-009",
+  "cat": "prophetic",
+  "sub": "Anxiety & Distress",
+  "tags": [
+   "Anxiety",
+   "Hardship"
+  ],
+  "title": "Du'a for deep sorrow and anxiety",
+  "ar": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجَلَاءَ حُزْنِي، وَذَهَابَ هَمِّي",
+  "tr": "Allāhumma innī 'abduk, ibnu 'abdik, ibnu amatik, nāṣiyatī biyadik, māḍin fiyya ḥukmuk, 'adlun fiyya qaḍā'uk. As'aluka bikulli ismin huwa lak, sammayta bihi nafsak, aw anzaltahu fī kitābik, aw 'allamtahu aḥadan min khalqik, awista'tharta bihi fī 'ilmil-ghaybi 'indak, an taj'alal-Qur'āna rabī'a qalbī, wa nūra ṣadrī, wa jalā'a ḥuznī, wa dhahāba hammī",
+  "en": "O Allah, I am Your servant, son of Your servant, son of Your maidservant. My forelock is in Your hand; Your judgement upon me is assured and Your decree concerning me is just. I ask You by every name that is Yours — with which You named Yourself, revealed in Your Book, taught to any of Your creation, or kept in the knowledge of the unseen with You — to make the Qur'an the spring of my heart, the light of my chest, the remover of my sadness and the reliever of my distress.",
+  "ex": "The Prophet ﷺ promised Allah would remove the worry and replace sadness with joy for whoever says this.",
+  "src": "Musnad Aḥmad 3712 (ṣaḥīḥ per al-Albānī)"
+ },
+ {
+  "id": "prophetic-010",
+  "cat": "prophetic",
+  "sub": "Anxiety & Distress",
+  "tags": [
+   "Anxiety",
+   "Hardship"
+  ],
+  "title": "Du'a of distress (al-Karb)",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+  "tr": "Lā ilāha illallāhul-'Aẓīmul-Ḥalīm, lā ilāha illallāhu Rabbul-'arshil-'aẓīm, lā ilāha illallāhu Rabbus-samāwāti wa Rabbul-arḍi wa Rabbul-'arshil-karīm",
+  "en": "None has the right to be worshipped but Allah, the Supreme, the Forbearing. None has the right to be worshipped but Allah, Lord of the Mighty Throne. None has the right to be worshipped but Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne.",
+  "ex": "The Prophet ﷺ said this at times of distress.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6346; Ṣaḥīḥ Muslim 2730"
+ },
+ {
+  "id": "prophetic-011",
+  "cat": "prophetic",
+  "sub": "Anxiety & Distress",
+  "tags": [
+   "Anxiety"
+  ],
+  "title": "Your mercy is what I hope for",
+  "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
+  "tr": "Allāhumma raḥmataka arjū, falā takilnī ilā nafsī ṭarfata 'ayn, wa aṣliḥ lī sha'nī kullah, lā ilāha illā ant",
+  "en": "O Allah, it is Your mercy I hope for, so do not leave me to myself even for the blink of an eye, and set right all my affairs. None has the right to be worshipped but You.",
+  "ex": "Named by the Prophet ﷺ as a du'a for one in distress.",
+  "src": "Sunan Abī Dāwūd 5090 (ḥasan)"
+ },
+ {
+  "id": "prophetic-012",
+  "cat": "prophetic",
+  "sub": "Anxiety & Distress",
+  "tags": [
+   "Anxiety",
+   "Hardship"
+  ],
+  "title": "Allah is my Lord — in hardship",
+  "ar": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا",
+  "tr": "Allāhu Allāhu Rabbī lā ushriku bihi shay'ā",
+  "en": "Allah, Allah is my Lord; I do not associate anything with Him.",
+  "ex": "The Prophet ﷺ taught Asma' bint Umays to say this in times of distress.",
+  "src": "Sunan Abī Dāwūd 1525; Sunan Ibn Mājah 3882 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-013",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Gratitude"
+  ],
+  "title": "Refuge from losing blessings",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+  "tr": "Allāhumma innī a'ūdhu bika min zawāli ni'matik, wa taḥawwuli 'āfiyatik, wa fujā'ati niqmatik, wa jamī'i sakhaṭik",
+  "en": "O Allah, I seek refuge in You from the loss of Your blessings, the change of Your wellbeing, the suddenness of Your punishment, and all that displeases You.",
+  "ex": "Among the du'as the Prophet ﷺ made often.",
+  "src": "Ṣaḥīḥ Muslim 2739"
+ },
+ {
+  "id": "prophetic-014",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Refuge from the evil of my deeds",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ، وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
+  "tr": "Allāhumma innī a'ūdhu bika min sharri mā 'amiltu, wa min sharri mā lam a'mal",
+  "en": "O Allah, I seek refuge in You from the evil of what I have done and the evil of what I have not done.",
+  "ex": "Aishah reported this as a frequent du'a of the Prophet ﷺ.",
+  "src": "Ṣaḥīḥ Muslim 2716"
+ },
+ {
+  "id": "prophetic-015",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Health"
+  ],
+  "title": "Refuge from serious diseases",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-baraṣ, wal-junūn, wal-judhām, wa min sayyi'il-asqām",
+  "en": "O Allah, I seek refuge in You from leprosy, madness, elephantiasis and all evil diseases.",
+  "ex": "A du'a for protection of health.",
+  "src": "Sunan Abī Dāwūd 1554; an-Nasā'ī 5493 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-016",
+  "cat": "prophetic",
+  "sub": "Character",
+  "tags": [
+   "Character",
+   "Protection"
+  ],
+  "title": "Refuge from bad character and desires",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ، وَالْأَعْمَالِ، وَالْأَهْوَاءِ",
+  "tr": "Allāhumma innī a'ūdhu bika min munkarātil-akhlāqi wal-a'māli wal-ahwā'",
+  "en": "O Allah, I seek refuge in You from evil character, evil deeds and evil desires.",
+  "ex": "A du'a for purifying the inner self.",
+  "src": "Jāmi' at-Tirmidhī 3591 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-017",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Knowledge",
+   "Protection"
+  ],
+  "title": "Refuge from useless knowledge",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا",
+  "tr": "Allāhumma innī a'ūdhu bika min 'ilmin lā yanfa', wa min qalbin lā yakhsha', wa min nafsin lā tashba', wa min da'watin lā yustajābu lahā",
+  "en": "O Allah, I seek refuge in You from knowledge that does not benefit, a heart that is not humble, a soul that is never satisfied, and a supplication that is not answered.",
+  "ex": "Part of a longer du'a taught by the Prophet ﷺ.",
+  "src": "Ṣaḥīḥ Muslim 2722"
+ },
+ {
+  "id": "prophetic-018",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Refuge from helplessness and old-age decline",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْهَرَمِ وَالْبُخْلِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-'ajzi wal-kasal, wal-jubni wal-harami wal-bukhl, wa a'ūdhu bika min 'adhābil-qabr, wa min fitnatil-maḥyā wal-mamāt",
+  "en": "O Allah, I seek refuge in You from helplessness, laziness, cowardice, senility and miserliness; and I seek refuge in You from the punishment of the grave and the trials of life and death.",
+  "ex": "A frequent du'a of the Prophet ﷺ.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6367; Ṣaḥīḥ Muslim 2706"
+ },
+ {
+  "id": "prophetic-019",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Hardship"
+  ],
+  "title": "Refuge from severe trials and enemies' gloating",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ",
+  "tr": "Allāhumma innī a'ūdhu bika min jahdil-balā', wa darakish-shaqā', wa sū'il-qaḍā', wa shamātatil-a'dā'",
+  "en": "O Allah, I seek refuge in You from overwhelming trial, from being overtaken by misery, from an evil decree, and from the gloating of enemies.",
+  "ex": "The Prophet ﷺ sought refuge from these four.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6347; Ṣaḥīḥ Muslim 2707"
+ },
+ {
+  "id": "prophetic-020",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Character"
+  ],
+  "title": "Refuge from the evil of my senses",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ سَمْعِي، وَمِنْ شَرِّ بَصَرِي، وَمِنْ شَرِّ لِسَانِي، وَمِنْ شَرِّ قَلْبِي، وَمِنْ شَرِّ مَنِيِّي",
+  "tr": "Allāhumma innī a'ūdhu bika min sharri sam'ī, wa min sharri baṣarī, wa min sharri lisānī, wa min sharri qalbī, wa min sharri maniyyī",
+  "en": "O Allah, I seek refuge in You from the evil of my hearing, my sight, my tongue, my heart and my desire.",
+  "ex": "Taught by the Prophet ﷺ to Shakal ibn Humayd.",
+  "src": "Sunan Abī Dāwūd 1551; Jāmi' at-Tirmidhī 3492 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-021",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Provision"
+  ],
+  "title": "Refuge from poverty and humiliation",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْقِلَّةِ وَالذِّلَّةِ، وَأَعُوذُ بِكَ مِنْ أَنْ أَظْلِمَ أَوْ أُظْلَمَ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-faqri wal-qillati wadh-dhillah, wa a'ūdhu bika min an aẓlima aw uẓlam",
+  "en": "O Allah, I seek refuge in You from poverty, scarcity and humiliation, and I seek refuge in You from wronging others or being wronged.",
+  "ex": "A du'a for dignity and sufficiency.",
+  "src": "Sunan Abī Dāwūd 1544; an-Nasā'ī 5460 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-022",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Refuge from sudden calamities",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَدْمِ، وَأَعُوذُ بِكَ مِنَ التَّرَدِّي، وَأَعُوذُ بِكَ مِنَ الْغَرَقِ وَالْحَرِيقِ وَالْهَرَمِ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-hadm, wa a'ūdhu bika minat-taraddī, wa a'ūdhu bika minal-gharaqi wal-ḥarīqi wal-haram",
+  "en": "O Allah, I seek refuge in You from being crushed by collapse, from falling from a height, from drowning, from burning and from senility.",
+  "ex": "Part of a du'a the Prophet ﷺ made for protection from accidents.",
+  "src": "Sunan Abī Dāwūd 1552; an-Nasā'ī 5531 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-023",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Food"
+  ],
+  "title": "Refuge from hunger and betrayal",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْجُوعِ فَإِنَّهُ بِئْسَ الضَّجِيعُ، وَأَعُوذُ بِكَ مِنَ الْخِيَانَةِ فَإِنَّهَا بِئْسَتِ الْبِطَانَةُ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-jū'i fa innahu bi'saḍ-ḍajī', wa a'ūdhu bika minal-khiyānati fa innahā bi'satil-biṭānah",
+  "en": "O Allah, I seek refuge in You from hunger, for it is an evil bedfellow, and from betrayal, for it is an evil inner trait.",
+  "ex": "A du'a for sufficiency and trustworthiness.",
+  "src": "Sunan Abī Dāwūd 1547; an-Nasā'ī 5468 (ḥasan)"
+ },
+ {
+  "id": "prophetic-024",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Hardship"
+  ],
+  "title": "Refuge from being overwhelmed by debt and enemies",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ، وَغَلَبَةِ الْعَدُوِّ، وَشَمَاتَةِ الْأَعْدَاءِ",
+  "tr": "Allāhumma innī a'ūdhu bika min ghalabatid-dayn, wa ghalabatil-'aduww, wa shamātatil-a'dā'",
+  "en": "O Allah, I seek refuge in You from being overwhelmed by debt, being overpowered by an enemy, and the gloating of enemies.",
+  "ex": "A du'a of protection in financial and social hardship.",
+  "src": "Sunan an-Nasā'ī 5475 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-025",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Refuge in Your pleasure from Your anger",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+  "tr": "Allāhumma innī a'ūdhu biriḍāka min sakhaṭik, wa bimu'āfātika min 'uqūbatik, wa a'ūdhu bika mink, lā uḥṣī thanā'an 'alayk, anta kamā athnayta 'alā nafsik",
+  "en": "O Allah, I seek refuge in Your pleasure from Your anger, in Your pardon from Your punishment, and in You from You. I cannot count Your praise; You are as You have praised Yourself.",
+  "ex": "Aishah found the Prophet ﷺ saying this in sujud at night.",
+  "src": "Ṣaḥīḥ Muslim 486"
+ },
+ {
+  "id": "prophetic-026",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Guidance"
+  ],
+  "title": "Submission and reliance",
+  "ar": "اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، اللَّهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ لَا إِلَهَ إِلَّا أَنْتَ أَنْ تُضِلَّنِي، أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ، وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ",
+  "tr": "Allāhumma laka aslamt, wa bika āmant, wa 'alayka tawakkalt, wa ilayka anabt, wa bika khāṣamt. Allāhumma innī a'ūdhu bi'izzatika lā ilāha illā ant an tuḍillanī, antal-ḥayyul-ladhī lā yamūt, wal-jinnu wal-insu yamūtūn",
+  "en": "O Allah, to You I submit, in You I believe, on You I rely, to You I turn, and by You I argue. O Allah, I seek refuge in Your might — none has the right to be worshipped but You — from being led astray by You. You are the Ever-Living who never dies, while jinn and mankind die.",
+  "ex": "A du'a of total reliance on Allah.",
+  "src": "Ṣaḥīḥ Muslim 2717"
+ },
+ {
+  "id": "prophetic-027",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Hardship"
+  ],
+  "title": "Against an enemy you fear",
+  "ar": "اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+  "tr": "Allāhumma innā naj'aluka fī nuḥūrihim, wa na'ūdhu bika min shurūrihim",
+  "en": "O Allah, we place You before them and seek refuge in You from their evil.",
+  "ex": "The Prophet ﷺ said this when he feared a people.",
+  "src": "Sunan Abī Dāwūd 1537 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-028",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Hardship"
+  ],
+  "title": "Suffice me against them as You will",
+  "ar": "اللَّهُمَّ اكْفِنِيهِمْ بِمَا شِئْتَ",
+  "tr": "Allāhummakfinīhim bimā shi't",
+  "en": "O Allah, suffice me against them however You will.",
+  "ex": "The du'a of the believing boy in the story the Prophet ﷺ narrated — Allah saved him.",
+  "src": "Ṣaḥīḥ Muslim 3005"
+ },
+ {
+  "id": "prophetic-029",
+  "cat": "prophetic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Hardship"
+  ],
+  "title": "For victory over oppressive forces",
+  "ar": "اللَّهُمَّ مُنْزِلَ الْكِتَابِ، سَرِيعَ الْحِسَابِ، اهْزِمِ الْأَحْزَابَ، اللَّهُمَّ اهْزِمْهُمْ وَزَلْزِلْهُمْ",
+  "tr": "Allāhumma munzilal-kitāb, sarī'al-ḥisāb, ihzimil-aḥzāb, Allāhummahzimhum wa zalzilhum",
+  "en": "O Allah, Revealer of the Book, Swift in reckoning, defeat the confederates. O Allah, defeat them and shake them.",
+  "ex": "The Prophet ﷺ said this against the confederate armies.",
+  "src": "Ṣaḥīḥ al-Bukhārī 2933; Ṣaḥīḥ Muslim 1742"
+ },
+ {
+  "id": "prophetic-030",
+  "cat": "prophetic",
+  "sub": "Provision",
+  "tags": [
+   "Provision"
+  ],
+  "title": "Suffice me with the lawful",
+  "ar": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+  "tr": "Allāhummakfinī biḥalālika 'an ḥarāmik, wa aghninī bifaḍlika 'amman siwāk",
+  "en": "O Allah, suffice me with what is lawful from what is unlawful, and enrich me by Your bounty so that I need none but You.",
+  "ex": "Taught for relief from debt — even a mountain of it.",
+  "src": "Jāmi' at-Tirmidhī 3563 (ḥasan)"
+ },
+ {
+  "id": "prophetic-031",
+  "cat": "prophetic",
+  "sub": "Provision",
+  "tags": [
+   "Provision",
+   "Guidance"
+  ],
+  "title": "I ask of Your bounty and mercy",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ وَرَحْمَتِكَ، فَإِنَّهُ لَا يَمْلِكُهَا إِلَّا أَنْتَ",
+  "tr": "Allāhumma innī as'aluka min faḍlika wa raḥmatik, fa innahu lā yamlikuhā illā ant",
+  "en": "O Allah, I ask You of Your bounty and Your mercy, for none possesses them but You.",
+  "ex": "Said by the Prophet ﷺ when food was scarce, and food was then brought.",
+  "src": "aṭ-Ṭabarānī, al-Kabīr 10379 (ṣaḥīḥ per al-Albānī)"
+ },
+ {
+  "id": "prophetic-032",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance",
+   "Provision"
+  ],
+  "title": "Rectify my religion, world and Hereafter",
+  "ar": "اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِيَ الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+  "tr": "Allāhumma aṣliḥ lī dīniyal-ladhī huwa 'iṣmatu amrī, wa aṣliḥ lī dunyāyal-latī fīhā ma'āshī, wa aṣliḥ lī ākhiratiyal-latī fīhā ma'ādī, waj'alil-ḥayāta ziyādatan lī fī kulli khayr, waj'alil-mawta rāḥatan lī min kulli sharr",
+  "en": "O Allah, set right my religion, which safeguards my affairs; set right my worldly life in which I live; set right my Hereafter to which I return. Make life an increase for me in every good, and make death a relief for me from every evil.",
+  "ex": "One of the most comprehensive du'as of the Prophet ﷺ.",
+  "src": "Ṣaḥīḥ Muslim 2720"
+ },
+ {
+  "id": "prophetic-033",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "All good, immediate and later",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ",
+  "tr": "Allāhumma innī as'aluka minal-khayri kullih, 'ājilihi wa ājilih, mā 'alimtu minhu wa mā lam a'lam, wa a'ūdhu bika minash-sharri kullih, 'ājilihi wa ājilih, mā 'alimtu minhu wa mā lam a'lam. Allāhumma innī as'alukal-jannata wa mā qarraba ilayhā min qawlin aw 'amal, wa a'ūdhu bika minan-nāri wa mā qarraba ilayhā min qawlin aw 'amal",
+  "en": "O Allah, I ask You for all good, now and later, what I know and what I do not know; and I seek refuge in You from all evil, now and later, what I know and what I do not know. O Allah, I ask You for Paradise and whatever word or deed brings one close to it, and I seek refuge in You from the Fire and whatever word or deed brings one close to it.",
+  "ex": "Taught by the Prophet ﷺ to Aishah as a comprehensive du'a (opening part).",
+  "src": "Sunan Ibn Mājah 3846 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-034",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Asking for Paradise, refuge from the Fire",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ، وَأَعُوذُ بِكَ مِنَ النَّارِ",
+  "tr": "Allāhumma innī as'alukal-jannah, wa a'ūdhu bika minan-nār",
+  "en": "O Allah, I ask You for Paradise and I seek refuge in You from the Fire.",
+  "ex": "Whoever asks for Paradise three times, Paradise says: O Allah, admit him.",
+  "src": "Jāmi' at-Tirmidhī 2572; Sunan Abī Dāwūd 792 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-035",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "The Greatest Name of Allah",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ، لَا إِلَهَ إِلَّا أَنْتَ، الْأَحَدُ الصَّمَدُ، الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+  "tr": "Allāhumma innī as'aluka bi-annī ashhadu annaka antallāh, lā ilāha illā ant, al-Aḥaduṣ-Ṣamad, alladhī lam yalid wa lam yūlad, wa lam yakun lahu kufuwan aḥad",
+  "en": "O Allah, I ask You by my testimony that You are Allah; none has the right to be worshipped but You, the One, the Eternal Refuge, who neither begets nor is born, and to whom none is equal.",
+  "ex": "The Prophet ﷺ said this man asked Allah by His greatest name — when asked by it He gives, and when called by it He answers.",
+  "src": "Sunan Abī Dāwūd 1493; Jāmi' at-Tirmidhī 3475 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-036",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "O Possessor of majesty and honour",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ، لَا إِلَهَ إِلَّا أَنْتَ الْمَنَّانُ، بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ",
+  "tr": "Allāhumma innī as'aluka bi-anna lakal-ḥamd, lā ilāha illā antal-Mannān, Badī'us-samāwāti wal-arḍ, yā Dhal-Jalāli wal-Ikrām, yā Ḥayyu yā Qayyūm",
+  "en": "O Allah, I ask You, for to You belongs all praise; none has the right to be worshipped but You, the Bestower, Originator of the heavens and the earth. O Possessor of majesty and honour, O Ever-Living, O Sustainer.",
+  "ex": "Another du'a containing Allah's greatest name, per the Prophet ﷺ.",
+  "src": "Sunan Abī Dāwūd 1495; an-Nasā'ī 1300 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-037",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Persist with 'Ya Dhal-Jalali wal-Ikram'",
+  "ar": "يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+  "tr": "Yā Dhal-Jalāli wal-Ikrām",
+  "en": "O Possessor of majesty and honour.",
+  "ex": "The Prophet ﷺ said: hold firmly to 'Ya Dhal-Jalali wal-Ikram' in your du'a.",
+  "src": "Jāmi' at-Tirmidhī 3525 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-038",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance",
+   "Anxiety"
+  ],
+  "title": "Fear of You in private and public",
+  "ar": "اللَّهُمَّ بِعِلْمِكَ الْغَيْبَ، وَقُدْرَتِكَ عَلَى الْخَلْقِ، أَحْيِنِي مَا عَلِمْتَ الْحَيَاةَ خَيْرًا لِي، وَتَوَفَّنِي إِذَا عَلِمْتَ الْوَفَاةَ خَيْرًا لِي، اللَّهُمَّ وَأَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ، وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ، وَأَسْأَلُكَ الْقَصْدَ فِي الْفَقْرِ وَالْغِنَى، وَأَسْأَلُكَ الرِّضَا بَعْدَ الْقَضَاءِ، وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ، وَالشَّوْقَ إِلَى لِقَائِكَ",
+  "tr": "Allāhumma bi'ilmikal-ghayb, wa qudratika 'alal-khalq, aḥyinī mā 'alimtal-ḥayāta khayran lī, wa tawaffanī idhā 'alimtal-wafāta khayran lī. Allāhumma wa as'aluka khashyataka fil-ghaybi wash-shahādah, wa as'aluka kalimatal-ḥaqqi fir-riḍā wal-ghaḍab, wa as'alukal-qaṣda fil-faqri wal-ghinā, wa as'alukar-riḍā ba'dal-qaḍā', wa as'aluka ladhdhatan-naẓari ilā wajhik, wash-shawqa ilā liqā'ik",
+  "en": "O Allah, by Your knowledge of the unseen and Your power over creation, keep me alive while life is good for me and take me when death is good for me. I ask You for fear of You in private and public, the word of truth in pleasure and anger, moderation in poverty and wealth, contentment after Your decree, the joy of looking at Your Face, and longing to meet You.",
+  "ex": "Ammar ibn Yasir prayed with this, saying he heard it from the Prophet ﷺ (excerpt).",
+  "src": "Sunan an-Nasā'ī 1305 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-039",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Istikhara — seeking Allah's choice",
+  "ar": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ",
+  "tr": "Allāhumma innī astakhīruka bi'ilmik, wa astaqdiruka biqudratik, wa as'aluka min faḍlikal-'aẓīm, fa innaka taqdiru wa lā aqdir, wa ta'lamu wa lā a'lam, wa anta 'allāmul-ghuyūb. Allāhumma in kunta ta'lamu anna hādhal-amra khayrun lī fī dīnī wa ma'āshī wa 'āqibati amrī faqdurhu lī wa yassirhu lī thumma bārik lī fīh. Wa in kunta ta'lamu anna hādhal-amra sharrun lī fī dīnī wa ma'āshī wa 'āqibati amrī faṣrifhu 'annī waṣrifnī 'anh, waqdur liyal-khayra ḥaythu kāna thumma arḍinī bih",
+  "en": "O Allah, I seek Your guidance by Your knowledge and Your power, and I ask of Your immense bounty; for You are able and I am not, You know and I do not, and You are the Knower of the unseen. O Allah, if You know this matter (name it) is good for me in my religion, my livelihood and my final outcome, decree it for me, make it easy, and bless me in it. And if You know it is bad for me in my religion, livelihood and outcome, turn it away from me and turn me away from it, decree for me the good wherever it is, and make me pleased with it.",
+  "ex": "Pray two rak'ahs (non-obligatory), then make this du'a, naming your matter where 'this matter' is said.",
+  "src": "Ṣaḥīḥ al-Bukhārī 1162"
+ },
+ {
+  "id": "prophetic-040",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Keep my heart firm on Your religion",
+  "ar": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+  "tr": "Yā Muqallibal-qulūb, thabbit qalbī 'alā dīnik",
+  "en": "O Turner of hearts, make my heart firm upon Your religion.",
+  "ex": "The du'a the Prophet ﷺ made most often, per Umm Salamah.",
+  "src": "Jāmi' at-Tirmidhī 3522 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-041",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Direct our hearts to Your obedience",
+  "ar": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ",
+  "tr": "Allāhumma muṣarrifal-qulūb, ṣarrif qulūbanā 'alā ṭā'atik",
+  "en": "O Allah, Director of hearts, direct our hearts to Your obedience.",
+  "ex": "The hearts are between two fingers of the Most Merciful; He turns them as He wills.",
+  "src": "Ṣaḥīḥ Muslim 2654"
+ },
+ {
+  "id": "prophetic-042",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Guide me and keep me straight",
+  "ar": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
+  "tr": "Allāhummahdinī wa saddidnī",
+  "en": "O Allah, guide me and keep me on the right course.",
+  "ex": "Taught to Ali — think of guidance as finding the road, and straightness as an arrow hitting its mark.",
+  "src": "Ṣaḥīḥ Muslim 2725"
+ },
+ {
+  "id": "prophetic-043",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance",
+   "Character"
+  ],
+  "title": "Guidance, piety, chastity and sufficiency",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى",
+  "tr": "Allāhumma innī as'alukal-hudā wat-tuqā, wal-'afāfa wal-ghinā",
+  "en": "O Allah, I ask You for guidance, piety, chastity and self-sufficiency.",
+  "ex": "Four essentials of a good life, in one short du'a.",
+  "src": "Ṣaḥīḥ Muslim 2721"
+ },
+ {
+  "id": "prophetic-044",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Guide me in matters of dispute",
+  "ar": "اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
+  "tr": "Allāhumma Rabba Jibrā'īla wa Mīkā'īla wa Isrāfīl, fāṭiras-samāwāti wal-arḍ, 'ālimal-ghaybi wash-shahādah, anta taḥkumu bayna 'ibādika fīmā kānū fīhi yakhtalifūn, ihdinī limakhtulifa fīhi minal-ḥaqqi bi-idhnik, innaka tahdī man tashā'u ilā ṣirāṭim-mustaqīm",
+  "en": "O Allah, Lord of Jibra'il, Mika'il and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants in what they differ. Guide me, by Your permission, to the truth in what they differ about. You guide whom You will to a straight path.",
+  "ex": "The Prophet ﷺ opened his night prayer with this.",
+  "src": "Ṣaḥīḥ Muslim 770"
+ },
+ {
+  "id": "prophetic-045",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Asking for Allah's love",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ حُبَّكَ، وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ يُقَرِّبُ إِلَى حُبِّكَ",
+  "tr": "Allāhumma innī as'aluka ḥubbak, wa ḥubba man yuḥibbuk, wa ḥubba 'amalin yuqarribu ilā ḥubbik",
+  "en": "O Allah, I ask You for Your love, the love of those who love You, and the love of deeds that bring me closer to Your love.",
+  "ex": "From the du'a the Prophet ﷺ was taught in a true vision; he said: learn it and teach it.",
+  "src": "Jāmi' at-Tirmidhī 3235 (ṣaḥīḥ, excerpt)"
+ },
+ {
+  "id": "prophetic-046",
+  "cat": "prophetic",
+  "sub": "Character",
+  "tags": [
+   "Character"
+  ],
+  "title": "Guide me to the best character",
+  "ar": "اللَّهُمَّ اهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ",
+  "tr": "Allāhummahdinī li-aḥsanil-akhlāqi lā yahdī li-aḥsanihā illā ant, waṣrif 'annī sayyi'ahā lā yaṣrifu 'annī sayyi'ahā illā ant",
+  "en": "O Allah, guide me to the best of character, for none guides to the best of it but You; and turn away from me bad character, for none can turn it away but You.",
+  "ex": "From the opening du'a of the Prophet's ﷺ night prayer.",
+  "src": "Ṣaḥīḥ Muslim 771"
+ },
+ {
+  "id": "prophetic-047",
+  "cat": "prophetic",
+  "sub": "Character",
+  "tags": [
+   "Character",
+   "Guidance"
+  ],
+  "title": "Purify my soul",
+  "ar": "اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا",
+  "tr": "Allāhumma āti nafsī taqwāhā, wa zakkihā anta khayru man zakkāhā, anta waliyyuhā wa mawlāhā",
+  "en": "O Allah, grant my soul its piety and purify it, for You are the best to purify it; You are its Guardian and Master.",
+  "ex": "Part of a du'a the Prophet ﷺ taught Zayd ibn Arqam.",
+  "src": "Ṣaḥīḥ Muslim 2722"
+ },
+ {
+  "id": "prophetic-048",
+  "cat": "prophetic",
+  "sub": "Character",
+  "tags": [
+   "Character",
+   "Guidance"
+  ],
+  "title": "Help me and do not help against me",
+  "ar": "رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلَا تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلَا تَمْكُرْ عَلَيَّ، وَاهْدِنِي وَيَسِّرِ الْهُدَى لِي",
+  "tr": "Rabbi a'innī wa lā tu'in 'alayy, wanṣurnī wa lā tanṣur 'alayy, wamkur lī wa lā tamkur 'alayy, wahdinī wa yassiril-hudā lī",
+  "en": "My Lord, help me and do not help others against me; support me and do not support others against me; plan for me and not against me; guide me and make guidance easy for me.",
+  "ex": "Opening of a longer du'a the Prophet ﷺ made.",
+  "src": "Jāmi' at-Tirmidhī 3551; Sunan Abī Dāwūd 1510 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-049",
+  "cat": "prophetic",
+  "sub": "Character",
+  "tags": [
+   "Character",
+   "Gratitude"
+  ],
+  "title": "Do good deeds, love the poor",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَرَاتِ، وَحُبَّ الْمَسَاكِينِ، وَأَنْ تَغْفِرَ لِي وَتَرْحَمَنِي",
+  "tr": "Allāhumma innī as'aluka fi'lal-khayrāt, wa tarkal-munkarāt, wa ḥubbal-masākīn, wa an taghfira lī wa tarḥamanī",
+  "en": "O Allah, I ask You for the doing of good deeds, the leaving of evil, love of the poor, and that You forgive me and have mercy on me.",
+  "ex": "Taught to the Prophet ﷺ in a vision, from a longer hadith.",
+  "src": "Jāmi' at-Tirmidhī 3235 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-050",
+  "cat": "prophetic",
+  "sub": "Health",
+  "tags": [
+   "Health"
+  ],
+  "title": "Asking Allah for 'afiyah",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+  "tr": "Allāhumma innī as'alukal-'āfiyata fid-dunyā wal-ākhirah",
+  "en": "O Allah, I ask You for wellbeing in this world and the Hereafter.",
+  "ex": "The Prophet ﷺ told his uncle al-Abbas: ask Allah for 'afiyah in this world and the next.",
+  "src": "Jāmi' at-Tirmidhī 3514 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-051",
+  "cat": "prophetic",
+  "sub": "Health",
+  "tags": [
+   "Health"
+  ],
+  "title": "The best du'a: wellbeing in both worlds",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْمُعَافَاةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+  "tr": "Allāhumma innī as'alukal-mu'āfāta fid-dunyā wal-ākhirah",
+  "en": "O Allah, I ask You for safety and wellbeing in this world and the Hereafter.",
+  "ex": "The Prophet ﷺ said no du'a a servant makes is better than this.",
+  "src": "Sunan Ibn Mājah 3851 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-052",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance",
+   "Gratitude"
+  ],
+  "title": "Praise as befits Your majesty",
+  "ar": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ حَقٌّ",
+  "tr": "Allāhumma lakal-ḥamdu anta nūrus-samāwāti wal-arḍi wa man fīhinn, wa lakal-ḥamdu anta qayyimus-samāwāti wal-arḍi wa man fīhinn, wa lakal-ḥamdu antal-ḥaqq, wa wa'dukal-ḥaqq, wa liqā'uka ḥaqq",
+  "en": "O Allah, to You is all praise; You are the Light of the heavens and the earth and all within them. To You is all praise; You are the Sustainer of the heavens and the earth and all within them. To You is all praise; You are the Truth, Your promise is true, and meeting You is true.",
+  "ex": "Opening of the Prophet's ﷺ tahajjud du'a (excerpt).",
+  "src": "Ṣaḥīḥ al-Bukhārī 1120; Ṣaḥīḥ Muslim 769"
+ },
+ {
+  "id": "prophetic-053",
+  "cat": "prophetic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "You are Pardoning, You love to pardon",
+  "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+  "tr": "Allāhumma innaka 'afuwwun tuḥibbul-'afwa fa'fu 'annī",
+  "en": "O Allah, You are Pardoning and You love to pardon, so pardon me.",
+  "ex": "Taught to Aishah for Laylat al-Qadr — and beloved for every night.",
+  "src": "Jāmi' at-Tirmidhī 3513; Sunan Ibn Mājah 3850 (ṣaḥīḥ)"
+ },
+ {
+  "id": "prophetic-054",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance",
+   "Prayer"
+  ],
+  "title": "Du'a in sujud: my face prostrates",
+  "ar": "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
+  "tr": "Sajada wajhī lilladhī khalaqah, wa shaqqa sam'ahu wa baṣarah, tabārakallāhu aḥsanul-khāliqīn",
+  "en": "My face prostrates to the One who created it and brought forth its hearing and sight. Blessed is Allah, the best of creators.",
+  "ex": "Said by the Prophet ﷺ in sujud.",
+  "src": "Ṣaḥīḥ Muslim 771"
+ },
+ {
+  "id": "prophetic-055",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Prayer",
+   "Guidance"
+  ],
+  "title": "In ruku' and sujud",
+  "ar": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+  "tr": "Subḥānakallāhumma Rabbanā wa biḥamdik, Allāhummaghfir lī",
+  "en": "Glory be to You, O Allah our Lord, and praise; O Allah, forgive me.",
+  "ex": "The Prophet ﷺ said this often in ruku' and sujud, acting on Surah an-Nasr.",
+  "src": "Ṣaḥīḥ al-Bukhārī 794; Ṣaḥīḥ Muslim 484"
+ },
+ {
+  "id": "prophetic-056",
+  "cat": "prophetic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance",
+   "Knowledge"
+  ],
+  "title": "Beneficial knowledge and refuge from useless",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَأَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ",
+  "tr": "Allāhumma innī as'aluka 'ilman nāfi'ā, wa a'ūdhu bika min 'ilmin lā yanfa'",
+  "en": "O Allah, I ask You for beneficial knowledge, and I seek refuge in You from knowledge that does not benefit.",
+  "ex": "Taught by the Prophet ﷺ: ask Allah for beneficial knowledge.",
+  "src": "Sunan Ibn Mājah 3843 (ḥasan)"
+ },
+ {
+  "id": "prophetic-057",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Protection",
+   "Guidance"
+  ],
+  "title": "Refuge from trial in the grave and Fire",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكَسَلِ وَالْهَرَمِ، وَالْمَأْثَمِ وَالْمَغْرَمِ، وَمِنْ فِتْنَةِ الْقَبْرِ وَعَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-kasali wal-haram, wal-ma'thami wal-maghram, wa min fitnatil-qabri wa 'adhābil-qabr, wa min fitnatin-nāri wa 'adhābin-nār",
+  "en": "O Allah, I seek refuge in You from laziness and senility, from sin and debt, from the trial and punishment of the grave, and from the trial and punishment of the Fire.",
+  "ex": "Opening of a du'a the Prophet ﷺ made often.",
+  "src": "Ṣaḥīḥ al-Bukhārī 6368; Ṣaḥīḥ Muslim 589"
+ },
+ {
+  "id": "prophetic-058",
+  "cat": "prophetic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Protection",
+   "Guidance",
+   "Hardship"
+  ],
+  "title": "Grant us fear of You and certainty",
+  "ar": "اللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا يَحُولُ بَيْنَنَا وَبَيْنَ مَعَاصِيكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مُصِيبَاتِ الدُّنْيَا، وَمَتِّعْنَا بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّتِنَا مَا أَحْيَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَلَا تَجْعَلْ مُصِيبَتَنَا فِي دِينِنَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا تُسَلِّطْ عَلَيْنَا مَنْ لَا يَرْحَمُنَا",
+  "tr": "Allāhummaqsim lanā min khashyatika mā yaḥūlu baynanā wa bayna ma'āṣīk, wa min ṭā'atika mā tuballighunā bihi jannatak, wa minal-yaqīni mā tuhawwinu bihi 'alaynā muṣībātid-dunyā, wa matti'nā bi-asmā'inā wa abṣārinā wa quwwatinā mā aḥyaytanā, waj'alhul-wāritha minnā, waj'al tha'ranā 'alā man ẓalamanā, wanṣurnā 'alā man 'ādānā, wa lā taj'al muṣībatanā fī dīninā, wa lā taj'alid-dunyā akbara hamminā wa lā mablagha 'ilminā, wa lā tusalliṭ 'alaynā man lā yarḥamunā",
+  "en": "O Allah, grant us enough fear of You to stand between us and disobeying You, enough obedience to bring us to Your Paradise, and enough certainty to make the calamities of this world easy for us. Let us enjoy our hearing, sight and strength as long as we live, and make them last until the end. Avenge us against those who wrong us, help us against those who oppose us, let no calamity strike our religion, do not make this world our greatest concern nor the limit of our knowledge, and do not give power over us to those who show us no mercy.",
+  "ex": "Ibn Umar said the Prophet ﷺ rarely rose from a gathering without making this du'a.",
+  "src": "Jāmi' at-Tirmidhī 3502 (ḥasan)"
+ },
+ {
+  "id": "quranic-001",
+  "cat": "quranic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance",
+   "Prayer"
+  ],
+  "title": "Guide us to the straight path",
+  "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+  "tr": "Ihdinaṣ-ṣirāṭal-mustaqīm. Ṣirāṭal-ladhīna an'amta 'alayhim ghayril-maghḍūbi 'alayhim wa laḍ-ḍāllīn",
+  "en": "Guide us to the straight path — the path of those You have blessed, not of those who earned anger, nor of those who went astray.",
+  "ex": "The du'a we make in every rak'ah of every prayer, in Surah al-Fatihah.",
+  "src": "Qur'an 1:6–7 (al-Fātiḥah)"
+ },
+ {
+  "id": "quranic-002",
+  "cat": "quranic",
+  "sub": "Acceptance",
+  "tags": [
+   "Prayer",
+   "Gratitude"
+  ],
+  "title": "Accept from us (Ibrahim & Isma'il)",
+  "ar": "رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+  "tr": "Rabbanā taqabbal minnā, innaka antas-Samī'ul-'Alīm",
+  "en": "Our Lord, accept this from us. Indeed You are the All-Hearing, the All-Knowing.",
+  "ex": "Ibrahim and Isma'il said this while raising the foundations of the Ka'bah — ask it after any good deed.",
+  "src": "Qur'an 2:127 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-003",
+  "cat": "quranic",
+  "sub": "Family",
+  "tags": [
+   "Family",
+   "Guidance",
+   "Forgiveness"
+  ],
+  "title": "Make us and our offspring submit to You",
+  "ar": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ",
+  "tr": "Rabbanā waj'alnā muslimayni laka wa min dhurriyyatinā ummatam-muslimatal-lak, wa arinā manāsikanā wa tub 'alaynā, innaka antat-Tawwābur-Raḥīm",
+  "en": "Our Lord, make us Muslims [in submission] to You, and from our descendants a Muslim nation to You. Show us our rites and accept our repentance. Indeed You are the Accepter of repentance, the Merciful.",
+  "ex": "A du'a of Ibrahim and Isma'il for themselves and their descendants.",
+  "src": "Qur'an 2:128 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-004",
+  "cat": "quranic",
+  "sub": "Comprehensive",
+  "tags": [
+   "Guidance",
+   "Protection"
+  ],
+  "title": "Good in this world and the Hereafter",
+  "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+  "tr": "Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā 'adhāban-nār",
+  "en": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+  "ex": "The du'a the Prophet ﷺ made most often (Bukhari 6389); also said between the Yemeni corner and the Black Stone.",
+  "src": "Qur'an 2:201 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-005",
+  "cat": "quranic",
+  "sub": "Patience & Strength",
+  "tags": [
+   "Hardship"
+  ],
+  "title": "Pour patience upon us",
+  "ar": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+  "tr": "Rabbanā afrigh 'alaynā ṣabran wa thabbit aqdāmanā wanṣurnā 'alal-qawmil-kāfirīn",
+  "en": "Our Lord, pour upon us patience, plant our feet firmly, and give us victory over the disbelieving people.",
+  "ex": "The du'a of Talut's small army before facing Jalut — for any overwhelming challenge.",
+  "src": "Qur'an 2:250 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-006",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "We hear and obey — Your forgiveness",
+  "ar": "سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ",
+  "tr": "Sami'nā wa aṭa'nā, ghufrānaka Rabbanā wa ilaykal-maṣīr",
+  "en": "We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the final destination.",
+  "ex": "The response of the believers, from the closing verses of al-Baqarah.",
+  "src": "Qur'an 2:285 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-007",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Do not take us to task if we forget",
+  "ar": "رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا",
+  "tr": "Rabbanā lā tu'ākhidhnā in nasīnā aw akhṭa'nā",
+  "en": "Our Lord, do not impose blame upon us if we forget or make a mistake.",
+  "ex": "The last two verses of al-Baqarah suffice whoever recites them at night (Bukhari 5009).",
+  "src": "Qur'an 2:286 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-008",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Hardship"
+  ],
+  "title": "Do not burden us as those before us",
+  "ar": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا",
+  "tr": "Rabbanā wa lā taḥmil 'alaynā iṣran kamā ḥamaltahū 'alal-ladhīna min qablinā",
+  "en": "Our Lord, do not lay upon us a burden like that which You laid upon those before us.",
+  "ex": "From the closing du'a of Surah al-Baqarah.",
+  "src": "Qur'an 2:286 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-009",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Hardship"
+  ],
+  "title": "Pardon us, forgive us, have mercy on us",
+  "ar": "رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+  "tr": "Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, wa'fu 'annā waghfir lanā warḥamnā, anta mawlānā fanṣurnā 'alal-qawmil-kāfirīn",
+  "en": "Our Lord, do not burden us with what we cannot bear. Pardon us, forgive us and have mercy upon us. You are our Protector, so give us victory over the disbelieving people.",
+  "ex": "The final words of Surah al-Baqarah.",
+  "src": "Qur'an 2:286 (al-Baqarah)"
+ },
+ {
+  "id": "quranic-010",
+  "cat": "quranic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Let not our hearts deviate",
+  "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ",
+  "tr": "Rabbanā lā tuzigh qulūbanā ba'da idh hadaytanā wa hab lanā mil-ladunka raḥmah, innaka antal-Wahhāb",
+  "en": "Our Lord, let not our hearts deviate after You have guided us, and grant us mercy from Yourself. Indeed, You are the Bestower.",
+  "ex": "The du'a of those firmly grounded in knowledge.",
+  "src": "Qur'an 3:8 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-011",
+  "cat": "quranic",
+  "sub": "Hereafter",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "You will gather mankind",
+  "ar": "رَبَّنَا إِنَّكَ جَامِعُ النَّاسِ لِيَوْمٍ لَّا رَيْبَ فِيهِ ۚ إِنَّ اللَّهَ لَا يُخْلِفُ الْمِيعَادَ",
+  "tr": "Rabbanā innaka jāmi'un-nāsi liyawmil-lā rayba fīh, innallāha lā yukhliful-mī'ād",
+  "en": "Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allah does not fail in His promise.",
+  "ex": "A declaration of certainty in the Day of Judgement.",
+  "src": "Qur'an 3:9 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-012",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Protection"
+  ],
+  "title": "We have believed, so forgive us",
+  "ar": "رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ",
+  "tr": "Rabbanā innanā āmannā faghfir lanā dhunūbanā wa qinā 'adhāban-nār",
+  "en": "Our Lord, indeed we have believed, so forgive us our sins and protect us from the punishment of the Fire.",
+  "ex": "The du'a of the God-conscious who pray before dawn.",
+  "src": "Qur'an 3:16 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-013",
+  "cat": "quranic",
+  "sub": "Praise",
+  "tags": [
+   "Provision",
+   "Gratitude"
+  ],
+  "title": "Owner of sovereignty",
+  "ar": "قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ وَتَنزِعُ الْمُلْكَ مِمَّن تَشَاءُ وَتُعِزُّ مَن تَشَاءُ وَتُذِلُّ مَن تَشَاءُ ۖ بِيَدِكَ الْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Qulillāhumma mālikal-mulki tu'til-mulka man tashā'u wa tanzi'ul-mulka mimman tashā', wa tu'izzu man tashā'u wa tudhillu man tashā', biyadikal-khayr, innaka 'alā kulli shay'in qadīr",
+  "en": "Say: O Allah, Owner of sovereignty, You give sovereignty to whom You will and take it from whom You will; You honour whom You will and humble whom You will. In Your hand is all good. Indeed, You are over all things capable.",
+  "ex": "A du'a acknowledging that all honour and provision are in Allah's hands.",
+  "src": "Qur'an 3:26 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-014",
+  "cat": "quranic",
+  "sub": "Children",
+  "tags": [
+   "Family",
+   "Children"
+  ],
+  "title": "For righteous offspring (Zakariyya)",
+  "ar": "رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ",
+  "tr": "Rabbi hab lī mil-ladunka dhurriyyatan ṭayyibah, innaka samī'ud-du'ā'",
+  "en": "My Lord, grant me from Yourself good offspring. Indeed, You are the Hearer of supplication.",
+  "ex": "Zakariyya made this du'a in old age; Allah gave him Yahya. For those hoping for children.",
+  "src": "Qur'an 3:38 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-015",
+  "cat": "quranic",
+  "sub": "Children",
+  "tags": [
+   "Family",
+   "Children",
+   "Protection"
+  ],
+  "title": "Protecting a child from Satan (mother of Maryam)",
+  "ar": "وَإِنِّي أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "tr": "Wa innī u'īdhuhā bika wa dhurriyyatahā minash-shayṭānir-rajīm",
+  "en": "And I seek refuge for her in You, and for her descendants, from Satan the accursed.",
+  "ex": "Said by the mother of Maryam when she gave birth — a du'a for a newborn (use 'u'īdhuhu' for a boy).",
+  "src": "Qur'an 3:36 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-016",
+  "cat": "quranic",
+  "sub": "Faith",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Record us among the witnesses",
+  "ar": "رَبَّنَا آمَنَّا بِمَا أَنزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِدِينَ",
+  "tr": "Rabbanā āmannā bimā anzalta wattaba'nar-rasūla faktubnā ma'ash-shāhidīn",
+  "en": "Our Lord, we have believed in what You revealed and followed the messenger, so register us among the witnesses.",
+  "ex": "The du'a of the disciples of 'Isa.",
+  "src": "Qur'an 3:53 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-017",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Hardship"
+  ],
+  "title": "Forgive our excesses, make our feet firm",
+  "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+  "tr": "Rabbanaghfir lanā dhunūbanā wa isrāfanā fī amrinā wa thabbit aqdāmanā wanṣurnā 'alal-qawmil-kāfirīn",
+  "en": "Our Lord, forgive us our sins and our excesses in our affairs, plant our feet firmly, and give us victory over the disbelieving people.",
+  "ex": "The du'a of the devoted companions of earlier prophets.",
+  "src": "Qur'an 3:147 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-018",
+  "cat": "quranic",
+  "sub": "Trust",
+  "tags": [
+   "Anxiety",
+   "Hardship",
+   "Protection"
+  ],
+  "title": "Allah is sufficient for us",
+  "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+  "tr": "Ḥasbunallāhu wa ni'mal-Wakīl",
+  "en": "Allah is sufficient for us, and He is the best Disposer of affairs.",
+  "ex": "Said by Ibrahim when thrown into the fire, and by the Prophet ﷺ when told the enemy had gathered (Bukhari 4563).",
+  "src": "Qur'an 3:173 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-019",
+  "cat": "quranic",
+  "sub": "Reflection",
+  "tags": [
+   "Protection",
+   "Gratitude"
+  ],
+  "title": "You did not create this in vain",
+  "ar": "رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
+  "tr": "Rabbanā mā khalaqta hādhā bāṭilan subḥānaka faqinā 'adhāban-nār",
+  "en": "Our Lord, You did not create this aimlessly; exalted are You. Protect us from the punishment of the Fire.",
+  "ex": "The du'a of people of understanding who reflect on the heavens and the earth.",
+  "src": "Qur'an 3:191 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-020",
+  "cat": "quranic",
+  "sub": "Hereafter",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Whoever You admit to the Fire is disgraced",
+  "ar": "رَبَّنَا إِنَّكَ مَن تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ ۖ وَمَا لِلظَّالِمِينَ مِنْ أَنصَارٍ",
+  "tr": "Rabbanā innaka man tudkhilin-nāra faqad akhzaytah, wa mā liẓ-ẓālimīna min anṣār",
+  "en": "Our Lord, indeed whoever You admit to the Fire, You have disgraced him, and for the wrongdoers there are no helpers.",
+  "ex": "Continuation of the du'a of the people of understanding.",
+  "src": "Qur'an 3:192 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-021",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Let us die with the righteous",
+  "ar": "رَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا ۚ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ",
+  "tr": "Rabbanā innanā sami'nā munādiyan yunādī lil-īmāni an āminū birabbikum fa-āmannā. Rabbanā faghfir lanā dhunūbanā wa kaffir 'annā sayyi'ātinā wa tawaffanā ma'al-abrār",
+  "en": "Our Lord, we have heard a caller calling to faith, 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins, remove from us our misdeeds, and cause us to die with the righteous.",
+  "ex": "A du'a for a good end.",
+  "src": "Qur'an 3:193 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-022",
+  "cat": "quranic",
+  "sub": "Hereafter",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Grant us what You promised",
+  "ar": "رَبَّنَا وَآتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ ۗ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ",
+  "tr": "Rabbanā wa ātinā mā wa'attanā 'alā rusulika wa lā tukhzinā yawmal-qiyāmah, innaka lā tukhliful-mī'ād",
+  "en": "Our Lord, grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in Your promise.",
+  "ex": "Allah answered them: 'I will not let the deeds of any of you be lost' (3:195).",
+  "src": "Qur'an 3:194 (Āl 'Imrān)"
+ },
+ {
+  "id": "quranic-023",
+  "cat": "quranic",
+  "sub": "Faith",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Write us among the witnesses",
+  "ar": "رَبَّنَا آمَنَّا فَاكْتُبْنَا مَعَ الشَّاهِدِينَ",
+  "tr": "Rabbanā āmannā faktubnā ma'ash-shāhidīn",
+  "en": "Our Lord, we have believed, so register us among the witnesses.",
+  "ex": "Said by those whose eyes overflowed with tears on recognising the truth.",
+  "src": "Qur'an 5:83 (al-Mā'idah)"
+ },
+ {
+  "id": "quranic-024",
+  "cat": "quranic",
+  "sub": "Provision",
+  "tags": [
+   "Provision"
+  ],
+  "title": "Provide for us — You are the best of providers",
+  "ar": "وَارْزُقْنَا وَأَنتَ خَيْرُ الرَّازِقِينَ",
+  "tr": "Warzuqnā wa anta khayrur-rāziqīn",
+  "en": "And provide for us, and You are the best of providers.",
+  "ex": "From the du'a of 'Isa son of Maryam (excerpt).",
+  "src": "Qur'an 5:114 (al-Mā'idah)"
+ },
+ {
+  "id": "quranic-025",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Du'a of Adam and Hawwa",
+  "ar": "رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+  "tr": "Rabbanā ẓalamnā anfusanā wa il-lam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn",
+  "en": "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.",
+  "ex": "The first repentance of humanity — the words Allah taught Adam.",
+  "src": "Qur'an 7:23 (al-A'rāf)"
+ },
+ {
+  "id": "quranic-026",
+  "cat": "quranic",
+  "sub": "Hereafter",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Do not place us with the wrongdoers",
+  "ar": "رَبَّنَا لَا تَجْعَلْنَا مَعَ الْقَوْمِ الظَّالِمِينَ",
+  "tr": "Rabbanā lā taj'alnā ma'al-qawmiẓ-ẓālimīn",
+  "en": "Our Lord, do not place us with the wrongdoing people.",
+  "ex": "Said by the people of the heights (al-A'raf).",
+  "src": "Qur'an 7:47 (al-A'rāf)"
+ },
+ {
+  "id": "quranic-027",
+  "cat": "quranic",
+  "sub": "Justice",
+  "tags": [
+   "Hardship"
+  ],
+  "title": "Judge between us in truth (Shu'ayb)",
+  "ar": "رَبَّنَا افْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِالْحَقِّ وَأَنتَ خَيْرُ الْفَاتِحِينَ",
+  "tr": "Rabbanaftaḥ baynanā wa bayna qawminā bil-ḥaqqi wa anta khayrul-fātiḥīn",
+  "en": "Our Lord, decide between us and our people in truth, and You are the best of those who give decision.",
+  "ex": "The du'a of Prophet Shu'ayb when facing rejection — for disputes and injustice.",
+  "src": "Qur'an 7:89 (al-A'rāf)"
+ },
+ {
+  "id": "quranic-028",
+  "cat": "quranic",
+  "sub": "Patience & Strength",
+  "tags": [
+   "Hardship",
+   "Grief"
+  ],
+  "title": "Let us die as Muslims",
+  "ar": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+  "tr": "Rabbanā afrigh 'alaynā ṣabran wa tawaffanā muslimīn",
+  "en": "Our Lord, pour upon us patience and let us die as Muslims.",
+  "ex": "Said by Pharaoh's magicians after they believed and faced his threats.",
+  "src": "Qur'an 7:126 (al-A'rāf)"
+ },
+ {
+  "id": "quranic-029",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Family"
+  ],
+  "title": "For myself and my brother (Musa)",
+  "ar": "رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+  "tr": "Rabbighfir lī wa li-akhī wa adkhilnā fī raḥmatik, wa anta arḥamur-rāḥimīn",
+  "en": "My Lord, forgive me and my brother and admit us into Your mercy, for You are the Most Merciful of the merciful.",
+  "ex": "Musa's du'a for himself and Harun — make it for your siblings.",
+  "src": "Qur'an 7:151 (al-A'rāf)"
+ },
+ {
+  "id": "quranic-030",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "You are our Protector — forgive us",
+  "ar": "أَنتَ وَلِيُّنَا فَاغْفِرْ لَنَا وَارْحَمْنَا ۖ وَأَنتَ خَيْرُ الْغَافِرِينَ",
+  "tr": "Anta waliyyunā faghfir lanā warḥamnā, wa anta khayrul-ghāfirīn",
+  "en": "You are our Protector, so forgive us and have mercy upon us; You are the best of forgivers.",
+  "ex": "From the du'a of Musa on behalf of his people.",
+  "src": "Qur'an 7:155 (al-A'rāf)"
+ },
+ {
+  "id": "quranic-031",
+  "cat": "quranic",
+  "sub": "Trust",
+  "tags": [
+   "Anxiety",
+   "Morning",
+   "Evening"
+  ],
+  "title": "Allah is sufficient for me",
+  "ar": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+  "tr": "Ḥasbiyallāhu lā ilāha illā huwa, 'alayhi tawakkaltu wa huwa Rabbul-'arshil-'aẓīm",
+  "en": "Allah is sufficient for me; there is no deity except Him. Upon Him I rely, and He is the Lord of the Mighty Throne.",
+  "ex": "Often recited seven times morning and evening (Abu Dawud 5081, reported from Abu al-Darda').",
+  "src": "Qur'an 9:129 (at-Tawbah)"
+ },
+ {
+  "id": "quranic-032",
+  "cat": "quranic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Hardship"
+  ],
+  "title": "Save us from the oppressors (Musa's people)",
+  "ar": "عَلَى اللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ الظَّالِمِينَ ۝ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ",
+  "tr": "'Alallāhi tawakkalnā, Rabbanā lā taj'alnā fitnatal-lil-qawmiẓ-ẓālimīn. Wa najjinā biraḥmatika minal-qawmil-kāfirīn",
+  "en": "Upon Allah we rely. Our Lord, make us not a trial for the wrongdoing people, and save us by Your mercy from the disbelieving people.",
+  "ex": "The du'a of Musa's people under Pharaoh's oppression.",
+  "src": "Qur'an 10:85–86 (Yūnus)"
+ },
+ {
+  "id": "quranic-033",
+  "cat": "quranic",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Protection"
+  ],
+  "title": "Boarding a ship or vessel (Nuh)",
+  "ar": "بِسْمِ اللَّهِ مَجْرَاهَا وَمُرْسَاهَا ۚ إِنَّ رَبِّي لَغَفُورٌ رَّحِيمٌ",
+  "tr": "Bismillāhi majrēhā wa mursāhā, inna Rabbī laghafūrur-raḥīm",
+  "en": "In the name of Allah is its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.",
+  "ex": "Said by Nuh when boarding the Ark — for boats, ferries and cruises.",
+  "src": "Qur'an 11:41 (Hūd)"
+ },
+ {
+  "id": "quranic-034",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Guidance"
+  ],
+  "title": "Refuge from asking what I don't know (Nuh)",
+  "ar": "رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُن مِّنَ الْخَاسِرِينَ",
+  "tr": "Rabbi innī a'ūdhu bika an as'alaka mā laysa lī bihī 'ilm, wa illā taghfir lī wa tarḥamnī akum-minal-khāsirīn",
+  "en": "My Lord, I seek refuge in You from asking You that of which I have no knowledge. And unless You forgive me and have mercy on me, I will be among the losers.",
+  "ex": "Nuh's humble repentance after asking about his son.",
+  "src": "Qur'an 11:47 (Hūd)"
+ },
+ {
+  "id": "quranic-035",
+  "cat": "quranic",
+  "sub": "Good Ending",
+  "tags": [
+   "Guidance",
+   "Grief"
+  ],
+  "title": "Let me die as a Muslim (Yusuf)",
+  "ar": "فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+  "tr": "Fāṭiras-samāwāti wal-arḍi anta waliyyī fid-dunyā wal-ākhirah, tawaffanī muslimaw-wa alḥiqnī biṣ-ṣāliḥīn",
+  "en": "Creator of the heavens and the earth, You are my protector in this world and the Hereafter. Cause me to die a Muslim and join me with the righteous.",
+  "ex": "The du'a of Yusuf after Allah reunited him with his family.",
+  "src": "Qur'an 12:101 (Yūsuf)"
+ },
+ {
+  "id": "quranic-036",
+  "cat": "quranic",
+  "sub": "Family",
+  "tags": [
+   "Family",
+   "Prayer"
+  ],
+  "title": "Make me and my children establish prayer",
+  "ar": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+  "tr": "Rabbij'alnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal du'ā'",
+  "en": "My Lord, make me an establisher of prayer, and [also] from my descendants. Our Lord, and accept my supplication.",
+  "ex": "Ibrahim's du'a for himself and his children.",
+  "src": "Qur'an 14:40 (Ibrāhīm)"
+ },
+ {
+  "id": "quranic-037",
+  "cat": "quranic",
+  "sub": "Family",
+  "tags": [
+   "Family",
+   "Forgiveness"
+  ],
+  "title": "Forgive me, my parents and the believers",
+  "ar": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+  "tr": "Rabbanaghfir lī wa liwālidayya wa lil-mu'minīna yawma yaqūmul-ḥisāb",
+  "en": "Our Lord, forgive me and my parents and the believers on the Day the account is established.",
+  "ex": "Ibrahim's du'a for family and all believers.",
+  "src": "Qur'an 14:41 (Ibrāhīm)"
+ },
+ {
+  "id": "quranic-038",
+  "cat": "quranic",
+  "sub": "Family",
+  "tags": [
+   "Family"
+  ],
+  "title": "Mercy for parents",
+  "ar": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+  "tr": "Rabbirḥamhumā kamā rabbayānī ṣaghīrā",
+  "en": "My Lord, have mercy upon them as they brought me up when I was small.",
+  "ex": "Allah commands this du'a for one's parents, living or deceased.",
+  "src": "Qur'an 17:24 (al-Isrā')"
+ },
+ {
+  "id": "quranic-039",
+  "cat": "quranic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance",
+   "Travel"
+  ],
+  "title": "An honourable entrance and exit",
+  "ar": "رَّبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَل لِّي مِن لَّدُنكَ سُلْطَانًا نَّصِيرًا",
+  "tr": "Rabbi adkhilnī mudkhala ṣidqiw-wa akhrijnī mukhraja ṣidqiw-waj'al lī mil-ladunka sulṭānan naṣīrā",
+  "en": "My Lord, cause me to enter a sound entrance and to exit a sound exit, and grant me from Yourself a supporting authority.",
+  "ex": "For a new job, a new home, a move or any new beginning.",
+  "src": "Qur'an 17:80 (al-Isrā')"
+ },
+ {
+  "id": "quranic-040",
+  "cat": "quranic",
+  "sub": "Guidance",
+  "tags": [
+   "Guidance",
+   "Anxiety"
+  ],
+  "title": "Mercy and right guidance (People of the Cave)",
+  "ar": "رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+  "tr": "Rabbanā ātinā mil-ladunka raḥmataw-wa hayyi' lanā min amrinā rashadā",
+  "en": "Our Lord, grant us mercy from Yourself and prepare for us right guidance in our affair.",
+  "ex": "The du'a of the young men of the cave — for uncertain situations and big decisions.",
+  "src": "Qur'an 18:10 (al-Kahf)"
+ },
+ {
+  "id": "quranic-041",
+  "cat": "quranic",
+  "sub": "Ease",
+  "tags": [
+   "Knowledge",
+   "Anxiety"
+  ],
+  "title": "Expand my chest (Musa)",
+  "ar": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي",
+  "tr": "Rabbishraḥ lī ṣadrī. Wa yassir lī amrī. Waḥlul 'uqdatam-mil-lisānī. Yafqahū qawlī",
+  "en": "My Lord, expand for me my chest, ease for me my task, and untie the knot from my tongue, that they may understand my speech.",
+  "ex": "Musa's du'a before facing Pharaoh — for presentations, interviews, exams and difficult conversations.",
+  "src": "Qur'an 20:25–28 (Ṭā Hā)"
+ },
+ {
+  "id": "quranic-042",
+  "cat": "quranic",
+  "sub": "Knowledge",
+  "tags": [
+   "Knowledge"
+  ],
+  "title": "Increase me in knowledge",
+  "ar": "رَّبِّ زِدْنِي عِلْمًا",
+  "tr": "Rabbi zidnī 'ilmā",
+  "en": "My Lord, increase me in knowledge.",
+  "ex": "The only thing Allah commanded the Prophet ﷺ to ask for more of.",
+  "src": "Qur'an 20:114 (Ṭā Hā)"
+ },
+ {
+  "id": "quranic-043",
+  "cat": "quranic",
+  "sub": "Illness & Hardship",
+  "tags": [
+   "Health",
+   "Hardship"
+  ],
+  "title": "Du'a of Ayyub in illness",
+  "ar": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+  "tr": "Annī massaniyaḍ-ḍurru wa anta arḥamur-rāḥimīn",
+  "en": "Indeed, adversity has touched me, and You are the Most Merciful of the merciful.",
+  "ex": "Ayyub called this after years of illness and loss; Allah removed his affliction.",
+  "src": "Qur'an 21:83 (al-Anbiyā')"
+ },
+ {
+  "id": "quranic-044",
+  "cat": "quranic",
+  "sub": "Illness & Hardship",
+  "tags": [
+   "Hardship",
+   "Anxiety",
+   "Forgiveness"
+  ],
+  "title": "Du'a of Yunus in the whale",
+  "ar": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+  "tr": "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn",
+  "en": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+  "ex": "No Muslim calls with this du'a for anything except that Allah answers him (Tirmidhi 3505).",
+  "src": "Qur'an 21:87 (al-Anbiyā')"
+ },
+ {
+  "id": "quranic-045",
+  "cat": "quranic",
+  "sub": "Children",
+  "tags": [
+   "Family",
+   "Children"
+  ],
+  "title": "Do not leave me alone (Zakariyya)",
+  "ar": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ",
+  "tr": "Rabbi lā tadharnī fardaw-wa anta khayrul-wārithīn",
+  "en": "My Lord, do not leave me alone [with no heir], while You are the best of inheritors.",
+  "ex": "A du'a for those longing for children.",
+  "src": "Qur'an 21:89 (al-Anbiyā')"
+ },
+ {
+  "id": "quranic-046",
+  "cat": "quranic",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Provision"
+  ],
+  "title": "A blessed place to land",
+  "ar": "رَّبِّ أَنزِلْنِي مُنزَلًا مُّبَارَكًا وَأَنتَ خَيْرُ الْمُنزِلِينَ",
+  "tr": "Rabbi anzilnī munzalam-mubārakaw-wa anta khayrul-munzilīn",
+  "en": "My Lord, let me land at a blessed landing place, and You are the best to accommodate [us].",
+  "ex": "Taught to Nuh for disembarking — for arriving anywhere: a new home, hotel or city.",
+  "src": "Qur'an 23:29 (al-Mu'minūn)"
+ },
+ {
+  "id": "quranic-047",
+  "cat": "quranic",
+  "sub": "Protection",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Refuge from the whispers of devils",
+  "ar": "رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ ۝ وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ",
+  "tr": "Rabbi a'ūdhu bika min hamazātish-shayāṭīn. Wa a'ūdhu bika Rabbi ay-yaḥḍurūn",
+  "en": "My Lord, I seek refuge in You from the incitements of the devils, and I seek refuge in You, my Lord, lest they be present with me.",
+  "ex": "Protection from evil suggestions and anger.",
+  "src": "Qur'an 23:97–98 (al-Mu'minūn)"
+ },
+ {
+  "id": "quranic-048",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "You are the best of the merciful",
+  "ar": "رَبَّنَا آمَنَّا فَاغْفِرْ لَنَا وَارْحَمْنَا وَأَنتَ خَيْرُ الرَّاحِمِينَ",
+  "tr": "Rabbanā āmannā faghfir lanā warḥamnā wa anta khayrur-rāḥimīn",
+  "en": "Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.",
+  "ex": "The du'a of a group of believers who were mocked.",
+  "src": "Qur'an 23:109 (al-Mu'minūn)"
+ },
+ {
+  "id": "quranic-049",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "Forgive and have mercy",
+  "ar": "رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ",
+  "tr": "Rabbighfir warḥam wa anta khayrur-rāḥimīn",
+  "en": "My Lord, forgive and have mercy, and You are the best of the merciful.",
+  "ex": "The final verse of Surah al-Mu'minun — a short, complete du'a.",
+  "src": "Qur'an 23:118 (al-Mu'minūn)"
+ },
+ {
+  "id": "quranic-050",
+  "cat": "quranic",
+  "sub": "Hereafter",
+  "tags": [
+   "Protection"
+  ],
+  "title": "Avert the punishment of Hell",
+  "ar": "رَبَّنَا اصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا ۝ إِنَّهَا سَاءَتْ مُسْتَقَرًّا وَمُقَامًا",
+  "tr": "Rabbanaṣrif 'annā 'adhāba jahannam, inna 'adhābahā kāna gharāmā. Innahā sā'at mustaqarraw-wa muqāmā",
+  "en": "Our Lord, avert from us the punishment of Hell. Indeed, its punishment is ever adhering; indeed, it is evil as a settlement and residence.",
+  "ex": "The du'a of the 'servants of the Most Merciful'.",
+  "src": "Qur'an 25:65–66 (al-Furqān)"
+ },
+ {
+  "id": "quranic-051",
+  "cat": "quranic",
+  "sub": "Family",
+  "tags": [
+   "Family",
+   "Children",
+   "Marriage"
+  ],
+  "title": "Comfort of our eyes in spouses and children",
+  "ar": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+  "tr": "Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata a'yuniw-waj'alnā lil-muttaqīna imāmā",
+  "en": "Our Lord, grant us from among our spouses and offspring comfort to our eyes, and make us a leader for the righteous.",
+  "ex": "The most beloved du'a for family — for married couples and parents.",
+  "src": "Qur'an 25:74 (al-Furqān)"
+ },
+ {
+  "id": "quranic-052",
+  "cat": "quranic",
+  "sub": "Good Ending",
+  "tags": [
+   "Guidance",
+   "Knowledge"
+  ],
+  "title": "Wisdom and a good legacy (Ibrahim)",
+  "ar": "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ ۝ وَاجْعَل لِّي لِسَانَ صِدْقٍ فِي الْآخِرِينَ ۝ وَاجْعَلْنِي مِن وَرَثَةِ جَنَّةِ النَّعِيمِ",
+  "tr": "Rabbi hab lī ḥukmaw-wa alḥiqnī biṣ-ṣāliḥīn. Waj'al lī lisāna ṣidqin fil-ākhirīn. Waj'alnī miw-warathati jannatin-na'īm",
+  "en": "My Lord, grant me wisdom and join me with the righteous. Grant me a reputation of honour among later generations, and place me among the inheritors of the Garden of Pleasure.",
+  "ex": "Ibrahim's du'a for wisdom and a lasting good name.",
+  "src": "Qur'an 26:83–85 (ash-Shu'arā')"
+ },
+ {
+  "id": "quranic-053",
+  "cat": "quranic",
+  "sub": "Gratitude",
+  "tags": [
+   "Gratitude",
+   "Family"
+  ],
+  "title": "Enable me to be grateful (Sulayman)",
+  "ar": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ الصَّالِحِينَ",
+  "tr": "Rabbi awzi'nī an ashkura ni'matakal-latī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn",
+  "en": "My Lord, enable me to be grateful for Your favour which You have bestowed upon me and my parents, to do righteousness of which You approve, and admit me by Your mercy among Your righteous servants.",
+  "ex": "Sulayman's du'a on hearing the ant — gratitude amid great blessings.",
+  "src": "Qur'an 27:19 (an-Naml)"
+ },
+ {
+  "id": "quranic-054",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness"
+  ],
+  "title": "I have wronged myself (Musa)",
+  "ar": "رَبِّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي",
+  "tr": "Rabbi innī ẓalamtu nafsī faghfir lī",
+  "en": "My Lord, indeed I have wronged myself, so forgive me.",
+  "ex": "Musa's immediate repentance — and Allah forgave him.",
+  "src": "Qur'an 28:16 (al-Qaṣaṣ)"
+ },
+ {
+  "id": "quranic-055",
+  "cat": "quranic",
+  "sub": "Provision",
+  "tags": [
+   "Provision",
+   "Marriage",
+   "Hardship"
+  ],
+  "title": "I am in need of any good You send (Musa)",
+  "ar": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+  "tr": "Rabbi innī limā anzalta ilayya min khayrin faqīr",
+  "en": "My Lord, indeed I am, for whatever good You would send down to me, in need.",
+  "ex": "Musa, alone and penniless in Madyan, made this du'a — and was given work, a home and a wife.",
+  "src": "Qur'an 28:24 (al-Qaṣaṣ)"
+ },
+ {
+  "id": "quranic-056",
+  "cat": "quranic",
+  "sub": "Justice",
+  "tags": [
+   "Hardship"
+  ],
+  "title": "Support me against the corrupters (Lut)",
+  "ar": "رَبِّ انصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ",
+  "tr": "Rabbinṣurnī 'alal-qawmil-mufsidīn",
+  "en": "My Lord, support me against the corrupting people.",
+  "ex": "The du'a of Prophet Lut.",
+  "src": "Qur'an 29:30 (al-'Ankabūt)"
+ },
+ {
+  "id": "quranic-057",
+  "cat": "quranic",
+  "sub": "Children",
+  "tags": [
+   "Family",
+   "Children"
+  ],
+  "title": "Grant me a righteous child (Ibrahim)",
+  "ar": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+  "tr": "Rabbi hab lī minaṣ-ṣāliḥīn",
+  "en": "My Lord, grant me [a child] from among the righteous.",
+  "ex": "Ibrahim's du'a — answered with Isma'il.",
+  "src": "Qur'an 37:100 (aṣ-Ṣāffāt)"
+ },
+ {
+  "id": "quranic-058",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Family"
+  ],
+  "title": "Du'a of the angels for the believers",
+  "ar": "رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَّحْمَةً وَعِلْمًا فَاغْفِرْ لِلَّذِينَ تَابُوا وَاتَّبَعُوا سَبِيلَكَ وَقِهِمْ عَذَابَ الْجَحِيمِ",
+  "tr": "Rabbanā wasi'ta kulla shay'ir-raḥmataw-wa 'ilman faghfir lilladhīna tābū wattaba'ū sabīlaka wa qihim 'adhābal-jaḥīm",
+  "en": "Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way, and protect them from the punishment of Hellfire.",
+  "ex": "The angels carrying the Throne make this du'a for believers.",
+  "src": "Qur'an 40:7 (Ghāfir)"
+ },
+ {
+  "id": "quranic-059",
+  "cat": "quranic",
+  "sub": "Trust",
+  "tags": [
+   "Anxiety",
+   "Hardship"
+  ],
+  "title": "I entrust my affair to Allah",
+  "ar": "وَأُفَوِّضُ أَمْرِي إِلَى اللَّهِ ۚ إِنَّ اللَّهَ بَصِيرٌ بِالْعِبَادِ",
+  "tr": "Wa ufawwiḍu amrī ilallāh, innallāha baṣīrum-bil-'ibād",
+  "en": "And I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants.",
+  "ex": "Said by the believer of Pharaoh's family — Allah protected him from their plots.",
+  "src": "Qur'an 40:44 (Ghāfir)"
+ },
+ {
+  "id": "quranic-060",
+  "cat": "quranic",
+  "sub": "Gratitude",
+  "tags": [
+   "Gratitude",
+   "Family",
+   "Children"
+  ],
+  "title": "Gratitude and righteous offspring at forty",
+  "ar": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي ۖ إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ",
+  "tr": "Rabbi awzi'nī an ashkura ni'matakal-latī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa aṣliḥ lī fī dhurriyyatī, innī tubtu ilayka wa innī minal-muslimīn",
+  "en": "My Lord, enable me to be grateful for Your favour upon me and my parents, to do righteousness that pleases You, and make my offspring righteous for me. Indeed, I have repented to You, and I am of the Muslims.",
+  "ex": "The du'a of one who reaches maturity at forty.",
+  "src": "Qur'an 46:15 (al-Aḥqāf)"
+ },
+ {
+  "id": "quranic-061",
+  "cat": "quranic",
+  "sub": "Forgiveness",
+  "tags": [
+   "Forgiveness",
+   "Grief"
+  ],
+  "title": "For those who came before us",
+  "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ",
+  "tr": "Rabbanaghfir lanā wa li-ikhwāninal-ladhīna sabaqūnā bil-īmāni wa lā taj'al fī qulūbinā ghillal-lilladhīna āmanū, Rabbanā innaka Ra'ūfur-Raḥīm",
+  "en": "Our Lord, forgive us and our brothers who preceded us in faith, and put not in our hearts resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful.",
+  "ex": "A du'a for deceased believers and for a heart free of grudges.",
+  "src": "Qur'an 59:10 (al-Ḥashr)"
+ },
+ {
+  "id": "quranic-062",
+  "cat": "quranic",
+  "sub": "Trust",
+  "tags": [
+   "Guidance"
+  ],
+  "title": "Upon You we rely (Ibrahim)",
+  "ar": "رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
+  "tr": "Rabbanā 'alayka tawakkalnā wa ilayka anabnā wa ilaykal-maṣīr",
+  "en": "Our Lord, upon You we have relied, to You we have returned, and to You is the destination.",
+  "ex": "The du'a of Ibrahim and those with him.",
+  "src": "Qur'an 60:4 (al-Mumtaḥanah)"
+ },
+ {
+  "id": "quranic-063",
+  "cat": "quranic",
+  "sub": "Protection",
+  "tags": [
+   "Protection",
+   "Forgiveness"
+  ],
+  "title": "Make us not a trial for the disbelievers",
+  "ar": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلَّذِينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَا ۖ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ",
+  "tr": "Rabbanā lā taj'alnā fitnatal-lilladhīna kafarū waghfir lanā Rabbanā, innaka antal-'Azīzul-Ḥakīm",
+  "en": "Our Lord, make us not a trial for those who disbelieve, and forgive us, our Lord. Indeed, You are the Exalted in Might, the Wise.",
+  "ex": "Continuation of Ibrahim's du'a.",
+  "src": "Qur'an 60:5 (al-Mumtaḥanah)"
+ },
+ {
+  "id": "quranic-064",
+  "cat": "quranic",
+  "sub": "Hereafter",
+  "tags": [
+   "Forgiveness",
+   "Guidance"
+  ],
+  "title": "Perfect our light",
+  "ar": "رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Rabbanā atmim lanā nūranā waghfir lanā, innaka 'alā kulli shay'in qadīr",
+  "en": "Our Lord, perfect for us our light and forgive us. Indeed, You are over all things capable.",
+  "ex": "The du'a of the believers on the Day of Judgement, as their light runs before them — the 'nur' of Nur Du'a.",
+  "src": "Qur'an 66:8 (at-Taḥrīm)"
+ },
+ {
+  "id": "quranic-065",
+  "cat": "quranic",
+  "sub": "Hereafter",
+  "tags": [
+   "Guidance",
+   "Hardship"
+  ],
+  "title": "A house with You in Paradise (Asiyah)",
+  "ar": "رَبِّ ابْنِ لِي عِندَكَ بَيْتًا فِي الْجَنَّةِ",
+  "tr": "Rabbibni lī 'indaka baytan fil-jannah",
+  "en": "My Lord, build for me near You a house in Paradise.",
+  "ex": "The du'a of Asiyah, wife of Pharaoh, under persecution.",
+  "src": "Qur'an 66:11 (at-Taḥrīm)"
+ },
+ {
+  "id": "quranic-066",
+  "cat": "quranic",
+  "sub": "Family",
+  "tags": [
+   "Family",
+   "Forgiveness"
+  ],
+  "title": "Forgive me, my parents and my household (Nuh)",
+  "ar": "رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+  "tr": "Rabbighfir lī wa liwālidayya wa liman dakhala baytiya mu'minaw-wa lil-mu'minīna wal-mu'mināt",
+  "en": "My Lord, forgive me and my parents and whoever enters my house a believer, and the believing men and believing women.",
+  "ex": "Nuh's du'a for his family and all believers.",
+  "src": "Qur'an 71:28 (Nūḥ)"
+ },
+ {
+  "id": "quranic-067",
+  "cat": "quranic",
+  "sub": "Trust",
+  "tags": [
+   "Provision",
+   "Gratitude"
+  ],
+  "title": "My Lord is the best of providers",
+  "ar": "وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+  "tr": "Wa may-yattaqillāha yaj'al lahū makhrajā. Wa yarzuqhu min ḥaythu lā yaḥtasib, wa may-yatawakkal 'alallāhi fahuwa ḥasbuh",
+  "en": "And whoever fears Allah — He will make for him a way out, and will provide for him from where he does not expect. And whoever relies upon Allah — He is sufficient for him.",
+  "ex": "Not a du'a in form but a promise to recite with hope in hardship, job loss or debt.",
+  "src": "Qur'an 65:2–3 (aṭ-Ṭalāq)"
+ },
+ {
+  "id": "quranic-068",
+  "cat": "quranic",
+  "sub": "Ease",
+  "tags": [
+   "Hardship",
+   "Anxiety"
+  ],
+  "title": "With hardship comes ease",
+  "ar": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+  "tr": "Fa inna ma'al-'usri yusrā. Inna ma'al-'usri yusrā",
+  "en": "For indeed, with hardship will be ease. Indeed, with hardship will be ease.",
+  "ex": "A verse of reassurance to recite when life feels heavy — repeated twice by Allah for emphasis.",
+  "src": "Qur'an 94:5–6 (ash-Sharḥ)"
+ },
+ {
+  "id": "special-001",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Protection"
+  ],
+  "title": "The travel du'a",
+  "ar": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ",
+  "tr": "Allāhu akbar, Allāhu akbar, Allāhu akbar. Subḥānal-ladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn, wa innā ilā Rabbinā lamunqalibūn. Allāhumma innā nas'aluka fī safarinā hādhal-birra wat-taqwā, wa minal-'amali mā tarḍā. Allāhumma hawwin 'alaynā safaranā hādhā waṭwi 'annā bu'dah. Allāhumma antaṣ-ṣāḥibu fis-safar, wal-khalīfatu fil-ahl. Allāhumma innī a'ūdhu bika min wa'thā'is-safar, wa ka'ābatil-manẓar, wa sū'il-munqalabi fil-māli wal-ahl",
+  "en": "Allah is the Greatest (3x). Glory be to the One who subjected this to us, for we could never have done it ourselves, and to our Lord we shall return. O Allah, we ask You on this journey for righteousness, piety and deeds that please You. O Allah, make this journey easy and shorten its distance. O Allah, You are the Companion on the journey and the Guardian of the family. O Allah, I seek refuge in You from the hardship of travel, distressing sights, and an evil return to wealth and family.",
+  "ex": "Said when setting off on a journey, once seated in the vehicle.",
+  "src": "Ṣaḥīḥ Muslim 1342"
+ },
+ {
+  "id": "special-002",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Gratitude"
+  ],
+  "title": "Returning from a journey",
+  "ar": "آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ",
+  "tr": "Āyibūn, tā'ibūn, 'ābidūn, li-Rabbinā ḥāmidūn",
+  "en": "We return, repentant, worshipping, and praising our Lord.",
+  "ex": "Added to the travel du'a on the way home.",
+  "src": "Ṣaḥīḥ Muslim 1342"
+ },
+ {
+  "id": "special-003",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Protection"
+  ],
+  "title": "Entering a town or city",
+  "ar": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ السَّبْعِ وَمَا أَظْلَلْنَ، وَرَبَّ الْأَرَضِينَ السَّبْعِ وَمَا أَقْلَلْنَ، وَرَبَّ الشَّيَاطِينِ وَمَا أَضْلَلْنَ، وَرَبَّ الرِّيَاحِ وَمَا ذَرَيْنَ، أَسْأَلُكَ خَيْرَ هَذِهِ الْقَرْيَةِ وَخَيْرَ أَهْلِهَا وَخَيْرَ مَا فِيهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ أَهْلِهَا وَشَرِّ مَا فِيهَا",
+  "tr": "Allāhumma Rabbas-samāwātis-sab'i wa mā aẓlaln, wa Rabbal-araḍīnas-sab'i wa mā aqlaln, wa Rabbash-shayāṭīni wa mā aḍlaln, wa Rabbar-riyāḥi wa mā dharayn, as'aluka khayra hādhihil-qaryati wa khayra ahlihā wa khayra mā fīhā, wa a'ūdhu bika min sharrihā wa sharri ahlihā wa sharri mā fīhā",
+  "en": "O Allah, Lord of the seven heavens and all they shade, Lord of the seven earths and all they carry, Lord of the devils and all they misguide, Lord of the winds and all they scatter: I ask You for the good of this town, the good of its people and the good within it, and I seek refuge in You from its evil, the evil of its people and the evil within it.",
+  "ex": "The Prophet ﷺ would say this on seeing a town he wished to enter.",
+  "src": "an-Nasā'ī, 'Amal al-Yawm wal-Laylah 544; al-Ḥākim 2/100 (ḥasan)"
+ },
+ {
+  "id": "special-004",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Protection"
+  ],
+  "title": "Stopping at a place",
+  "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+  "tr": "A'ūdhu bikalimātillāhit-tāmmāti min sharri mā khalaq",
+  "en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+  "ex": "Whoever stops at a place and says this, nothing will harm him until he leaves — for hotels and rest stops.",
+  "src": "Ṣaḥīḥ Muslim 2708"
+ },
+ {
+  "id": "special-005",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Family"
+  ],
+  "title": "Traveller bidding farewell",
+  "ar": "أَسْتَوْدِعُكُمُ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ",
+  "tr": "Astawdi'ukumullāhal-ladhī lā taḍī'u wadā'i'uh",
+  "en": "I leave you in the care of Allah, whose trusts are never lost.",
+  "ex": "Said by the traveller to those staying behind.",
+  "src": "Sunan Ibn Mājah 2825 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-006",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Family"
+  ],
+  "title": "Seeing off a traveller",
+  "ar": "أَسْتَوْدِعُ اللَّهَ دِينَكَ، وَأَمَانَتَكَ، وَخَوَاتِيمَ عَمَلِكَ",
+  "tr": "Astawdi'ullāha dīnak, wa amānatak, wa khawātīma 'amalik",
+  "en": "I entrust to Allah your religion, your trust, and the conclusion of your deeds.",
+  "ex": "Said by those staying behind to the traveller.",
+  "src": "Jāmi' at-Tirmidhī 3443; Sunan Abī Dāwūd 2600 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-007",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel",
+   "Family"
+  ],
+  "title": "Du'a for a traveller's provisions",
+  "ar": "زَوَّدَكَ اللَّهُ التَّقْوَى، وَغَفَرَ ذَنْبَكَ، وَيَسَّرَ لَكَ الْخَيْرَ حَيْثُمَا كُنْتَ",
+  "tr": "Zawwadakallāhut-taqwā, wa ghafara dhanbak, wa yassara lakal-khayra ḥaythumā kunt",
+  "en": "May Allah give you piety as provision, forgive your sins, and make good easy for you wherever you are.",
+  "ex": "The Prophet ﷺ said this to a man setting out on a journey.",
+  "src": "Jāmi' at-Tirmidhī 3444 (ḥasan)"
+ },
+ {
+  "id": "special-008",
+  "cat": "special",
+  "sub": "Travel",
+  "tags": [
+   "Travel"
+  ],
+  "title": "Going up and coming down",
+  "ar": "اللَّهُ أَكْبَرُ — سُبْحَانَ اللَّهِ",
+  "tr": "Allāhu akbar — Subḥānallāh",
+  "en": "Allah is the Greatest (when ascending) — Glory be to Allah (when descending).",
+  "ex": "The Companions said takbir when climbing and tasbih when descending — e.g. on take-off and landing.",
+  "src": "Ṣaḥīḥ al-Bukhārī 2993"
+ },
+ {
+  "id": "special-009",
+  "cat": "special",
+  "sub": "Illness",
+  "tags": [
+   "Health"
+  ],
+  "title": "Visiting the sick",
+  "ar": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  "tr": "Lā ba's, ṭahūrun in shā' Allāh",
+  "en": "No harm — it is a purification, if Allah wills.",
+  "ex": "The Prophet ﷺ said this when visiting a sick person.",
+  "src": "Ṣaḥīḥ al-Bukhārī 3616"
+ },
+ {
+  "id": "special-010",
+  "cat": "special",
+  "sub": "Illness",
+  "tags": [
+   "Health"
+  ],
+  "title": "Asking Allah to cure someone (7 times)",
+  "ar": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+  "tr": "As'alullāhal-'aẓīma Rabbal-'arshil-'aẓīmi an yashfiyak",
+  "en": "I ask Allah the Mighty, Lord of the Mighty Throne, to cure you.",
+  "ex": "Said seven times for a sick person whose time has not come, and Allah will cure him.",
+  "src": "Sunan Abī Dāwūd 3106; Jāmi' at-Tirmidhī 2083 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-011",
+  "cat": "special",
+  "sub": "Illness",
+  "tags": [
+   "Health"
+  ],
+  "title": "Ruqyah: Lord of mankind, remove the harm",
+  "ar": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+  "tr": "Allāhumma Rabban-nās, adhhibil-ba's, ishfi antash-Shāfī, lā shifā'a illā shifā'uk, shifā'an lā yughādiru saqamā",
+  "en": "O Allah, Lord of mankind, remove the harm and heal, for You are the Healer. There is no healing but Your healing — a healing that leaves no illness behind.",
+  "ex": "The Prophet ﷺ wiped the sick with his right hand while saying this.",
+  "src": "Ṣaḥīḥ al-Bukhārī 5743; Ṣaḥīḥ Muslim 2191"
+ },
+ {
+  "id": "special-012",
+  "cat": "special",
+  "sub": "Illness",
+  "tags": [
+   "Health"
+  ],
+  "title": "For pain in the body",
+  "ar": "بِسْمِ اللَّهِ (٣)، أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ (٧)",
+  "tr": "Bismillāh (3x). A'ūdhu billāhi wa qudratihi min sharri mā ajidu wa uḥādhir (7x)",
+  "en": "In the name of Allah (three times). I seek refuge in Allah and His power from the evil of what I feel and what I fear (seven times).",
+  "ex": "Place your hand on the place of pain and say this.",
+  "src": "Ṣaḥīḥ Muslim 2202"
+ },
+ {
+  "id": "special-013",
+  "cat": "special",
+  "sub": "Illness",
+  "tags": [
+   "Health",
+   "Protection"
+  ],
+  "title": "Ruqyah of Jibril",
+  "ar": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِسْمِ اللَّهِ أَرْقِيكَ",
+  "tr": "Bismillāhi arqīk, min kulli shay'in yu'dhīk, min sharri kulli nafsin aw 'ayni ḥāsid, Allāhu yashfīk, bismillāhi arqīk",
+  "en": "In the name of Allah I perform ruqyah for you, from everything that harms you, from the evil of every soul or envious eye. May Allah heal you. In the name of Allah I perform ruqyah for you.",
+  "ex": "Jibril recited this over the Prophet ﷺ when he was ill.",
+  "src": "Ṣaḥīḥ Muslim 2186"
+ },
+ {
+  "id": "special-014",
+  "cat": "special",
+  "sub": "Illness",
+  "tags": [
+   "Health",
+   "Grief"
+  ],
+  "title": "When gravely ill",
+  "ar": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَأَلْحِقْنِي بِالرَّفِيقِ الْأَعْلَى",
+  "tr": "Allāhummaghfir lī, warḥamnī, wa alḥiqnī bir-rafīqil-a'lā",
+  "en": "O Allah, forgive me, have mercy on me, and join me with the highest companions.",
+  "ex": "Among the last words of the Prophet ﷺ. Do not wish for death; if one must, say 'O Allah, keep me alive while life is better for me…' (Bukhari 5671).",
+  "src": "Ṣaḥīḥ al-Bukhārī 5674; Ṣaḥīḥ Muslim 2444"
+ },
+ {
+  "id": "special-015",
+  "cat": "special",
+  "sub": "Illness",
+  "tags": [
+   "Protection",
+   "Children"
+  ],
+  "title": "Fearing the evil eye on something you admire",
+  "ar": "اللَّهُمَّ بَارِكْ عَلَيْهِ",
+  "tr": "Allāhumma bārik 'alayh",
+  "en": "O Allah, bless him (or it).",
+  "ex": "The Prophet ﷺ said: when you see something you like in your brother, pray for blessing for him.",
+  "src": "Sunan Ibn Mājah 3509; Muwaṭṭa' Mālik 1679 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-016",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief",
+   "Hardship"
+  ],
+  "title": "When a calamity strikes",
+  "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+  "tr": "Innā lillāhi wa innā ilayhi rāji'ūn. Allāhumma'jurnī fī muṣībatī, wa akhlif lī khayran minhā",
+  "en": "We belong to Allah and to Him we shall return. O Allah, reward me in my affliction and replace it for me with something better.",
+  "ex": "Umm Salamah said this when her husband died, and Allah replaced him with the Prophet ﷺ.",
+  "src": "Ṣaḥīḥ Muslim 918; Qur'an 2:156"
+ },
+ {
+  "id": "special-017",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief"
+  ],
+  "title": "Closing the eyes of the deceased",
+  "ar": "اللَّهُمَّ اغْفِرْ لَهُ، وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ",
+  "tr": "Allāhummaghfir lahu, warfa' darajatahu fil-mahdiyyīn, wakhlufhu fī 'aqibihi fil-ghābirīn, waghfir lanā wa lahu yā Rabbal-'ālamīn, wafsaḥ lahu fī qabrihi, wa nawwir lahu fīh",
+  "en": "O Allah, forgive him, raise his rank among the rightly guided, be a successor for those he leaves behind, forgive us and him, O Lord of the worlds, make his grave spacious and fill it with light for him.",
+  "ex": "Said by the Prophet ﷺ when he closed the eyes of Abu Salamah. You may say the deceased's name.",
+  "src": "Ṣaḥīḥ Muslim 920"
+ },
+ {
+  "id": "special-018",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief",
+   "Forgiveness"
+  ],
+  "title": "Janazah prayer: forgive him and have mercy",
+  "ar": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ",
+  "tr": "Allāhummaghfir lahu warḥamhu, wa 'āfihi wa'fu 'anhu, wa akrim nuzulahu, wa wassi' mudkhalahu, waghsilhu bil-mā'i wath-thalji wal-barad, wa naqqihi minal-khaṭāyā kamā naqqaytath-thawbal-abyaḍa minad-danas, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, wa zawjan khayran min zawjih, wa adkhilhul-jannah, wa a'idhhu min 'adhābil-qabri wa 'adhābin-nār",
+  "en": "O Allah, forgive him and have mercy on him, keep him safe and pardon him, honour his reception and widen his entrance. Wash him with water, snow and hail, and cleanse him of sins as a white garment is cleansed of dirt. Give him a home better than his home, a family better than his family and a spouse better than his spouse. Admit him to Paradise and protect him from the punishment of the grave and of the Fire.",
+  "ex": "Said after the third takbir of the funeral prayer. For a woman use lahā / -hā.",
+  "src": "Ṣaḥīḥ Muslim 963"
+ },
+ {
+  "id": "special-019",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief",
+   "Forgiveness"
+  ],
+  "title": "Janazah: for our living and our dead",
+  "ar": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ، اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ، وَلَا تُضِلَّنَا بَعْدَهُ",
+  "tr": "Allāhummaghfir liḥayyinā wa mayyitinā, wa shāhidinā wa ghā'ibinā, wa ṣaghīrinā wa kabīrinā, wa dhakarinā wa unthānā. Allāhumma man aḥyaytahu minnā fa-aḥyihi 'alal-islām, wa man tawaffaytahu minnā fatawaffahu 'alal-īmān. Allāhumma lā taḥrimnā ajrah, wa lā tuḍillanā ba'dah",
+  "en": "O Allah, forgive our living and our dead, those present and absent, our young and old, our males and females. O Allah, whoever You keep alive among us, keep him alive on Islam, and whoever You take, take him upon faith. O Allah, do not deprive us of his reward and do not let us go astray after him.",
+  "ex": "Another du'a for the funeral prayer.",
+  "src": "Sunan Abī Dāwūd 3201; Sunan Ibn Mājah 1498 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-020",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief",
+   "Family"
+  ],
+  "title": "Offering condolence",
+  "ar": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+  "tr": "Inna lillāhi mā akhadh, wa lahu mā a'ṭā, wa kullu shay'in 'indahu bi-ajalin musammā, faltaṣbir waltaḥtasib",
+  "en": "To Allah belongs what He took and what He gave, and everything with Him has an appointed time; so be patient and hope for reward.",
+  "ex": "The Prophet ﷺ sent this message to his grieving daughter.",
+  "src": "Ṣaḥīḥ al-Bukhārī 1284; Ṣaḥīḥ Muslim 923"
+ },
+ {
+  "id": "special-021",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief"
+  ],
+  "title": "Placing the deceased in the grave",
+  "ar": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ",
+  "tr": "Bismillāhi wa 'alā sunnati rasūlillāh",
+  "en": "In the name of Allah and according to the Sunnah of the Messenger of Allah.",
+  "ex": "Said when lowering the body into the grave.",
+  "src": "Sunan Abī Dāwūd 3213; Jāmi' at-Tirmidhī 1046 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-022",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief",
+   "Forgiveness"
+  ],
+  "title": "After burial — make him firm",
+  "ar": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ",
+  "tr": "Allāhummaghfir lah, Allāhumma thabbit-h",
+  "en": "O Allah, forgive him. O Allah, make him firm.",
+  "ex": "The Prophet ﷺ said: ask forgiveness for your brother and ask for him to be firm, for he is now being questioned.",
+  "src": "Sunan Abī Dāwūd 3221 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-023",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief"
+  ],
+  "title": "Visiting the graves",
+  "ar": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ، نَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+  "tr": "As-salāmu 'alaykum ahlad-diyāri minal-mu'minīna wal-muslimīn, wa innā in shā' Allāhu bikum lāḥiqūn, nas'alullāha lanā wa lakumul-'āfiyah",
+  "en": "Peace be upon you, O inhabitants of these dwellings, believers and Muslims. We shall, if Allah wills, join you. We ask Allah for wellbeing for us and for you.",
+  "ex": "Taught by the Prophet ﷺ for visiting a cemetery.",
+  "src": "Ṣaḥīḥ Muslim 975"
+ },
+ {
+  "id": "special-024",
+  "cat": "special",
+  "sub": "Death & Grief",
+  "tags": [
+   "Grief",
+   "Children"
+  ],
+  "title": "Janazah of a child",
+  "ar": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا",
+  "tr": "Allāhummaj'alhu lanā faraṭan wa salafan wa ajrā",
+  "en": "O Allah, make him a forerunner for us, one gone ahead, and a reward.",
+  "ex": "Reported from al-Hasan al-Basri for the funeral prayer of a child; comfort for grieving parents.",
+  "src": "Ṣaḥīḥ al-Bukhārī (mu'allaq), Kitāb al-Janā'iz 65 (athar)"
+ },
+ {
+  "id": "special-025",
+  "cat": "special",
+  "sub": "Marriage",
+  "tags": [
+   "Marriage",
+   "Family"
+  ],
+  "title": "Congratulating a newlywed",
+  "ar": "بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+  "tr": "Bārakallāhu lak, wa bāraka 'alayk, wa jama'a baynakumā fī khayr",
+  "en": "May Allah bless you, shower blessings upon you, and join you both in goodness.",
+  "ex": "The Sunnah greeting at a wedding — beautiful for cards and messages.",
+  "src": "Sunan Abī Dāwūd 2130; Jāmi' at-Tirmidhī 1091 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-026",
+  "cat": "special",
+  "sub": "Marriage",
+  "tags": [
+   "Marriage",
+   "Protection"
+  ],
+  "title": "On the wedding night",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا جَبَلْتَهَا عَلَيْهِ",
+  "tr": "Allāhumma innī as'aluka khayrahā wa khayra mā jabaltahā 'alayh, wa a'ūdhu bika min sharrihā wa sharri mā jabaltahā 'alayh",
+  "en": "O Allah, I ask You for her good and the good of the nature You have given her, and I seek refuge in You from her evil and the evil of the nature You have given her.",
+  "ex": "Said by the husband, placing his hand on his bride's forehead.",
+  "src": "Sunan Abī Dāwūd 2160; Sunan Ibn Mājah 1918 (ḥasan)"
+ },
+ {
+  "id": "special-027",
+  "cat": "special",
+  "sub": "Marriage",
+  "tags": [
+   "Marriage",
+   "Protection",
+   "Children"
+  ],
+  "title": "Before marital intimacy",
+  "ar": "بِسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا",
+  "tr": "Bismillāh. Allāhumma jannibnash-shayṭān, wa jannibish-shayṭāna mā razaqtanā",
+  "en": "In the name of Allah. O Allah, keep Satan away from us and keep Satan away from what You provide us.",
+  "ex": "If a child is decreed from that union, Satan will never harm him.",
+  "src": "Ṣaḥīḥ al-Bukhārī 141; Ṣaḥīḥ Muslim 1434"
+ },
+ {
+  "id": "special-028",
+  "cat": "special",
+  "sub": "Marriage",
+  "tags": [
+   "Marriage",
+   "Family"
+  ],
+  "title": "Making peace between spouses",
+  "ar": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ",
+  "tr": "Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata a'yun",
+  "en": "Our Lord, grant us from among our spouses and offspring comfort to our eyes.",
+  "ex": "A short form to recite together when the home needs tenderness (full du'a in Quranic Du'a).",
+  "src": "Qur'an 25:74 (excerpt)"
+ },
+ {
+  "id": "special-029",
+  "cat": "special",
+  "sub": "Children & Birth",
+  "tags": [
+   "Children",
+   "Family"
+  ],
+  "title": "Congratulating on a newborn",
+  "ar": "بَارَكَ اللَّهُ لَكَ فِي الْمَوْهُوبِ لَكَ، وَشَكَرْتَ الْوَاهِبَ، وَبَلَغَ أَشُدَّهُ، وَرُزِقْتَ بِرَّهُ",
+  "tr": "Bārakallāhu laka fil-mawhūbi lak, wa shakartal-wāhib, wa balagha ashuddah, wa ruziqta birrah",
+  "en": "May Allah bless you in what He has given you; may you thank the Giver; may the child reach maturity, and may you be granted his kindness.",
+  "ex": "Reported from al-Hasan al-Basri. The reply: Bārakallāhu laka wa bāraka 'alayk.",
+  "src": "Ibn al-Mundhir, cited in al-Adhkār of an-Nawawī (athar)"
+ },
+ {
+  "id": "special-030",
+  "cat": "special",
+  "sub": "Children & Birth",
+  "tags": [
+   "Children",
+   "Protection"
+  ],
+  "title": "Protecting children (ruqyah of Ibrahim)",
+  "ar": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+  "tr": "U'īdhukumā bikalimātillāhit-tāmmah, min kulli shayṭānin wa hāmmah, wa min kulli 'aynin lāmmah",
+  "en": "I seek protection for you both in the perfect words of Allah from every devil and harmful creature, and from every harmful eye.",
+  "ex": "The Prophet ﷺ said this over al-Hasan and al-Husayn; Ibrahim said it over Isma'il and Ishaq. For one child: u'īdhuka (boy) / u'īdhuki (girl).",
+  "src": "Ṣaḥīḥ al-Bukhārī 3371"
+ },
+ {
+  "id": "special-031",
+  "cat": "special",
+  "sub": "Children & Birth",
+  "tags": [
+   "Children",
+   "Gratitude"
+  ],
+  "title": "At the 'aqiqah",
+  "ar": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ، اللَّهُمَّ مِنْكَ وَلَكَ، هَذِهِ عَقِيقَةُ فُلَانٍ",
+  "tr": "Bismillāhi wallāhu akbar, Allāhumma minka wa lak, hādhihi 'aqīqatu fulān",
+  "en": "In the name of Allah, Allah is the Greatest. O Allah, from You and for You; this is the 'aqiqah of (child's name).",
+  "ex": "Said when slaughtering for the 'aqiqah, on the seventh day after birth.",
+  "src": "as-Sunan al-Kubrā of al-Bayhaqī 9/303 (ḥasan per an-Nawawī; graded weak by others)"
+ },
+ {
+  "id": "special-032",
+  "cat": "special",
+  "sub": "Children & Birth",
+  "tags": [
+   "Children",
+   "Family",
+   "Hardship"
+  ],
+  "title": "For an expectant mother and easy delivery",
+  "ar": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+  "tr": "Allāhumma lā sahla illā mā ja'altahu sahlā, wa anta taj'alul-ḥazna idhā shi'ta sahlā",
+  "en": "O Allah, nothing is easy except what You make easy, and You make the difficult easy if You will.",
+  "ex": "A general du'a for ease, commonly made during pregnancy and labour (no specific du'a for labour is authentically reported).",
+  "src": "Ṣaḥīḥ Ibn Ḥibbān 974 (ṣaḥīḥ)"
+ },
+ {
+  "id": "special-033",
+  "cat": "special",
+  "sub": "Hardship",
+  "tags": [
+   "Hardship",
+   "Grief"
+  ],
+  "title": "When something bad happens",
+  "ar": "قَدَّرَ اللَّهُ وَمَا شَاءَ فَعَلَ",
+  "tr": "Qaddarallāhu wa mā shā'a fa'al",
+  "en": "Allah has decreed, and what He wills He does.",
+  "ex": "Do not say 'if only I had done…', for 'if only' opens the door to Satan.",
+  "src": "Ṣaḥīḥ Muslim 2664"
+ },
+ {
+  "id": "special-034",
+  "cat": "special",
+  "sub": "Hardship",
+  "tags": [
+   "Hardship",
+   "Gratitude"
+  ],
+  "title": "On hearing displeasing news",
+  "ar": "الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ",
+  "tr": "Alḥamdu lillāhi 'alā kulli ḥāl",
+  "en": "All praise is for Allah in every circumstance.",
+  "ex": "The Prophet ﷺ said this when something he disliked happened.",
+  "src": "Sunan Ibn Mājah 3803 (ḥasan)"
+ },
+ {
+  "id": "special-035",
+  "cat": "special",
+  "sub": "Hardship",
+  "tags": [
+   "Hardship",
+   "Health"
+  ],
+  "title": "Against an oppressor",
+  "ar": "اللَّهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي، وَاجْعَلْهُمَا الْوَارِثَ مِنِّي، وَانْصُرْنِي عَلَى مَنْ يَظْلِمُنِي، وَخُذْ مِنْهُ بِثَأْرِي",
+  "tr": "Allāhumma matti'nī bisam'ī wa baṣarī, waj'alhumal-wāritha minnī, wanṣurnī 'alā man yaẓlimunī, wa khudh minhu bitha'rī",
+  "en": "O Allah, let me enjoy my hearing and sight and let them remain with me until death; support me against whoever wrongs me, and take my due from him.",
+  "ex": "The du'a of the oppressed has no barrier between it and Allah.",
+  "src": "Jāmi' at-Tirmidhī 3604 (ḥasan)"
+ },
+ {
+  "id": "special-036",
+  "cat": "special",
+  "sub": "Hardship",
+  "tags": [
+   "Guidance",
+   "Anxiety"
+  ],
+  "title": "When doubts about faith arise",
+  "ar": "آمَنْتُ بِاللَّهِ وَرُسُلِهِ",
+  "tr": "Āmantu billāhi wa rusulih",
+  "en": "I believe in Allah and His messengers.",
+  "ex": "When whispers of doubt come, seek refuge in Allah, stop pursuing them, and say this.",
+  "src": "Ṣaḥīḥ Muslim 134"
+ },
+ {
+  "id": "special-037",
+  "cat": "special",
+  "sub": "Hardship",
+  "tags": [
+   "Hardship",
+   "Anxiety"
+  ],
+  "title": "Relief from debt and distress",
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ",
+  "tr": "Allāhumma innī a'ūdhu bika minal-ma'thami wal-maghram",
+  "en": "O Allah, I seek refuge in You from sin and from debt.",
+  "ex": "The Prophet ﷺ said a man in debt speaks and lies, promises and breaks it — so he often sought refuge from debt.",
+  "src": "Ṣaḥīḥ al-Bukhārī 832; Ṣaḥīḥ Muslim 589"
+ },
+ {
+  "id": "special-038",
+  "cat": "special",
+  "sub": "Failure & Setbacks",
+  "tags": [
+   "Hardship",
+   "Forgiveness"
+  ],
+  "title": "After a failure or a sin — turn back",
+  "ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي، إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+  "tr": "Allāhumma innī ẓalamtu nafsī faghfir lī, innahu lā yaghfirudh-dhunūba illā ant",
+  "en": "O Allah, I have wronged myself, so forgive me; none forgives sins except You.",
+  "ex": "No servant sins, then purifies himself, prays two rak'ahs and seeks forgiveness, except that Allah forgives him (Abu Dawud 1521).",
+  "src": "Sunan Abī Dāwūd 1521 (ṣaḥīḥ); cf. Ṣaḥīḥ al-Bukhārī 834"
+ },
+ {
+  "id": "special-039",
+  "cat": "special",
+  "sub": "Failure & Setbacks",
+  "tags": [
+   "Hardship",
+   "Anxiety"
+  ],
+  "title": "When plans fall apart",
+  "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+  "tr": "Allāhumma raḥmataka arjū falā takilnī ilā nafsī ṭarfata 'ayn",
+  "en": "O Allah, it is Your mercy I hope for, so do not leave me to myself even for the blink of an eye.",
+  "ex": "A short form of the du'a of distress — for exam results, job rejections and lost deals.",
+  "src": "Sunan Abī Dāwūd 5090 (ḥasan, excerpt)"
+ },
+ {
+  "id": "special-040",
+  "cat": "special",
+  "sub": "Failure & Setbacks",
+  "tags": [
+   "Hardship",
+   "Gratitude"
+  ],
+  "title": "Contentment with Allah's decree",
+  "ar": "رَضِيتُ بِاللَّهِ رَبًّا",
+  "tr": "Raḍītu billāhi Rabbā",
+  "en": "I am content with Allah as my Lord.",
+  "ex": "A reminder that what missed you was never meant for you, and what reached you could never have missed you (Abu Dawud 4699).",
+  "src": "Ṣaḥīḥ Muslim 34, 386 (wording)"
+ },
+ {
+  "id": "special-041",
+  "cat": "special",
+  "sub": "Failure & Setbacks",
+  "tags": [
+   "Hardship",
+   "Provision"
+  ],
+  "title": "Asking Allah to replace a loss",
+  "ar": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+  "tr": "Allāhumma'jurnī fī muṣībatī wa akhlif lī khayran minhā",
+  "en": "O Allah, reward me in my affliction and replace it for me with something better.",
+  "ex": "For losing a job, money, a chance or anything dear — Allah replaces with better.",
+  "src": "Ṣaḥīḥ Muslim 918 (excerpt)"
+ },
+ {
+  "id": "special-042",
+  "cat": "special",
+  "sub": "Weather & Nature",
+  "tags": [
+   "Gratitude",
+   "Provision"
+  ],
+  "title": "When it rains",
+  "ar": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+  "tr": "Allāhumma ṣayyiban nāfi'ā",
+  "en": "O Allah, [make it] a beneficial downpour.",
+  "ex": "The time of rainfall is a time when du'a is answered.",
+  "src": "Ṣaḥīḥ al-Bukhārī 1032"
+ },
+ {
+  "id": "special-043",
+  "cat": "special",
+  "sub": "Weather & Nature",
+  "tags": [
+   "Gratitude"
+  ],
+  "title": "After rainfall",
+  "ar": "مُطِرْنَا بِفَضْلِ اللَّهِ وَرَحْمَتِهِ",
+  "tr": "Muṭirnā bifaḍlillāhi wa raḥmatih",
+  "en": "We have been given rain by the grace and mercy of Allah.",
+  "ex": "Attributing rain to Allah's grace, not to the stars.",
+  "src": "Ṣaḥīḥ al-Bukhārī 846; Ṣaḥīḥ Muslim 71"
+ },
+ {
+  "id": "special-044",
+  "cat": "special",
+  "sub": "Weather & Nature",
+  "tags": [
+   "Protection",
+   "Hardship"
+  ],
+  "title": "Heavy rain or floods",
+  "ar": "اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا، اللَّهُمَّ عَلَى الْآكَامِ وَالظِّرَابِ، وَبُطُونِ الْأَوْدِيَةِ، وَمَنَابِتِ الشَّجَرِ",
+  "tr": "Allāhumma ḥawālaynā wa lā 'alaynā, Allāhumma 'alal-ākāmi waẓ-ẓirāb, wa buṭūnil-awdiyah, wa manābitish-shajar",
+  "en": "O Allah, around us and not upon us. O Allah, upon the hills and mountains, the valleys and where trees grow.",
+  "ex": "The Prophet ﷺ said this when rain became excessive.",
+  "src": "Ṣaḥīḥ al-Bukhārī 1013; Ṣaḥīḥ Muslim 897"
+ },
+ {
+  "id": "special-045",
+  "cat": "special",
+  "sub": "Weather & Nature",
+  "tags": [
+   "Provision",
+   "Hardship"
+  ],
+  "title": "Asking for rain",
+  "ar": "اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا",
+  "tr": "Allāhumma aghithnā, Allāhumma aghithnā, Allāhumma aghithnā",
+  "en": "O Allah, send us rain. O Allah, send us rain. O Allah, send us rain.",
+  "ex": "Said by the Prophet ﷺ on the minbar during drought.",
+  "src": "Ṣaḥīḥ al-Bukhārī 1014; Ṣaḥīḥ Muslim 897"
+ },
+ {
+  "id": "special-046",
+  "cat": "special",
+  "sub": "Weather & Nature",
+  "tags": [
+   "Protection"
+  ],
+  "title": "When the wind blows strongly",
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَخَيْرَ مَا فِيهَا، وَخَيْرَ مَا أُرْسِلَتْ بِهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ مَا فِيهَا، وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+  "tr": "Allāhumma innī as'aluka khayrahā, wa khayra mā fīhā, wa khayra mā ursilat bih, wa a'ūdhu bika min sharrihā, wa sharri mā fīhā, wa sharri mā ursilat bih",
+  "en": "O Allah, I ask You for its good, the good within it and the good it was sent with; and I seek refuge in You from its evil, the evil within it and the evil it was sent with.",
+  "ex": "For storms and strong winds.",
+  "src": "Ṣaḥīḥ Muslim 899"
+ },
+ {
+  "id": "special-047",
+  "cat": "special",
+  "sub": "Weather & Nature",
+  "tags": [
+   "Protection"
+  ],
+  "title": "On hearing thunder",
+  "ar": "سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
+  "tr": "Subḥānal-ladhī yusabbiḥur-ra'du biḥamdihī wal-malā'ikatu min khīfatih",
+  "en": "Glory be to the One whom the thunder glorifies with His praise, as do the angels out of fear of Him.",
+  "ex": "Abdullah ibn al-Zubayr would stop talking and say this on hearing thunder (based on Qur'an 13:13).",
+  "src": "Muwaṭṭa' Mālik 3641; al-Adab al-Mufrad 723 (athar, ṣaḥīḥ)"
+ },
+ {
+  "id": "special-048",
+  "cat": "special",
+  "sub": "Weather & Nature",
+  "tags": [
+   "Guidance",
+   "Gratitude"
+  ],
+  "title": "Seeing the new crescent moon",
+  "ar": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
+  "tr": "Allāhumma ahillahu 'alaynā bil-yumni wal-īmān, was-salāmati wal-islām, Rabbī wa Rabbukallāh",
+  "en": "O Allah, bring it over us with blessing and faith, safety and Islam. My Lord and your Lord is Allah.",
+  "ex": "Said on sighting the new moon — especially for Ramadan and Shawwal.",
+  "src": "Jāmi' at-Tirmidhī 3451 (ḥasan)"
+ },
+ {
+  "id": "special-049",
+  "cat": "special",
+  "sub": "Ramadan & Occasions",
+  "tags": [
+   "Prayer",
+   "Character"
+  ],
+  "title": "When provoked while fasting",
+  "ar": "إِنِّي صَائِمٌ",
+  "tr": "Innī ṣā'im",
+  "en": "I am fasting.",
+  "ex": "If someone insults or fights you while fasting, simply say this (twice).",
+  "src": "Ṣaḥīḥ al-Bukhārī 1894; Ṣaḥīḥ Muslim 1151"
+ },
+ {
+  "id": "special-050",
+  "cat": "special",
+  "sub": "Ramadan & Occasions",
+  "tags": [
+   "Prayer",
+   "Forgiveness"
+  ],
+  "title": "Best du'a on the Day of Arafah",
+  "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "tr": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamd, wa huwa 'alā kulli shay'in qadīr",
+  "en": "None has the right to be worshipped but Allah alone, without partner; His is the dominion and the praise, and He is over all things capable.",
+  "ex": "The best du'a is on the Day of Arafah, and the best thing the prophets said is this.",
+  "src": "Jāmi' at-Tirmidhī 3585 (ḥasan)"
+ },
+ {
+  "id": "special-051",
+  "cat": "special",
+  "sub": "Ramadan & Occasions",
+  "tags": [
+   "Prayer"
+  ],
+  "title": "Talbiyah for Hajj and Umrah",
+  "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
+  "tr": "Labbayk Allāhumma labbayk, labbayka lā sharīka laka labbayk, innal-ḥamda wan-ni'mata laka wal-mulk, lā sharīka lak",
+  "en": "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. All praise, blessings and dominion are Yours; You have no partner.",
+  "ex": "Recited by pilgrims from entering ihram.",
+  "src": "Ṣaḥīḥ al-Bukhārī 1549; Ṣaḥīḥ Muslim 1184"
+ },
+ {
+  "id": "special-052",
+  "cat": "special",
+  "sub": "Ramadan & Occasions",
+  "tags": [
+   "Family",
+   "Gratitude"
+  ],
+  "title": "Eid greeting",
+  "ar": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+  "tr": "Taqabbalallāhu minnā wa minkum",
+  "en": "May Allah accept from us and from you.",
+  "ex": "The Companions greeted one another with this on Eid.",
+  "src": "Reported by Ibn Ḥajar in Fatḥ al-Bārī 2/446 (athar, ḥasan)"
+ },
+ {
+  "id": "special-053",
+  "cat": "special",
+  "sub": "Ramadan & Occasions",
+  "tags": [
+   "Prayer",
+   "Gratitude"
+  ],
+  "title": "At the sacrifice (Qurban)",
+  "ar": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ",
+  "tr": "Bismillāhi wallāhu akbar",
+  "en": "In the name of Allah, and Allah is the Greatest.",
+  "ex": "Said by the Prophet ﷺ when slaughtering his sacrifice. Adding 'Allāhumma minka wa lak' is reported in Abū Dāwūd 2795 (graded weak by al-Albānī).",
+  "src": "Ṣaḥīḥ Muslim 1966"
+ },
+ {
+  "id": "special-054",
+  "cat": "special",
+  "sub": "Hardship",
+  "tags": [
+   "Anxiety",
+   "Sleep"
+  ],
+  "title": "Unable to sleep / insomnia",
+  "ar": "اللَّهُمَّ غَارَتِ النُّجُومُ، وَهَدَأَتِ الْعُيُونُ، وَأَنْتَ حَيٌّ قَيُّومٌ، لَا تَأْخُذُكَ سِنَةٌ وَلَا نَوْمٌ، يَا حَيُّ يَا قَيُّومُ، أَهْدِئْ لَيْلِي، وَأَنِمْ عَيْنِي",
+  "tr": "Allāhumma ghāratin-nujūm, wa hada'atil-'uyūn, wa anta ḥayyun qayyūm, lā ta'khudhuka sinatun wa lā nawm, yā Ḥayyu yā Qayyūm, ahdi' laylī, wa anim 'aynī",
+  "en": "O Allah, the stars have set and eyes have rested, and You are Ever-Living, Sustaining; neither drowsiness nor sleep overtakes You. O Ever-Living, O Sustainer, calm my night and let my eyes sleep.",
+  "ex": "Zayd ibn Thabit complained of sleeplessness and was taught this. Its chain has weakness, so scholars allow it as general du'a.",
+  "src": "Ibn as-Sunnī, 'Amal al-Yawm 743; aṭ-Ṭabarānī (chain has weakness)"
+ },
+ {
+  "id": "special-055",
+  "cat": "special",
+  "sub": "Hardship",
+  "tags": [
+   "Hardship",
+   "Protection"
+  ],
+  "title": "Fear of a ruler or authority",
+  "ar": "اللَّهُ أَكْبَرُ، اللَّهُ أَعَزُّ مِنْ خَلْقِهِ جَمِيعًا، اللَّهُ أَعَزُّ مِمَّا أَخَافُ وَأَحْذَرُ",
+  "tr": "Allāhu akbar, Allāhu a'azzu min khalqihī jamī'ā, Allāhu a'azzu mimmā akhāfu wa aḥdhar",
+  "en": "Allah is the Greatest. Allah is mightier than all His creation. Allah is mightier than what I fear and dread.",
+  "ex": "Reported from Ibn Abbas (excerpt) for facing an intimidating authority.",
+  "src": "al-Adab al-Mufrad 708 (athar, ṣaḥīḥ)"
+ }
+]
