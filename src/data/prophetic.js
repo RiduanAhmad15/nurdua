@@ -1,8 +1,8 @@
-// Nur Du'a dataset — [subcategory, tags, title, arabic, transliteration, translation, explanation, source]
+// Nur Du'a dataset — [subcategory, tags, title, arabic, transliteration, translation, explanation, source, context?]
 module.exports = [
  [
   "Forgiveness",
-  "Forgiveness,Morning,Evening",
+  "Forgiveness,Morning,Evening,Core",
   "Sayyid al-Istighfar — the master of forgiveness",
   "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
   "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa ana 'abduk, wa ana 'alā 'ahdika wa wa'dika mastaṭa't, a'ūdhu bika min sharri mā ṣana't, abū'u laka bini'matika 'alayy, wa abū'u bidhanbī, faghfir lī, fa innahu lā yaghfirudh-dhunūba illā ant",
@@ -39,26 +39,6 @@ module.exports = [
   "I seek forgiveness from Allah, besides whom none has the right to be worshipped, the Ever-Living, the Sustainer, and I repent to Him.",
   "Whoever says this is forgiven, even if he had fled from the battlefield.",
   "Sunan Abī Dāwūd 1517; Jāmi' at-Tirmidhī 3577 (ṣaḥīḥ)"
- ],
- [
-  "Forgiveness",
-  "Forgiveness,Prayer",
-  "Forgive all my sins, small and great",
-  "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
-  "Allāhummaghfir lī dhanbī kullah, diqqahu wa jillah, wa awwalahu wa ākhirah, wa 'alāniyatahu wa sirrah",
-  "O Allah, forgive me all my sins — the small and the great, the first and the last, the open and the secret.",
-  "The Prophet ﷺ said this in his sujud.",
-  "Ṣaḥīḥ Muslim 483"
- ],
- [
-  "Forgiveness",
-  "Forgiveness,Prayer",
-  "Wash my sins with water, snow and hail",
-  "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
-  "Allāhumma bā'id baynī wa bayna khaṭāyāya kamā bā'adta baynal-mashriqi wal-maghrib. Allāhumma naqqinī min khaṭāyāya kamā yunaqqath-thawbul-abyaḍu minad-danas. Allāhummaghsil khaṭāyāya bil-mā'i wath-thalji wal-barad",
-  "O Allah, distance me from my sins as You have distanced the East from the West. O Allah, cleanse me of my sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail.",
-  "The opening du'a the Prophet ﷺ said silently after the first takbir.",
-  "Ṣaḥīḥ al-Bukhārī 744; Ṣaḥīḥ Muslim 598"
  ],
  [
   "Forgiveness",
@@ -383,16 +363,6 @@ module.exports = [
  [
   "Guidance",
   "Guidance",
-  "Istikhara — seeking Allah's choice",
-  "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ",
-  "Allāhumma innī astakhīruka bi'ilmik, wa astaqdiruka biqudratik, wa as'aluka min faḍlikal-'aẓīm, fa innaka taqdiru wa lā aqdir, wa ta'lamu wa lā a'lam, wa anta 'allāmul-ghuyūb. Allāhumma in kunta ta'lamu anna hādhal-amra khayrun lī fī dīnī wa ma'āshī wa 'āqibati amrī faqdurhu lī wa yassirhu lī thumma bārik lī fīh. Wa in kunta ta'lamu anna hādhal-amra sharrun lī fī dīnī wa ma'āshī wa 'āqibati amrī faṣrifhu 'annī waṣrifnī 'anh, waqdur liyal-khayra ḥaythu kāna thumma arḍinī bih",
-  "O Allah, I seek Your guidance by Your knowledge and Your power, and I ask of Your immense bounty; for You are able and I am not, You know and I do not, and You are the Knower of the unseen. O Allah, if You know this matter (name it) is good for me in my religion, my livelihood and my final outcome, decree it for me, make it easy, and bless me in it. And if You know it is bad for me in my religion, livelihood and outcome, turn it away from me and turn me away from it, decree for me the good wherever it is, and make me pleased with it.",
-  "Pray two rak'ahs (non-obligatory), then make this du'a, naming your matter where 'this matter' is said.",
-  "Ṣaḥīḥ al-Bukhārī 1162"
- ],
- [
-  "Guidance",
-  "Guidance",
   "Keep my heart firm on Your religion",
   "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
   "Yā Muqallibal-qulūb, thabbit qalbī 'alā dīnik",
@@ -429,16 +399,6 @@ module.exports = [
   "O Allah, I ask You for guidance, piety, chastity and self-sufficiency.",
   "Four essentials of a good life, in one short du'a.",
   "Ṣaḥīḥ Muslim 2721"
- ],
- [
-  "Guidance",
-  "Guidance",
-  "Guide me in matters of dispute",
-  "اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
-  "Allāhumma Rabba Jibrā'īla wa Mīkā'īla wa Isrāfīl, fāṭiras-samāwāti wal-arḍ, 'ālimal-ghaybi wash-shahādah, anta taḥkumu bayna 'ibādika fīmā kānū fīhi yakhtalifūn, ihdinī limakhtulifa fīhi minal-ḥaqqi bi-idhnik, innaka tahdī man tashā'u ilā ṣirāṭim-mustaqīm",
-  "O Allah, Lord of Jibra'il, Mika'il and Israfil, Originator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants in what they differ. Guide me, by Your permission, to the truth in what they differ about. You guide whom You will to a straight path.",
-  "The Prophet ﷺ opened his night prayer with this.",
-  "Ṣaḥīḥ Muslim 770"
  ],
  [
   "Guidance",
@@ -511,46 +471,6 @@ module.exports = [
   "Sunan Ibn Mājah 3851 (ṣaḥīḥ)"
  ],
  [
-  "Comprehensive",
-  "Guidance,Gratitude",
-  "Praise as befits Your majesty",
-  "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ حَقٌّ",
-  "Allāhumma lakal-ḥamdu anta nūrus-samāwāti wal-arḍi wa man fīhinn, wa lakal-ḥamdu anta qayyimus-samāwāti wal-arḍi wa man fīhinn, wa lakal-ḥamdu antal-ḥaqq, wa wa'dukal-ḥaqq, wa liqā'uka ḥaqq",
-  "O Allah, to You is all praise; You are the Light of the heavens and the earth and all within them. To You is all praise; You are the Sustainer of the heavens and the earth and all within them. To You is all praise; You are the Truth, Your promise is true, and meeting You is true.",
-  "Opening of the Prophet's ﷺ tahajjud du'a (excerpt).",
-  "Ṣaḥīḥ al-Bukhārī 1120; Ṣaḥīḥ Muslim 769"
- ],
- [
-  "Forgiveness",
-  "Forgiveness",
-  "You are Pardoning, You love to pardon",
-  "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
-  "Allāhumma innaka 'afuwwun tuḥibbul-'afwa fa'fu 'annī",
-  "O Allah, You are Pardoning and You love to pardon, so pardon me.",
-  "Taught to Aishah for Laylat al-Qadr — and beloved for every night.",
-  "Jāmi' at-Tirmidhī 3513; Sunan Ibn Mājah 3850 (ṣaḥīḥ)"
- ],
- [
-  "Comprehensive",
-  "Guidance,Prayer",
-  "Du'a in sujud: my face prostrates",
-  "سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
-  "Sajada wajhī lilladhī khalaqah, wa shaqqa sam'ahu wa baṣarah, tabārakallāhu aḥsanul-khāliqīn",
-  "My face prostrates to the One who created it and brought forth its hearing and sight. Blessed is Allah, the best of creators.",
-  "Said by the Prophet ﷺ in sujud.",
-  "Ṣaḥīḥ Muslim 771"
- ],
- [
-  "Comprehensive",
-  "Prayer,Guidance",
-  "In ruku' and sujud",
-  "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
-  "Subḥānakallāhumma Rabbanā wa biḥamdik, Allāhummaghfir lī",
-  "Glory be to You, O Allah our Lord, and praise; O Allah, forgive me.",
-  "The Prophet ﷺ said this often in ruku' and sujud, acting on Surah an-Nasr.",
-  "Ṣaḥīḥ al-Bukhārī 794; Ṣaḥīḥ Muslim 484"
- ],
- [
   "Guidance",
   "Guidance,Knowledge",
   "Beneficial knowledge and refuge from useless",
@@ -579,5 +499,577 @@ module.exports = [
   "O Allah, grant us enough fear of You to stand between us and disobeying You, enough obedience to bring us to Your Paradise, and enough certainty to make the calamities of this world easy for us. Let us enjoy our hearing, sight and strength as long as we live, and make them last until the end. Avenge us against those who wrong us, help us against those who oppose us, let no calamity strike our religion, do not make this world our greatest concern nor the limit of our knowledge, and do not give power over us to those who show us no mercy.",
   "Ibn Umar said the Prophet ﷺ rarely rose from a gathering without making this du'a.",
   "Jāmi' at-Tirmidhī 3502 (ḥasan)"
+ ],
+ [
+  "Prophet Adam",
+  "Forgiveness",
+  "Du'a of Adam and Hawwa",
+  "رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+  "Rabbanā ẓalamnā anfusanā wa il-lam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn",
+  "Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.",
+  "The first repentance of humanity — the words Allah taught Adam.",
+  "Qur'an 7:23 (al-A'rāf)",
+  "After eating from the forbidden tree, Adam and Hawwa blamed no one — they admitted their wrong. Allah taught them these words and accepted their repentance (2:37)."
+ ],
+ [
+  "Prophet Nuh",
+  "Travel,Protection",
+  "Boarding a ship or vessel (Nuh)",
+  "بِسْمِ اللَّهِ مَجْرَاهَا وَمُرْسَاهَا ۚ إِنَّ رَبِّي لَغَفُورٌ رَّحِيمٌ",
+  "Bismillāhi majrēhā wa mursāhā, inna Rabbī laghafūrur-raḥīm",
+  "In the name of Allah is its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.",
+  "Said by Nuh when boarding the Ark — for boats, ferries and cruises.",
+  "Qur'an 11:41 (Hūd)",
+  "As the flood began, Nuh told the believers to board the Ark with these words."
+ ],
+ [
+  "Prophet Nuh",
+  "Forgiveness,Guidance",
+  "Refuge from asking what I don't know (Nuh)",
+  "رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُن مِّنَ الْخَاسِرِينَ",
+  "Rabbi innī a'ūdhu bika an as'alaka mā laysa lī bihī 'ilm, wa illā taghfir lī wa tarḥamnī akum-minal-khāsirīn",
+  "My Lord, I seek refuge in You from asking You that of which I have no knowledge. And unless You forgive me and have mercy on me, I will be among the losers.",
+  "Nuh's humble repentance after asking about his son.",
+  "Qur'an 11:47 (Hūd)",
+  "Nuh asked Allah about his son who refused to board the Ark. When told the son was not of his family in faith, Nuh at once sought refuge and forgiveness."
+ ],
+ [
+  "Prophet Nuh",
+  "Travel,Provision",
+  "A blessed place to land",
+  "رَّبِّ أَنزِلْنِي مُنزَلًا مُّبَارَكًا وَأَنتَ خَيْرُ الْمُنزِلِينَ",
+  "Rabbi anzilnī munzalam-mubārakaw-wa anta khayrul-munzilīn",
+  "My Lord, let me land at a blessed landing place, and You are the best to accommodate [us].",
+  "Taught to Nuh for disembarking — for arriving anywhere: a new home, hotel or city.",
+  "Qur'an 23:29 (al-Mu'minūn)",
+  "Allah taught Nuh to say this when he and the believers settled on the Ark, as they waited to land after the flood."
+ ],
+ [
+  "Prophet Nuh",
+  "Family,Forgiveness",
+  "Forgive me, my parents and my household (Nuh)",
+  "رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+  "Rabbighfir lī wa liwālidayya wa liman dakhala baytiya mu'minaw-wa lil-mu'minīna wal-mu'mināt",
+  "My Lord, forgive me and my parents and whoever enters my house a believer, and the believing men and believing women.",
+  "Nuh's du'a for his family and all believers.",
+  "Qur'an 71:28 (Nūḥ)",
+  "After calling his people for 950 years, Nuh's closing du'a asked forgiveness for his parents, his household and every believer."
+ ],
+ [
+  "Prophet Nuh",
+  "Hardship",
+  "I am overpowered, so help (Nuh)",
+  "أَنِّي مَغْلُوبٌ فَانتَصِرْ",
+  "Annī maghlūbun fantaṣir",
+  "Indeed, I am overpowered, so help.",
+  "A four-word du'a for when you have done all you can and feel defeated.",
+  "Qur'an 54:10 (al-Qamar)",
+  "After centuries of rejection and mockery, Nuh called on his Lord with this — and the gates of heaven opened with the flood."
+ ],
+ [
+  "Prophet Nuh",
+  "Hardship",
+  "Help me, for they have denied me (Nuh)",
+  "رَبِّ انصُرْنِي بِمَا كَذَّبُونِ",
+  "Rabbinṣurnī bimā kadhdhabūn",
+  "My Lord, support me because they have denied me.",
+  "For when you are disbelieved or rejected while standing for the truth.",
+  "Qur'an 23:26 (al-Mu'minūn)",
+  "Nuh's plea when his people called him a madman."
+ ],
+ [
+  "Prophet Hud",
+  "Anxiety,Protection",
+  "I rely on Allah, my Lord and yours (Hud)",
+  "إِنِّي تَوَكَّلْتُ عَلَى اللَّهِ رَبِّي وَرَبِّكُم ۚ مَّا مِن دَابَّةٍ إِلَّا هُوَ آخِذٌ بِنَاصِيَتِهَا ۚ إِنَّ رَبِّي عَلَىٰ صِرَاطٍ مُّسْتَقِيمٍ",
+  "Innī tawakkaltu 'alallāhi Rabbī wa Rabbikum, mā min dābbatin illā huwa ākhidhum bināṣiyatihā, inna Rabbī 'alā ṣirāṭim-mustaqīm",
+  "Indeed, I have relied upon Allah, my Lord and your Lord. There is no creature but that He holds its forelock. Indeed, my Lord is on a straight path.",
+  "Words of total reliance when facing threats or powerful opponents.",
+  "Qur'an 11:56 (Hūd)",
+  "Hud stood alone before the mighty people of 'Ad, who threatened him, and declared his trust in Allah."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Prayer,Gratitude",
+  "Accept from us (Ibrahim & Isma'il)",
+  "رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+  "Rabbanā taqabbal minnā, innaka antas-Samī'ul-'Alīm",
+  "Our Lord, accept this from us. Indeed You are the All-Hearing, the All-Knowing.",
+  "Ibrahim and Isma'il said this while raising the foundations of the Ka'bah — ask it after any good deed.",
+  "Qur'an 2:127 (al-Baqarah)",
+  "Father and son were raising the walls of the Ka'bah — one of history's greatest deeds — yet they asked only that it be accepted."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Family,Guidance,Forgiveness",
+  "Make us and our offspring submit to You",
+  "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ",
+  "Rabbanā waj'alnā muslimayni laka wa min dhurriyyatinā ummatam-muslimatal-lak, wa arinā manāsikanā wa tub 'alaynā, innaka antat-Tawwābur-Raḥīm",
+  "Our Lord, make us Muslims [in submission] to You, and from our descendants a Muslim nation to You. Show us our rites and accept our repentance. Indeed You are the Accepter of repentance, the Merciful.",
+  "A du'a of Ibrahim and Isma'il for themselves and their descendants.",
+  "Qur'an 2:128 (al-Baqarah)",
+  "Said by Ibrahim and Isma'il while building the Ka'bah, praying for themselves and their descendants."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Family,Prayer",
+  "Make me and my children establish prayer",
+  "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+  "Rabbij'alnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal du'ā'",
+  "My Lord, make me an establisher of prayer, and [also] from my descendants. Our Lord, and accept my supplication.",
+  "Ibrahim's du'a for himself and his children.",
+  "Qur'an 14:40 (Ibrāhīm)",
+  "Ibrahim, having left Hajar and baby Isma'il in the barren valley of Makkah by Allah's command, prayed for his descendants to be people of prayer."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Family,Forgiveness",
+  "Forgive me, my parents and the believers",
+  "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+  "Rabbanaghfir lī wa liwālidayya wa lil-mu'minīna yawma yaqūmul-ḥisāb",
+  "Our Lord, forgive me and my parents and the believers on the Day the account is established.",
+  "Ibrahim's du'a for family and all believers.",
+  "Qur'an 14:41 (Ibrāhīm)",
+  "The close of the same du'a in Makkah, asking forgiveness for his parents and all believers on the Day of Reckoning."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Guidance,Knowledge",
+  "Wisdom and a good legacy (Ibrahim)",
+  "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ ۝ وَاجْعَل لِّي لِسَانَ صِدْقٍ فِي الْآخِرِينَ ۝ وَاجْعَلْنِي مِن وَرَثَةِ جَنَّةِ النَّعِيمِ",
+  "Rabbi hab lī ḥukmaw-wa alḥiqnī biṣ-ṣāliḥīn. Waj'al lī lisāna ṣidqin fil-ākhirīn. Waj'alnī miw-warathati jannatin-na'īm",
+  "My Lord, grant me wisdom and join me with the righteous. Grant me a reputation of honour among later generations, and place me among the inheritors of the Garden of Pleasure.",
+  "Ibrahim's du'a for wisdom and a lasting good name.",
+  "Qur'an 26:83–85 (ash-Shu'arā')",
+  "Ibrahim's du'a after calling his people away from their idols."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Family,Children",
+  "Grant me a righteous child (Ibrahim)",
+  "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+  "Rabbi hab lī minaṣ-ṣāliḥīn",
+  "My Lord, grant me [a child] from among the righteous.",
+  "Ibrahim's du'a — answered with Isma'il.",
+  "Qur'an 37:100 (aṣ-Ṣāffāt)",
+  "Leaving his homeland for Allah's sake, the elderly and childless Ibrahim asked for a righteous child — and was given Isma'il."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Guidance",
+  "Upon You we rely (Ibrahim)",
+  "رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
+  "Rabbanā 'alayka tawakkalnā wa ilayka anabnā wa ilaykal-maṣīr",
+  "Our Lord, upon You we have relied, to You we have returned, and to You is the destination.",
+  "The du'a of Ibrahim and those with him.",
+  "Qur'an 60:4 (al-Mumtaḥanah)",
+  "Ibrahim and the believers with him declaring their reliance on Allah after separating from their idol-worshipping people."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Protection,Forgiveness",
+  "Make us not a trial for the disbelievers",
+  "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلَّذِينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَا ۖ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ",
+  "Rabbanā lā taj'alnā fitnatal-lilladhīna kafarū waghfir lanā Rabbanā, innaka antal-'Azīzul-Ḥakīm",
+  "Our Lord, make us not a trial for those who disbelieve, and forgive us, our Lord. Indeed, You are the Exalted in Might, the Wise.",
+  "Continuation of Ibrahim's du'a.",
+  "Qur'an 60:5 (al-Mumtaḥanah)",
+  "The continuation of the du'a of Ibrahim and those with him."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Family,Children,Protection",
+  "Make this land safe and keep us from idols",
+  "رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَن نَّعْبُدَ الْأَصْنَامَ",
+  "Rabbij'al hādhal-balada āminaw-wajnubnī wa baniyya an na'budal-aṣnām",
+  "My Lord, make this city secure and keep me and my sons away from worshipping idols.",
+  "A du'a for a safe homeland and for children who stay firm in tawhid.",
+  "Qur'an 14:35 (Ibrāhīm)",
+  "Even Ibrahim, who smashed the idols, feared shirk for himself and his children."
+ ],
+ [
+  "Prophet Ibrahim",
+  "Protection",
+  "Do not disgrace me on the Day of Resurrection",
+  "وَلَا تُخْزِنِي يَوْمَ يُبْعَثُونَ",
+  "Wa lā tukhzinī yawma yub'athūn",
+  "And do not disgrace me on the Day they are resurrected.",
+  "Part of Ibrahim's longer du'a (26:83–87).",
+  "Qur'an 26:87 (ash-Shu'arā')",
+  "The final line of Ibrahim's du'a for wisdom and a good legacy."
+ ],
+ [
+  "Prophet Lut",
+  "Hardship",
+  "Support me against the corrupters (Lut)",
+  "رَبِّ انصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ",
+  "Rabbinṣurnī 'alal-qawmil-mufsidīn",
+  "My Lord, support me against the corrupting people.",
+  "The du'a of Prophet Lut.",
+  "Qur'an 29:30 (al-'Ankabūt)",
+  "When his people persisted in open corruption and mocked his warnings."
+ ],
+ [
+  "Prophet Lut",
+  "Family,Protection",
+  "Save me and my family (Lut)",
+  "رَبِّ نَجِّنِي وَأَهْلِي مِمَّا يَعْمَلُونَ",
+  "Rabbi najjinī wa ahlī mimmā ya'malūn",
+  "My Lord, save me and my family from [the consequence of] what they do.",
+  "A du'a to protect your family from a corrupt environment.",
+  "Qur'an 26:169 (ash-Shu'arā')",
+  "Lut's du'a as his people's corruption grew; Allah saved him and his family, except his wife."
+ ],
+ [
+  "Prophet Ya'qub",
+  "Grief,Hardship",
+  "I complain of my grief only to Allah (Ya'qub)",
+  "إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ",
+  "Innamā ashkū baththī wa ḥuznī ilallāh",
+  "I only complain of my suffering and my grief to Allah.",
+  "For deep grief: pour it out to Allah alone. Sadness itself is not a lack of faith.",
+  "Qur'an 12:86 (Yūsuf)",
+  "Having lost Yusuf and then Binyamin, Ya'qub wept until his eyes turned white — yet his complaint was only to Allah."
+ ],
+ [
+  "Prophet Ya'qub",
+  "Grief,Hardship",
+  "Beautiful patience (Ya'qub)",
+  "فَصَبْرٌ جَمِيلٌ ۖ وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+  "Faṣabrun jamīl, wallāhul-musta'ānu 'alā mā taṣifūn",
+  "So patience is most fitting. And Allah is the one whose help is sought against what you describe.",
+  "'Beautiful patience' is patience without complaining to people.",
+  "Qur'an 12:18 (Yūsuf)",
+  "Ya'qub's response when his sons brought Yusuf's shirt stained with false blood."
+ ],
+ [
+  "Prophet Yusuf",
+  "Guidance,Grief",
+  "Let me die as a Muslim (Yusuf)",
+  "فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+  "Fāṭiras-samāwāti wal-arḍi anta waliyyī fid-dunyā wal-ākhirah, tawaffanī muslimaw-wa alḥiqnī biṣ-ṣāliḥīn",
+  "Creator of the heavens and the earth, You are my protector in this world and the Hereafter. Cause me to die a Muslim and join me with the righteous.",
+  "The du'a of Yusuf after Allah reunited him with his family.",
+  "Qur'an 12:101 (Yūsuf)",
+  "After the well, slavery and prison, Yusuf was reunited with his family as a minister of Egypt. At the height of success he asked only for a good ending."
+ ],
+ [
+  "Prophet Yusuf",
+  "Protection,Character",
+  "Protection from temptation (Yusuf)",
+  "رَبِّ السِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِي إِلَيْهِ",
+  "Rabbis-sijnu aḥabbu ilayya mimmā yad'ūnanī ilayh",
+  "My Lord, prison is more beloved to me than that to which they invite me.",
+  "Choosing hardship over sin — a du'a for strength against temptation.",
+  "Qur'an 12:33 (Yūsuf)",
+  "Pressured by the wife of al-'Aziz and the women of the city, Yusuf preferred prison to disobeying Allah."
+ ],
+ [
+  "Prophet Shu'ayb",
+  "Hardship",
+  "Judge between us in truth (Shu'ayb)",
+  "رَبَّنَا افْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِالْحَقِّ وَأَنتَ خَيْرُ الْفَاتِحِينَ",
+  "Rabbanaftaḥ baynanā wa bayna qawminā bil-ḥaqqi wa anta khayrul-fātiḥīn",
+  "Our Lord, decide between us and our people in truth, and You are the best of those who give decision.",
+  "The du'a of Prophet Shu'ayb when facing rejection — for disputes and injustice.",
+  "Qur'an 7:89 (al-A'rāf)",
+  "When the arrogant leaders of Madyan threatened to expel Shu'ayb and the believers unless they abandoned their faith."
+ ],
+ [
+  "Prophet Shu'ayb",
+  "Guidance,Anxiety",
+  "My success is only through Allah (Shu'ayb)",
+  "وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ ۚ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+  "Wa mā tawfīqī illā billāh, 'alayhi tawakkaltu wa ilayhi unīb",
+  "And my success is not but through Allah. Upon Him I have relied, and to Him I return.",
+  "A beautiful line to say before any effort — exams, work or da'wah.",
+  "Qur'an 11:88 (Hūd)",
+  "Shu'ayb's words to his people when urging them to deal honestly in trade."
+ ],
+ [
+  "Prophet Musa",
+  "Forgiveness,Family",
+  "For myself and my brother (Musa)",
+  "رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+  "Rabbighfir lī wa li-akhī wa adkhilnā fī raḥmatik, wa anta arḥamur-rāḥimīn",
+  "My Lord, forgive me and my brother and admit us into Your mercy, for You are the Most Merciful of the merciful.",
+  "Musa's du'a for himself and Harun — make it for your siblings.",
+  "Qur'an 7:151 (al-A'rāf)",
+  "Returning from Mount Tur to find his people worshipping the golden calf, Musa seized his brother Harun in anger — then turned to Allah for forgiveness for them both."
+ ],
+ [
+  "Prophet Musa",
+  "Forgiveness",
+  "You are our Protector — forgive us",
+  "أَنتَ وَلِيُّنَا فَاغْفِرْ لَنَا وَارْحَمْنَا ۖ وَأَنتَ خَيْرُ الْغَافِرِينَ",
+  "Anta waliyyunā faghfir lanā warḥamnā, wa anta khayrul-ghāfirīn",
+  "You are our Protector, so forgive us and have mercy upon us; You are the best of forgivers.",
+  "From the du'a of Musa on behalf of his people.",
+  "Qur'an 7:155 (al-A'rāf)",
+  "Musa brought seventy men of his people to meet Allah; when an earthquake seized them, he pleaded for mercy on their behalf."
+ ],
+ [
+  "Prophet Musa",
+  "Knowledge,Anxiety",
+  "Expand my chest (Musa)",
+  "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي",
+  "Rabbishraḥ lī ṣadrī. Wa yassir lī amrī. Waḥlul 'uqdatam-mil-lisānī. Yafqahū qawlī",
+  "My Lord, expand for me my chest, ease for me my task, and untie the knot from my tongue, that they may understand my speech.",
+  "Musa's du'a before facing Pharaoh — for presentations, interviews, exams and difficult conversations.",
+  "Qur'an 20:25–28 (Ṭā Hā)",
+  "Commanded to confront Pharaoh, Musa — who had difficulty in speech — asked for courage, ease and clear words."
+ ],
+ [
+  "Prophet Musa",
+  "Forgiveness",
+  "I have wronged myself (Musa)",
+  "رَبِّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي",
+  "Rabbi innī ẓalamtu nafsī faghfir lī",
+  "My Lord, indeed I have wronged myself, so forgive me.",
+  "Musa's immediate repentance — and Allah forgave him.",
+  "Qur'an 28:16 (al-Qaṣaṣ)",
+  "Musa struck a man to stop a fight and the man died unintentionally. Musa repented at once and Allah forgave him."
+ ],
+ [
+  "Prophet Musa",
+  "Provision,Marriage,Hardship",
+  "I am in need of any good You send (Musa)",
+  "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+  "Rabbi innī limā anzalta ilayya min khayrin faqīr",
+  "My Lord, indeed I am, for whatever good You would send down to me, in need.",
+  "Musa, alone and penniless in Madyan, made this du'a — and was given work, a home and a wife.",
+  "Qur'an 28:24 (al-Qaṣaṣ)",
+  "Fleeing Egypt, alone and hungry in Madyan, Musa watered the flocks of two women and sat in the shade with this du'a — answered with food, work, a home and a wife."
+ ],
+ [
+  "Prophet Musa",
+  "Protection,Hardship",
+  "Save me from the wrongdoing people (Musa)",
+  "رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+  "Rabbi najjinī minal-qawmiẓ-ẓālimīn",
+  "My Lord, save me from the wrongdoing people.",
+  "For when you must escape injustice or a harmful environment.",
+  "Qur'an 28:21 (al-Qaṣaṣ)",
+  "Warned that Pharaoh's chiefs were plotting to kill him, Musa left Egypt fearful and alert, with this du'a."
+ ],
+ [
+  "Prophet Musa",
+  "Character,Gratitude",
+  "Never will I support the wrongdoers (Musa)",
+  "رَبِّ بِمَا أَنْعَمْتَ عَلَيَّ فَلَنْ أَكُونَ ظَهِيرًا لِّلْمُجْرِمِينَ",
+  "Rabbi bimā an'amta 'alayya falan akūna ẓahīral-lil-mujrimīn",
+  "My Lord, for the favour You have bestowed upon me, I will never be an assistant to the criminals.",
+  "A pledge of integrity — gratitude shown by refusing to help wrongdoing.",
+  "Qur'an 28:17 (al-Qaṣaṣ)",
+  "Said by Musa right after Allah forgave him for the accidental killing."
+ ],
+ [
+  "Prophet Musa",
+  "Guidance,Forgiveness",
+  "Write for us good in this world and the next (Musa)",
+  "وَاكْتُبْ لَنَا فِي هَٰذِهِ الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ إِنَّا هُدْنَا إِلَيْكَ",
+  "Waktub lanā fī hādhihid-dunyā ḥasanataw-wa fil-ākhirati innā hudnā ilayk",
+  "And decree for us in this world [that which is] good and [also] in the Hereafter; indeed, we have turned back to You.",
+  "Allah replied in the same verse: 'My mercy encompasses all things.'",
+  "Qur'an 7:156 (al-A'rāf)",
+  "The continuation of Musa's plea for his people after the earthquake at the mountain."
+ ],
+ [
+  "Prophet Sulayman",
+  "Gratitude,Family",
+  "Enable me to be grateful (Sulayman)",
+  "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ الصَّالِحِينَ",
+  "Rabbi awzi'nī an ashkura ni'matakal-latī an'amta 'alayya wa 'alā wālidayya wa an a'mala ṣāliḥan tarḍāhu wa adkhilnī biraḥmatika fī 'ibādikaṣ-ṣāliḥīn",
+  "My Lord, enable me to be grateful for Your favour which You have bestowed upon me and my parents, to do righteousness of which You approve, and admit me by Your mercy among Your righteous servants.",
+  "Sulayman's du'a on hearing the ant — gratitude amid great blessings.",
+  "Qur'an 27:19 (an-Naml)",
+  "Marching with his army, Sulayman heard an ant warn the others to take cover. He smiled — and turned his wonder into gratitude."
+ ],
+ [
+  "Prophet Sulayman",
+  "Forgiveness,Provision",
+  "Forgive me and grant me a kingdom (Sulayman)",
+  "رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا لَّا يَنبَغِي لِأَحَدٍ مِّن بَعْدِي ۖ إِنَّكَ أَنتَ الْوَهَّابُ",
+  "Rabbighfir lī wa hab lī mulkal-lā yambaghī li-aḥadim-mim ba'dī, innaka antal-Wahhāb",
+  "My Lord, forgive me and grant me a kingdom such as will not belong to anyone after me. Indeed, You are the Bestower.",
+  "Notice he asked forgiveness first, before asking for the world.",
+  "Qur'an 38:35 (Ṣād)",
+  "After a trial from Allah, Sulayman turned back in repentance; Allah granted him command of the wind and the jinn."
+ ],
+ [
+  "Prophet Ayyub",
+  "Health,Hardship",
+  "Du'a of Ayyub in illness",
+  "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+  "Annī massaniyaḍ-ḍurru wa anta arḥamur-rāḥimīn",
+  "Indeed, adversity has touched me, and You are the Most Merciful of the merciful.",
+  "Ayyub called this after years of illness and loss; Allah removed his affliction.",
+  "Qur'an 21:83 (al-Anbiyā')",
+  "After losing his health, wealth and children over many years, Ayyub never complained — only this gentle du'a. Allah restored all of it, and more."
+ ],
+ [
+  "Prophet Yunus",
+  "Hardship,Anxiety,Forgiveness",
+  "Du'a of Yunus in the whale",
+  "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+  "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn",
+  "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+  "No Muslim calls with this du'a for anything except that Allah answers him (Tirmidhi 3505).",
+  "Qur'an 21:87 (al-Anbiyā')",
+  "Swallowed by the whale in the darkness of night, sea and the whale's belly, Yunus glorified Allah and admitted his fault. 'So We answered him and saved him from distress — and thus do We save the believers' (21:88)."
+ ],
+ [
+  "Prophet Zakariyya",
+  "Family,Children",
+  "For righteous offspring (Zakariyya)",
+  "رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ",
+  "Rabbi hab lī mil-ladunka dhurriyyatan ṭayyibah, innaka samī'ud-du'ā'",
+  "My Lord, grant me from Yourself good offspring. Indeed, You are the Hearer of supplication.",
+  "Zakariyya made this du'a in old age; Allah gave him Yahya. For those hoping for children.",
+  "Qur'an 3:38 (Āl 'Imrān)",
+  "Seeing Maryam provided with fruit out of season in her prayer niche, the elderly Zakariyya — whose wife was barren — was moved to ask for a child."
+ ],
+ [
+  "Prophet Zakariyya",
+  "Family,Children",
+  "Do not leave me alone (Zakariyya)",
+  "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ",
+  "Rabbi lā tadharnī fardaw-wa anta khayrul-wārithīn",
+  "My Lord, do not leave me alone [with no heir], while You are the best of inheritors.",
+  "A du'a for those longing for children.",
+  "Qur'an 21:89 (al-Anbiyā')",
+  "Allah answered: 'We responded to him and gave him Yahya' (21:90)."
+ ],
+ [
+  "Prophet 'Isa",
+  "Provision",
+  "Provide for us — You are the best of providers",
+  "وَارْزُقْنَا وَأَنتَ خَيْرُ الرَّازِقِينَ",
+  "Warzuqnā wa anta khayrur-rāziqīn",
+  "And provide for us, and You are the best of providers.",
+  "From the du'a of 'Isa son of Maryam (excerpt).",
+  "Qur'an 5:114 (al-Mā'idah)",
+  "The disciples asked for a table of food from heaven; 'Isa asked Allah for it as a festival, a sign and provision (5:114)."
+ ],
+ [
+  "Prophet 'Isa",
+  "Forgiveness",
+  "If You forgive them ('Isa)",
+  "إِن تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ ۖ وَإِن تَغْفِرْ لَهُمْ فَإِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ",
+  "In tu'adhdhibhum fa-innahum 'ibāduk, wa in taghfir lahum fa-innaka antal-'Azīzul-Ḥakīm",
+  "If You punish them — they are Your servants; but if You forgive them — indeed it is You who is the Exalted in Might, the Wise.",
+  "The Prophet ﷺ stood the whole night repeating this one verse in prayer, weeping for his ummah.",
+  "Qur'an 5:118 (al-Mā'idah); Sunan an-Nasā'ī 1010 (ḥasan)",
+  "'Isa's words on the Day of Judgement about those who took him as a god."
+ ],
+ [
+  "Pious: Talut's army",
+  "Hardship",
+  "Pour patience upon us",
+  "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+  "Rabbanā afrigh 'alaynā ṣabran wa thabbit aqdāmanā wanṣurnā 'alal-qawmil-kāfirīn",
+  "Our Lord, pour upon us patience, plant our feet firmly, and give us victory over the disbelieving people.",
+  "The du'a of Talut's small army before facing Jalut — for any overwhelming challenge.",
+  "Qur'an 2:250 (al-Baqarah)",
+  "A small band of believers under King Talut faced Jalut's huge army. They prayed this — and Dawud, among them, killed Jalut."
+ ],
+ [
+  "Pious: Mother of Maryam",
+  "Family,Children,Protection",
+  "Protecting a child from Satan (mother of Maryam)",
+  "وَإِنِّي أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ الشَّيْطَانِ الرَّجِيمِ",
+  "Wa innī u'īdhuhā bika wa dhurriyyatahā minash-shayṭānir-rajīm",
+  "And I seek refuge for her in You, and for her descendants, from Satan the accursed.",
+  "Said by the mother of Maryam when she gave birth — a du'a for a newborn (use 'u'īdhuhu' for a boy).",
+  "Qur'an 3:36 (Āl 'Imrān)",
+  "The wife of 'Imran had vowed her unborn child to Allah's service. When she delivered a girl she named her Maryam and sought Allah's protection for her and her offspring — and Allah accepted her with a goodly acceptance."
+ ],
+ [
+  "Pious: Disciples of 'Isa",
+  "Guidance",
+  "Record us among the witnesses",
+  "رَبَّنَا آمَنَّا بِمَا أَنزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِدِينَ",
+  "Rabbanā āmannā bimā anzalta wattaba'nar-rasūla faktubnā ma'ash-shāhidīn",
+  "Our Lord, we have believed in what You revealed and followed the messenger, so register us among the witnesses.",
+  "The du'a of the disciples of 'Isa.",
+  "Qur'an 3:53 (Āl 'Imrān)",
+  "When 'Isa asked 'Who are my helpers for Allah?', the disciples answered and made this du'a."
+ ],
+ [
+  "Pious: Pharaoh's magicians",
+  "Hardship,Grief",
+  "Let us die as Muslims",
+  "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+  "Rabbanā afrigh 'alaynā ṣabran wa tawaffanā muslimīn",
+  "Our Lord, pour upon us patience and let us die as Muslims.",
+  "Said by Pharaoh's magicians after they believed and faced his threats.",
+  "Qur'an 7:126 (al-A'rāf)",
+  "Pharaoh's magicians saw Musa's staff swallow their illusions and believed at once. When Pharaoh threatened to crucify them, they asked only for patience."
+ ],
+ [
+  "Pious: Believers with Musa",
+  "Protection,Hardship",
+  "Save us from the oppressors (Musa's people)",
+  "عَلَى اللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ الظَّالِمِينَ ۝ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ",
+  "'Alallāhi tawakkalnā, Rabbanā lā taj'alnā fitnatal-lil-qawmiẓ-ẓālimīn. Wa najjinā biraḥmatika minal-qawmil-kāfirīn",
+  "Upon Allah we rely. Our Lord, make us not a trial for the wrongdoing people, and save us by Your mercy from the disbelieving people.",
+  "The du'a of Musa's people under Pharaoh's oppression.",
+  "Qur'an 10:85–86 (Yūnus)",
+  "The few young people of Bani Isra'il who believed in Musa despite their fear of Pharaoh."
+ ],
+ [
+  "Pious: People of the Cave",
+  "Guidance,Anxiety",
+  "Mercy and right guidance (People of the Cave)",
+  "رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+  "Rabbanā ātinā mil-ladunka raḥmataw-wa hayyi' lanā min amrinā rashadā",
+  "Our Lord, grant us mercy from Yourself and prepare for us right guidance in our affair.",
+  "The du'a of the young men of the cave — for uncertain situations and big decisions.",
+  "Qur'an 18:10 (al-Kahf)",
+  "Young believers fled a tyrant king and took refuge in a cave; Allah caused them to sleep for 309 years."
+ ],
+ [
+  "Pious: Believer of Pharaoh's family",
+  "Anxiety,Hardship",
+  "I entrust my affair to Allah",
+  "وَأُفَوِّضُ أَمْرِي إِلَى اللَّهِ ۚ إِنَّ اللَّهَ بَصِيرٌ بِالْعِبَادِ",
+  "Wa ufawwiḍu amrī ilallāh, innallāha baṣīrum-bil-'ibād",
+  "And I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants.",
+  "Said by the believer of Pharaoh's family — Allah protected him from their plots.",
+  "Qur'an 40:44 (Ghāfir)",
+  "A believing man from Pharaoh's own court, who had hidden his faith, spoke up for Musa — then entrusted himself to Allah. 'So Allah protected him from the evils they plotted' (40:45)."
+ ],
+ [
+  "Pious: Asiyah, wife of Pharaoh",
+  "Guidance,Hardship",
+  "A house with You in Paradise (Asiyah)",
+  "رَبِّ ابْنِ لِي عِندَكَ بَيْتًا فِي الْجَنَّةِ",
+  "Rabbibni lī 'indaka baytan fil-jannah",
+  "My Lord, build for me near You a house in Paradise.",
+  "The du'a of Asiyah, wife of Pharaoh, under persecution.",
+  "Qur'an 66:11 (at-Taḥrīm)",
+  "Asiyah believed while married to the tyrant Pharaoh and was tortured for it. She asked for a home near Allah instead of Pharaoh's palace."
+ ],
+ [
+  "Pious: Mother of Maryam",
+  "Children,Family",
+  "Accept what is in my womb (mother of Maryam)",
+  "رَبِّ إِنِّي نَذَرْتُ لَكَ مَا فِي بَطْنِي مُحَرَّرًا فَتَقَبَّلْ مِنِّي ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+  "Rabbi innī nadhartu laka mā fī baṭnī muḥarraran fataqabbal minnī, innaka antas-Samī'ul-'Alīm",
+  "My Lord, I have pledged to You what is in my womb, dedicated [to Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.",
+  "A du'a for expectant parents to dedicate their child to Allah.",
+  "Qur'an 3:35 (Āl 'Imrān)",
+  "The wife of 'Imran, during pregnancy, vowed her child to the service of Allah's house."
+ ],
+ [
+  "Pious: Queen of Sheba",
+  "Forgiveness,Guidance",
+  "I submit with Sulayman to Allah (Queen of Sheba)",
+  "رَبِّ إِنِّي ظَلَمْتُ نَفْسِي وَأَسْلَمْتُ مَعَ سُلَيْمَانَ لِلَّهِ رَبِّ الْعَالَمِينَ",
+  "Rabbi innī ẓalamtu nafsī wa aslamtu ma'a Sulaymāna lillāhi Rabbil-'ālamīn",
+  "My Lord, I have wronged myself, and I submit with Sulayman to Allah, Lord of the worlds.",
+  "A du'a of a powerful ruler humbling herself before the truth.",
+  "Qur'an 27:44 (an-Naml)",
+  "Bilqis, the Queen of Sheba, entered Sulayman's palace, saw the signs of Allah and accepted Islam."
  ]
 ];

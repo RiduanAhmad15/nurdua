@@ -1,4 +1,4 @@
-// Nur Du'a dataset — [subcategory, tags, title, arabic, transliteration, translation, explanation, source]
+// Nur Du'a dataset — [subcategory, tags, title, arabic, transliteration, translation, explanation, source, context?]
 module.exports = [
  [
   "Waking Up",
@@ -379,16 +379,6 @@ module.exports = [
   "O Allah, feed the one who fed me and give drink to the one who gave me drink.",
   "A simple du'a of gratitude for anyone who serves you.",
   "Ṣaḥīḥ Muslim 2055"
- ],
- [
-  "Food & Drink",
-  "Food,Gratitude",
-  "Breaking the fast",
-  "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
-  "Dhahabaẓ-ẓama'u wabtallatil-'urūq, wa thabatal-ajru in shā' Allāh",
-  "The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.",
-  "Said by the Prophet ﷺ at iftar.",
-  "Sunan Abī Dāwūd 2357 (ḥasan)"
  ],
  [
   "Food & Drink",

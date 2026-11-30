@@ -1,7 +1,7 @@
 {
   "name": "Nur Du'a",
   "short_name": "Nur Du'a",
-  "description": "A pocket app for ease of access and daily asking Allah for help. v1.0 by MohdRiduan.",
+  "description": "A pocket app for ease of access and daily asking Allah for help. v1.3.0 by MohdRiduan.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

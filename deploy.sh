@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Nur Du'a — one-command publish (macOS/Linux/Git Bash)
 set -e
-REPO=myBelieve/nurdua
+REPO=RiduanAhmad15/nurdua
 node build.js
 [ -d .git ] || git init -b main
-git add -A; git diff --cached --quiet || git commit -m "Nur Du'a v1.0 by MohdRiduan"
+git add -A; git diff --cached --quiet || git commit -m "Nur Du'a v1.2.0 by MohdRiduan"
 if gh repo view "$REPO" >/dev/null 2>&1; then
   git remote | grep -q '^origin$' || git remote add origin "https://github.com/$REPO.git"
   git push -u origin main

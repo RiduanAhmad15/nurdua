@@ -1,8 +1,8 @@
 # Nur Du'a — one-command publish (Windows PowerShell)
 # Run from inside this folder:   powershell -ExecutionPolicy Bypass -File .\deploy.ps1
 # Needs: Node.js, Git, GitHub CLI (gh auth login), and Cloudflare login (npx wrangler login)
-$ErrorActionPreference = 'Stop'
-$Repo = 'myBelieve/nurdua'
+$ErrorActionPreference = 'Continue'  # gh/git write normal messages to stderr
+$Repo = 'RiduanAhmad15/nurdua'
 
 Write-Host "1/4  Building..." -ForegroundColor Cyan
 node build.js
@@ -11,10 +11,10 @@ Write-Host "2/4  Preparing git..." -ForegroundColor Cyan
 if (-not (Test-Path .git)) { git init -b main | Out-Null }
 git add -A
 git diff --cached --quiet
-if ($LASTEXITCODE -ne 0) { git commit -m "Nur Du'a v1.0 by MohdRiduan" | Out-Null }
+if ($LASTEXITCODE -ne 0) { git commit -m "Nur Du'a v1.2.0 by MohdRiduan" | Out-Null }
 
 Write-Host "3/4  Pushing to GitHub $Repo ..." -ForegroundColor Cyan
-gh repo view $Repo *> $null
+$null = gh repo view $Repo 2>&1
 if ($LASTEXITCODE -ne 0) {
   gh repo create $Repo --public --description "Nur Du'a - pocket du'a app (v1.0, by MohdRiduan)" --source . --remote origin --push
 } else {

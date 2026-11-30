@@ -1,5 +1,25 @@
-// Nur Du'a dataset — [subcategory, tags, title, arabic, transliteration, translation, explanation, source]
+// Nur Du'a dataset — [subcategory, tags, title, arabic, transliteration, translation, explanation, source, context?]
 module.exports = [
+ [
+  "Ramadan & Seasons",
+  "Food,Gratitude,Core",
+  "Du'a Iftar (breaking the fast)",
+  "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+  "Dhahabaẓ-ẓama'u wabtallatil-'urūq, wa thabatal-ajru in shā' Allāh",
+  "The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.",
+  "Said by the Prophet ﷺ at iftar.",
+  "Sunan Abī Dāwūd 2357 (ḥasan)"
+ ],
+ [
+  "Ramadan & Seasons",
+  "Forgiveness,Prayer,Core",
+  "Du'a Laylatul Qadr",
+  "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+  "Allāhumma innaka 'afuwwun tuḥibbul-'afwa fa'fu 'annī",
+  "O Allah, You are Pardoning and You love to pardon, so pardon me.",
+  "Taught to Aishah for Laylat al-Qadr — and beloved for every night.",
+  "Jāmi' at-Tirmidhī 3513; Sunan Ibn Mājah 3850 (ṣaḥīḥ)"
+ ],
  [
   "Travel",
   "Travel,Protection",
@@ -172,26 +192,6 @@ module.exports = [
  ],
  [
   "Death & Grief",
-  "Grief,Forgiveness",
-  "Janazah prayer: forgive him and have mercy",
-  "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ",
-  "Allāhummaghfir lahu warḥamhu, wa 'āfihi wa'fu 'anhu, wa akrim nuzulahu, wa wassi' mudkhalahu, waghsilhu bil-mā'i wath-thalji wal-barad, wa naqqihi minal-khaṭāyā kamā naqqaytath-thawbal-abyaḍa minad-danas, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, wa zawjan khayran min zawjih, wa adkhilhul-jannah, wa a'idhhu min 'adhābil-qabri wa 'adhābin-nār",
-  "O Allah, forgive him and have mercy on him, keep him safe and pardon him, honour his reception and widen his entrance. Wash him with water, snow and hail, and cleanse him of sins as a white garment is cleansed of dirt. Give him a home better than his home, a family better than his family and a spouse better than his spouse. Admit him to Paradise and protect him from the punishment of the grave and of the Fire.",
-  "Said after the third takbir of the funeral prayer. For a woman use lahā / -hā.",
-  "Ṣaḥīḥ Muslim 963"
- ],
- [
-  "Death & Grief",
-  "Grief,Forgiveness",
-  "Janazah: for our living and our dead",
-  "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ، اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ، وَلَا تُضِلَّنَا بَعْدَهُ",
-  "Allāhummaghfir liḥayyinā wa mayyitinā, wa shāhidinā wa ghā'ibinā, wa ṣaghīrinā wa kabīrinā, wa dhakarinā wa unthānā. Allāhumma man aḥyaytahu minnā fa-aḥyihi 'alal-islām, wa man tawaffaytahu minnā fatawaffahu 'alal-īmān. Allāhumma lā taḥrimnā ajrah, wa lā tuḍillanā ba'dah",
-  "O Allah, forgive our living and our dead, those present and absent, our young and old, our males and females. O Allah, whoever You keep alive among us, keep him alive on Islam, and whoever You take, take him upon faith. O Allah, do not deprive us of his reward and do not let us go astray after him.",
-  "Another du'a for the funeral prayer.",
-  "Sunan Abī Dāwūd 3201; Sunan Ibn Mājah 1498 (ṣaḥīḥ)"
- ],
- [
-  "Death & Grief",
   "Grief,Family",
   "Offering condolence",
   "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
@@ -229,16 +229,6 @@ module.exports = [
   "Peace be upon you, O inhabitants of these dwellings, believers and Muslims. We shall, if Allah wills, join you. We ask Allah for wellbeing for us and for you.",
   "Taught by the Prophet ﷺ for visiting a cemetery.",
   "Ṣaḥīḥ Muslim 975"
- ],
- [
-  "Death & Grief",
-  "Grief,Children",
-  "Janazah of a child",
-  "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا",
-  "Allāhummaj'alhu lanā faraṭan wa salafan wa ajrā",
-  "O Allah, make him a forerunner for us, one gone ahead, and a reward.",
-  "Reported from al-Hasan al-Basri for the funeral prayer of a child; comfort for grieving parents.",
-  "Ṣaḥīḥ al-Bukhārī (mu'allaq), Kitāb al-Janā'iz 65 (athar)"
  ],
  [
   "Marriage",
@@ -442,16 +432,6 @@ module.exports = [
  ],
  [
   "Weather & Nature",
-  "Provision,Hardship",
-  "Asking for rain",
-  "اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا",
-  "Allāhumma aghithnā, Allāhumma aghithnā, Allāhumma aghithnā",
-  "O Allah, send us rain. O Allah, send us rain. O Allah, send us rain.",
-  "Said by the Prophet ﷺ on the minbar during drought.",
-  "Ṣaḥīḥ al-Bukhārī 1014; Ṣaḥīḥ Muslim 897"
- ],
- [
-  "Weather & Nature",
   "Protection",
   "When the wind blows strongly",
   "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَخَيْرَ مَا فِيهَا، وَخَيْرَ مَا أُرْسِلَتْ بِهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ مَا فِيهَا، وَشَرِّ مَا أُرْسِلَتْ بِهِ",
@@ -471,9 +451,9 @@ module.exports = [
   "Muwaṭṭa' Mālik 3641; al-Adab al-Mufrad 723 (athar, ṣaḥīḥ)"
  ],
  [
-  "Weather & Nature",
+  "Ramadan & Seasons",
   "Guidance,Gratitude",
-  "Seeing the new crescent moon",
+  "Du'a Ru'yah Hilal (sighting the new moon)",
   "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
   "Allāhumma ahillahu 'alaynā bil-yumni wal-īmān, was-salāmati wal-islām, Rabbī wa Rabbukallāh",
   "O Allah, bring it over us with blessing and faith, safety and Islam. My Lord and your Lord is Allah.",
@@ -481,7 +461,7 @@ module.exports = [
   "Jāmi' at-Tirmidhī 3451 (ḥasan)"
  ],
  [
-  "Ramadan & Occasions",
+  "Ramadan & Seasons",
   "Prayer,Character",
   "When provoked while fasting",
   "إِنِّي صَائِمٌ",
@@ -491,7 +471,7 @@ module.exports = [
   "Ṣaḥīḥ al-Bukhārī 1894; Ṣaḥīḥ Muslim 1151"
  ],
  [
-  "Ramadan & Occasions",
+  "Hajj & Eid",
   "Prayer,Forgiveness",
   "Best du'a on the Day of Arafah",
   "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
@@ -501,7 +481,7 @@ module.exports = [
   "Jāmi' at-Tirmidhī 3585 (ḥasan)"
  ],
  [
-  "Ramadan & Occasions",
+  "Hajj & Eid",
   "Prayer",
   "Talbiyah for Hajj and Umrah",
   "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
@@ -511,7 +491,7 @@ module.exports = [
   "Ṣaḥīḥ al-Bukhārī 1549; Ṣaḥīḥ Muslim 1184"
  ],
  [
-  "Ramadan & Occasions",
+  "Hajj & Eid",
   "Family,Gratitude",
   "Eid greeting",
   "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
@@ -521,7 +501,7 @@ module.exports = [
   "Reported by Ibn Ḥajar in Fatḥ al-Bārī 2/446 (athar, ḥasan)"
  ],
  [
-  "Ramadan & Occasions",
+  "Hajj & Eid",
   "Prayer,Gratitude",
   "At the sacrifice (Qurban)",
   "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ",
@@ -549,5 +529,75 @@ module.exports = [
   "Allah is the Greatest. Allah is mightier than all His creation. Allah is mightier than what I fear and dread.",
   "Reported from Ibn Abbas (excerpt) for facing an intimidating authority.",
   "al-Adab al-Mufrad 708 (athar, ṣaḥīḥ)"
+ ],
+ [
+  "Ramadan & Seasons",
+  "Food,Gratitude",
+  "Du'a Iftar — popular wording",
+  "اللَّهُمَّ لَكَ صُمْتُ، وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+  "Allāhumma laka ṣumtu, wa 'alā rizqika afṭartu",
+  "O Allah, for You I fasted, and with Your provision I break my fast.",
+  "The wording most people memorise. Its chain is weak (mursal); the version 'Dhahabaẓ-ẓama'u…' is stronger — many say both.",
+  "Sunan Abī Dāwūd 2358 (graded weak by al-Albānī)"
+ ],
+ [
+  "Ramadan & Seasons",
+  "Guidance,Core",
+  "Du'a Rajab & Sha'ban",
+  "اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبٍ وَشَعْبَانَ، وَبَلِّغْنَا رَمَضَانَ",
+  "Allāhumma bārik lanā fī Rajabin wa Sha'bān, wa ballighnā Ramaḍān",
+  "O Allah, bless us in Rajab and Sha'ban, and let us reach Ramadan.",
+  "Popularly recited from the start of Rajab. The narration is weak, but its meaning — asking to reach Ramadan in blessing — is sound and many scholars allow it as a general du'a.",
+  "Narrated by Anas in Musnad Aḥmad and al-Bayhaqī (chain graded weak by an-Nawawī and others)"
+ ],
+ [
+  "Ramadan & Seasons",
+  "Guidance,Protection",
+  "Du'a Menyambut Ramadan (welcoming Ramadan)",
+  "اللَّهُمَّ سَلِّمْنِي لِرَمَضَانَ، وَسَلِّمْ رَمَضَانَ لِي، وَتَسَلَّمْهُ مِنِّي مُتَقَبَّلًا",
+  "Allāhumma sallimnī li-Ramaḍān, wa sallim Ramaḍāna lī, wa tasallamhu minnī mutaqabbalā",
+  "O Allah, keep me safe for Ramadan, keep Ramadan safe for me, and receive it from me accepted.",
+  "Reported from the early generations (Salaf) as their du'a when Ramadan approached.",
+  "aṭ-Ṭabarānī, ad-Du'ā'; Abū Nu'aym, Ḥilyat al-Awliyā' (from Makḥūl; chain weak)"
+ ],
+ [
+  "Qur'an & Gatherings",
+  "Knowledge,Core",
+  "Du'a Khatam al-Qur'an",
+  "اللَّهُمَّ ارْحَمْنِي بِالْقُرْآنِ، وَاجْعَلْهُ لِي إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً، اللَّهُمَّ ذَكِّرْنِي مِنْهُ مَا نَسِيتُ، وَعَلِّمْنِي مِنْهُ مَا جَهِلْتُ، وَارْزُقْنِي تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لِي حُجَّةً يَا رَبَّ الْعَالَمِينَ",
+  "Allāhummarḥamnī bil-Qur'ān, waj'alhu lī imāman wa nūran wa hudan wa raḥmah. Allāhumma dhakkirnī minhu mā nasītu, wa 'allimnī minhu mā jahiltu, warzuqnī tilāwatahu ānā'al-layli wa aṭrāfan-nahār, waj'alhu lī ḥujjatan yā Rabbal-'ālamīn",
+  "O Allah, have mercy on me through the Qur'an and make it for me a leader, a light, a guidance and a mercy. O Allah, remind me of what I have forgotten of it, teach me what I do not know of it, grant me its recitation through the hours of night and day, and make it a proof for me, O Lord of the worlds.",
+  "Printed at the end of many mushafs and recited at khatam ceremonies. It is attributed to the Prophet ﷺ without an authentic chain, so treat it as a good general du'a. Du'a at the completion of the Qur'an is a practice of the Companions (Anas gathered his family).",
+  "Attributed; no authentic chain (cited by al-Ghazālī and others). Practice of khatam du'a: ad-Dārimī 3517 (athar of Anas)"
+ ],
+ [
+  "Qur'an & Gatherings",
+  "Family,Guidance",
+  "Du'a Rabitah (bond of hearts)",
+  "اللَّهُمَّ إِنَّكَ تَعْلَمُ أَنَّ هَذِهِ الْقُلُوبَ قَدِ اجْتَمَعَتْ عَلَى مَحَبَّتِكَ، وَالْتَقَتْ عَلَى طَاعَتِكَ، وَتَوَحَّدَتْ عَلَى دَعْوَتِكَ، وَتَعَاهَدَتْ عَلَى نُصْرَةِ شَرِيعَتِكَ، فَوَثِّقِ اللَّهُمَّ رَابِطَتَهَا، وَأَدِمْ وُدَّهَا، وَاهْدِهَا سُبُلَهَا، وَامْلَأْهَا بِنُورِكَ الَّذِي لَا يَخْبُو، وَاشْرَحْ صُدُورَهَا بِفَيْضِ الْإِيمَانِ بِكَ، وَجَمِيلِ التَّوَكُّلِ عَلَيْكَ، وَأَحْيِهَا بِمَعْرِفَتِكَ، وَأَمِتْهَا عَلَى الشَّهَادَةِ فِي سَبِيلِكَ، إِنَّكَ نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ",
+  "Allāhumma innaka ta'lamu anna hādhihil-qulūba qadijtama'at 'alā maḥabbatik, waltaqat 'alā ṭā'atik, wa tawaḥḥadat 'alā da'watik, wa ta'āhadat 'alā nuṣrati sharī'atik, fa-wathiqillāhumma rābiṭatahā, wa adim wuddahā, wahdihā subulahā, wamla'hā binūrikal-ladhī lā yakhbū, washraḥ ṣudūrahā bifayḍil-īmāni bik, wa jamīlit-tawakkuli 'alayk, wa aḥyihā bima'rifatik, wa amithā 'alash-shahādati fī sabīlik, innaka ni'mal-mawlā wa ni'man-naṣīr",
+  "O Allah, You know that these hearts have gathered in love of You, met in obedience to You, united in calling to You, and pledged to support Your shari'ah. So strengthen, O Allah, their bond, make their affection last, guide them to their paths, fill them with Your light that never fades, open their chests with abundant faith in You and beautiful reliance on You, give them life with knowledge of You, and let them die as witnesses in Your path. You are the best Protector and the best Helper.",
+  "Often recited together at the end of gatherings, usrah and classes to strengthen brotherhood.",
+  "Composed by Ḥasan al-Bannā (20th century); not from the Qur'an or hadith"
+ ],
+ [
+  "Qur'an & Gatherings",
+  "Hardship,Guidance",
+  "Du'a Tawassul — through the Prophet's du'a (hadith of the blind man)",
+  "اللَّهُمَّ إِنِّي أَسْأَلُكَ وَأَتَوَجَّهُ إِلَيْكَ بِنَبِيِّكَ مُحَمَّدٍ نَبِيِّ الرَّحْمَةِ، إِنِّي تَوَجَّهْتُ بِكَ إِلَى رَبِّي فِي حَاجَتِي هَذِهِ لِتُقْضَى لِي، اللَّهُمَّ فَشَفِّعْهُ فِيَّ",
+  "Allāhumma innī as'aluka wa atawajjahu ilayka bi-nabiyyika Muḥammadin nabiyyir-raḥmah, innī tawajjahtu bika ilā Rabbī fī ḥājatī hādhihi lituqḍā lī, Allāhumma fashaffi'hu fiyya",
+  "O Allah, I ask You and turn to You through Your Prophet Muhammad, the Prophet of mercy. (O Muhammad,) I have turned through you to my Lord for this need of mine, that it may be fulfilled. O Allah, accept his intercession for me.",
+  "A blind man asked the Prophet ﷺ to pray for him; he told him to make wudu and say this du'a. Scholars agree on tawassul through Allah's names and one's good deeds; they differ on tawassul through the Prophet ﷺ after his death — follow your teachers.",
+  "Jāmi' at-Tirmidhī 3578 (ṣaḥīḥ)"
+ ],
+ [
+  "Qur'an & Gatherings",
+  "Hardship,Forgiveness",
+  "Du'a Tawassul — through your good deeds",
+  "اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنِّي فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ فَافْرُجْ عَنَّا مَا نَحْنُ فِيهِ",
+  "Allāhumma in kunta ta'lamu annī fa'altu dhālika ibtighā'a wajhik, fafruj 'annā mā naḥnu fīh",
+  "O Allah, if You know that I did that seeking Your Face, then relieve us of what we are in.",
+  "Three men were trapped in a cave by a boulder. Each mentioned a sincere deed — kindness to parents, chastity, honesty with a worker's wages — and the rock moved away.",
+  "Ṣaḥīḥ al-Bukhārī 2272; Ṣaḥīḥ Muslim 2743"
  ]
 ];
