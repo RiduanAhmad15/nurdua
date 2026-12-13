@@ -1,7 +1,7 @@
 # Nur Du'a · نور الدعاء
 
 **A pocket app for ease of access and daily asking Allah for help.**
-Version 1.2.0 (30 Nov 2026) · Done by **MohdRiduan**
+Version 2.0.1 (13 Dec 2026) · Done by **MohdRiduan**
 
 Nur Du'a opens straight to its sections — no login, no account, works offline once loaded:
 
@@ -14,6 +14,18 @@ Nur Du'a opens straight to its sections — no login, no account, works offline 
 | Special Du'a | 60 | Ramadan & seasons (hilal, iftar, Laylatul Qadr, Rajab & Sha'ban, welcoming Ramadan), Hajj & Eid, Qur'an & gatherings (Khatam, Rabitah, Tawassul), travel, illness, death & grief, marriage, children, hardship, failure, weather |
 | Collated Du'a | 2 sets | After-Prayer Wirid (Short 7 / Medium 16 / Long 28 steps) and Du'a after Congregational Prayer (16 du'as) |
 | **Total** | **329** | |
+
+## What's new in 2.0.1 (13 Dec 2026)
+
+- **Simpler home:** a slim "Nur Du'a" title band (dark blue, gentle falling snow), a compact Du'a of the Day strip, then **6 buttons in a 2 × 3 grid** that each open (+/−) to their sub-groups, with the search bar right below:
+  - **Daily & Prayer** – Daily Du'a, Solat Du'a, After-Prayer Wirid, after congregational prayer, morning & evening, sleeping
+  - **Qur'an & Sunnah** – Prophet Muhammad ﷺ, Prophets & Pious, Rabbana · Quranic
+  - **Occasions** – Ramadan & seasons, travel, illness, grief, marriage, children, hardship, Hajj & Eid… plus Majlis Du'a and Tahlil Ringkas
+  - **Saved** – favourites and recently viewed
+  - **Niat** – bersuci, solat fardhu & sunat, puasa, zakat, haji & umrah, korban & aqiqah
+  - **Adab** – *new*: 15 etiquettes of du'a from the Qur'an and authentic hadith (before you ask, while asking, best times, what to avoid)
+- Metallic dark-blue buttons with a light sheen passing over them.
+- Total counts removed from the home screen.
 
 ## What's new in 1.2.0 (30 Nov 2026)
 

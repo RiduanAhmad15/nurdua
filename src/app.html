@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nur Du'a</title>
-<meta name="description" content="Nur Du'a — a pocket app of authentic du'as for everyday life. v1.3.0 by MohdRiduan.">
-<meta name="theme-color" content="#123f45">
+<meta name="description" content="Nur Du'a — a pocket app of authentic du'as for everyday life. v2.0.1 by MohdRiduan.">
+<meta name="theme-color" content="#0b1f3a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
@@ -237,6 +237,52 @@ input[type=range]{accent-color:var(--teal);width:140px}
 .foot{text-align:center;font-size:12px;color:var(--muted);margin:30px 0 0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ===== v2.0.1 home: dark-blue metallic, snow, 2x3 tiles ===== */
+.home2{padding-top:env(safe-area-inset-top)}
+.topband{position:relative;overflow:hidden;margin:10px 0 10px;padding:14px 16px;border-radius:18px;display:flex;align-items:center;justify-content:space-between;
+  background:linear-gradient(135deg,#0a1a33 0%,#12305a 55%,#0b1f3a 100%);color:#eef3ff;box-shadow:0 6px 18px rgba(8,20,45,.35)}
+.topband h1{position:relative;margin:0;font:700 30px/1 var(--f-disp);letter-spacing:.6px}
+.tb-icons{position:relative;display:flex;gap:6px}
+.tb-btn{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(200,220,255,.25);color:#dfe8ff;cursor:pointer}
+.tb-btn svg{width:17px;height:17px}
+.snow{position:absolute;inset:0;pointer-events:none}
+.snow i{position:absolute;top:-8px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);filter:blur(.3px);
+  animation:snowfall var(--d) linear var(--dl) infinite}
+@keyframes snowfall{to{transform:translate(var(--x),110px)}}
+.dotd2{display:grid;grid-template-columns:1fr;gap:1px;padding:8px 12px;margin:0 0 10px;border-radius:14px;cursor:pointer;
+  background:linear-gradient(135deg,rgba(18,48,90,.08),rgba(184,145,63,.08));border:1px solid var(--line)}
+.dotd2 .d-lbl{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.dotd2 .d-t{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dotd2 .d-ar{font:400 17px/1.5 var(--f-ar);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 10px}
+.tile{position:relative;overflow:hidden;display:flex;align-items:center;gap:10px;min-height:66px;padding:12px 12px;border-radius:16px;cursor:pointer;text-align:left;color:#eef3ff;
+  background:linear-gradient(145deg,#24467a 0%,#132d55 38%,#1c3d6b 62%,#0c1f3d 100%);
+  border:1px solid rgba(190,210,245,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 -1px 0 rgba(0,0,0,.35),0 4px 12px rgba(8,20,45,.28)}
+.tile::after{content:"";position:absolute;top:-30%;right:-40%;width:55%;height:160%;transform:rotate(25deg) translateX(-260%);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);animation:sheen 5.5s ease-in-out infinite}
+.tiles .tile:nth-child(2)::after{animation-delay:.6s}
+.tiles:nth-of-type(2) .tile::after{animation-delay:1.2s}.tiles:nth-of-type(3) .tile::after{animation-delay:1.8s}
+@keyframes sheen{0%,62%{transform:rotate(25deg) translateX(-260%)}82%,100%{transform:rotate(25deg) translateX(160%)}}
+.tile .t-ico{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#e9cf8f;background:rgba(255,255,255,.07);border:1px solid rgba(233,207,143,.35)}
+.tile .t-ico svg{width:20px;height:20px}
+.tile .t-name{flex:1;font-weight:600;font-size:14.5px;line-height:1.2}
+.tile .t-pm{flex:none;position:relative;width:18px;height:18px;border-radius:50%;border:1px solid rgba(233,207,143,.6)}
+.tile .t-pm::before,.tile .t-pm::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:1.5px;background:#e9cf8f;transform:translate(-50%,-50%)}
+.tile .t-pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .2s}
+.tile.open{border-color:rgba(233,207,143,.7)}.tile.open .t-pm::after{transform:translate(-50%,-50%) rotate(0)}
+.tpanel{margin:-2px 0 12px;padding:10px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);animation:fade .25s ease}
+.tp-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tp-link{padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);text-align:left;font-size:13.5px;cursor:pointer;line-height:1.25}
+.tp-link:active{transform:scale(.98)}
+.tp-h{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:4px 2px 6px}
+.tp-all{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:8px;padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.tp-all svg{width:16px;height:16px}
+.tp-empty{margin:4px;font-size:13.5px;color:var(--muted)}
+.home2 .search{margin:2px 0 10px}
+.pop1{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}.pop1::-webkit-scrollbar{display:none}
+.pop1 .chip{white-space:nowrap;flex:none}
+@media (prefers-reduced-motion:reduce){.snow i,.tile::after{animation:none}.snow i{transform:translateY(40px)}}
 </style>
 </head>
 <body>
@@ -258,6 +304,7 @@ const CATS=[
  {k:'quranic',name:"Quranic Du'a",ar:'أدعية قرآنية',desc:'Rabbana & Rabbi — supplications from the Qur’an',c1:'#0f3f44',c2:'#b8913f',icon:'book'},
  {k:'special',name:"Special Du'a",ar:'أدعية المناسبات',desc:'Ramadan, travel, marriage, birth, illness, death, hardship & more',c1:'#6b3d4f',c2:'#b8913f',icon:'lantern'},
  {k:'majlis',name:"Majlis Du'a",ar:'أدعية المجالس',desc:'Doa Tahlil, Doa Kamilin (Terawih), Doa Witir & Doa Selamat',c1:'#2f5d8a',c2:'#145a5e',icon:'gather'},
+ {k:'adab',name:"Adab Du'a",ar:'آداب الدعاء',desc:"The etiquette of asking – before, while, best times and what to avoid",c1:'#1b3a66',c2:'#b8913f',icon:'scroll'},
  {k:'niat',name:"Niat",ar:'النِّيَّة',desc:'Lafaz niat: wudhu, solat fardhu & sunat, puasa, zakat, haji, umrah, korban',c1:'#8a5a2f',c2:'#5a3a6e',icon:'heart'}
 ];
 const CAT=Object.fromEntries(CATS.map(c=>[c.k,c]));
@@ -392,26 +439,41 @@ function itemHTML(d,showCat){return `<button class="item" data-go="#/d/${d.id}">
 function bar(title,back){return `<div class="bar"><button class="icon-btn" data-back aria-label="Back">${I.back}</button><h2>${esc(title)}</h2><button class="icon-btn" data-go="#/" aria-label="Home">${I.home}</button></div>`}
 
 /* ---------- views ---------- */
+/* ---------- home tiles (v2.0.1) ---------- */
+const subsOf=k=>[...new Set(byCat(k).map(d=>d.sub))];
+const subLink=(k,sub)=>`#/c/${k}?sub=${encodeURIComponent(sub)}`;
+const TILES=[
+ {k:'prayer',name:'Daily & Prayer',icon:'sun',links:()=>[
+   ["Daily Du'a",'#/c/daily'],["Solat Du'a",'#/c/solat'],['After-Prayer Wirid','#/compile/wirid'],
+   ['After Congregational Prayer','#/compile/jamaah'],['Morning & Evening',subLink('daily','Morning & Evening')],['Sleeping',subLink('daily','Sleeping')]]},
+ {k:'quran',name:"Qur'an & Sunnah",icon:'book',links:()=>[
+   ['Prophet Muhammad ﷺ','#/c/prophetic?grp=muhammad'],['Prophets & Pious','#/c/prophetic?grp=others'],['Rabbana · Quranic','#/c/quranic']]},
+ {k:'occ',name:'Occasions',icon:'lantern',links:()=>[
+   ...subsOf('special').map(x=>[x,subLink('special',x)]),["Majlis Du'a",'#/c/majlis'],['Tahlil Ringkas','#/compile/tahlil']]},
+ {k:'saved',name:'Saved',icon:'star'},
+ {k:'niat',name:'Niat',icon:'heart',links:()=>subsOf('niat').map(x=>[x.replace(/ \(.*\)$/,''),subLink('niat',x)])},
+ {k:'adab',name:'Adab',icon:'scroll',links:()=>subsOf('adab').map(x=>[x,subLink('adab',x)])},
+];
+let openTile=null;
+function tilePanel(){
+  const t=TILES.find(x=>x.k===openTile);if(!t)return'';
+  if(t.k==='saved'){const fl=[...favs].map(id=>byId[id]).filter(Boolean).slice(0,4);const rl=recent.map(id=>byId[id]).filter(Boolean).filter(d=>!favs.has(d.id)).slice(0,3);
+    return `<div class="tpanel" id="tpanel">${fl.length||rl.length?`${fl.length?`<div class="tp-h">Favourites</div><div class="list">${fl.map(d=>itemHTML(d,true)).join('')}</div>`:''}${rl.length?`<div class="tp-h">Recently viewed</div><div class="list">${rl.map(d=>itemHTML(d,true)).join('')}</div>`:''}<button class="tp-all" data-go="#/fav">Open Saved ${I.next}</button>`:`<p class="tp-empty">Tap <b>Save</b> on any du'a to keep it here. Recently viewed du'as will show here too.</p>`}</div>`}
+  return `<div class="tpanel" id="tpanel"><div class="tp-grid">${t.links().map(([l,h])=>`<button class="tp-link" data-go="${h}">${esc(l)}</button>`).join('')}</div></div>`;
+}
+function snow(n){let s='';const R=rng(7);for(let i=0;i<n;i++){s+=`<i style="left:${(R()*100).toFixed(1)}%;--d:${(6+R()*8).toFixed(1)}s;--dl:${(-R()*14).toFixed(1)}s;--s:${(2+R()*3).toFixed(1)}px;--o:${(.35+R()*.5).toFixed(2)};--x:${(R()*24-12).toFixed(0)}px"></i>`}return s}
 function vHome(){
-  const dd=duaOfDay();const rec=recent.map(id=>byId[id]).filter(Boolean).slice(0,4);
-  return `<div class="view">
-  <header class="hero"><svg class="pat" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="hp" width="64" height="64" patternUnits="userSpaceOnUse">${tile(64,8,.7,'#fff',1)}</pattern></defs><rect width="400" height="260" fill="url(#hp)"/></svg>
-   <small>${greeting()}</small><h1>Nur Du'a</h1><div class="ar-title">نُورُ الدُّعَاءِ</div>
-   <div class="greet">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ</div>
-   <p>Your pocket companion for asking Allah — ${DUAS.length} authentic du'as, always with you.</p>${sceneArt()}</header>
+  const dd=duaOfDay();
+  const row=(a,b)=>[a,b].map(t=>`<button class="tile${openTile===t.k?' open':''}" data-tile="${t.k}" aria-expanded="${openTile===t.k}"><span class="t-ico">${I[t.icon]}</span><span class="t-name">${esc(t.name)}</span><span class="t-pm" aria-hidden="true"></span></button>`).join('');
+  const pairs=[[TILES[0],TILES[1]],[TILES[2],TILES[3]],[TILES[4],TILES[5]]];
+  return `<div class="view home2">
+  <header class="topband"><div class="snow" aria-hidden="true">${snow(26)}</div>
+   <h1>Nur Du'a</h1>
+   <div class="tb-icons"><button class="tb-btn" data-go="#/settings" aria-label="Settings">${I.gear}</button><button class="tb-btn" data-go="#/about" aria-label="About">${I.info}</button></div></header>
+  ${dd?`<div class="dotd2" data-go="#/d/${dd.id}" role="button" tabindex="0"><span class="d-lbl">Du'a of the Day</span><span class="d-t">${esc(dd.title)}</span><span class="d-ar" lang="ar" dir="rtl">${esc(dd.ar)}</span></div>`:''}
+  ${pairs.map(([a,b])=>`<div class="tiles">${row(a,b)}</div>${[a.k,b.k].includes(openTile)?tilePanel():''}`).join('')}
   <label class="search"><span class="sr">Search all du'as</span>${I.search}<input id="q" type="search" placeholder="Search du'as — travel, anxiety, rain…" autocomplete="off" enterkeyhint="search"></label>
-  ${dd?`<div class="section-title">Du'a of the Day</div><div class="dotd" data-go="#/d/${dd.id}" role="button" tabindex="0"><div class="lbl">${esc(CAT[dd.cat].name)} · ${esc(dd.sub)}</div><p class="ar" lang="ar" dir="rtl">${esc(dd.ar)}</p><div class="t">${esc(dd.title)}</div><div class="s">${esc(dd.src)}</div></div>`:''}
-  <div class="section-title">Browse</div>
-  <div class="cats">${CATS.map(c=>`<button class="cat" data-go="#/c/${c.k}"><span class="ico" style="background:linear-gradient(140deg,${c.c1},${c.c2})">${I[c.icon]}</span><span><b>${esc(c.name)}</b><span>${esc(c.desc)}</span></span><span class="count">${byCat(c.k).length}</span><svg class="corner" viewBox="0 0 100 100" aria-hidden="true"><path d="${starPath(50,50,48,30,8,0)}" fill="${c.c1}"/></svg></button>`).join('')}
-   <button class="cat" data-go="#/collated"><span class="ico" style="background:linear-gradient(140deg,#145a5e,#b8913f)">${I.wirid}</span><span><b>Collated Du'a</b><span>After-prayer wirid (short, medium, long) & the closing du'a after congregational prayer</span></span><span class="count">${Object.keys(COMP).length} sets</span><svg class="corner" viewBox="0 0 100 100" aria-hidden="true"><path d="${starPath(50,50,48,30,8,0)}" fill="#b8913f"/></svg></button></div>
-  <div class="minis">
-   <button class="mini" data-go="#/fav">${I.star}Favourites</button>
-   <button class="mini" id="rand">${I.shuffle}Random</button>
-   <button class="mini" data-go="#/about">${I.info}About</button>
-   <button class="mini" data-go="#/settings">${I.gear}Settings</button>
-  </div>
-  ${POPULAR.length?`<div class="section-title">Popular du'as</div><div class="pop">${POPULAR.map((p,i)=>`<button class="chip${i<10?' core':''}" data-go="#/d/${p.id}">${esc(p.label)}</button>`).join('')}</div>`:''}
-  ${rec.length?`<div class="section-title">Recently viewed</div><div class="list">${rec.map(d=>itemHTML(d,true)).join('')}</div>`:''}
+  ${POPULAR.length?`<div class="pop1">${POPULAR.slice(0,10).map(p=>`<button class="chip" data-go="#/d/${p.id}">${esc(p.label)}</button>`).join('')}</div>`:''}
   <div class="blessing"><div class="hands" aria-hidden="true">🤲</div><p>May it bring benefit and goodness with the permission of Allah SWT.</p><p lang="ms">Semoga bermanfaat dan berguna dengan izin Allah SWT.</p></div>
   <p class="foot">Nur Du'a v${APP.version} · Done by ${APP.author}</p></div>`;
 }
@@ -419,7 +481,7 @@ function vCat(k,state){
   const c=CAT[k];if(!c)return vNotFound();
   const all=byCat(k);const tagCount={};all.forEach(d=>d.tags.forEach(t=>tagCount[t]=(tagCount[t]||0)+1));
   const tags=Object.keys(tagCount).sort((a,b)=>tagCount[b]-tagCount[a]);
-  return `<div class="view">${bar(c.name)}
+  return `<div class="view">${bar(state.sub?state.sub.replace(/ \(.*\)$/,''):c.name)}
    <label class="search"><span class="sr">Search in ${esc(c.name)}</span>${I.search}<input id="cq" type="search" placeholder="Search in ${esc(c.name)}" value="${esc(state.q||'')}" autocomplete="off"></label>
    ${k==='majlis'&&COMP.tahlil?`<button class="banner" data-go="#/compile/tahlil">${I.gather}<span><b>Tahlil Ringkas</b><small>The full Tahlil sequence — Qur'an, dhikr and Doa Tahlil, with counter</small></span></button>`:''}
    ${k==='niat'?`<div class="intro-note"><b>About niat.</b> Niat is an intention in the heart — that is what counts. Saying the lafaz softly (talaffuz) is recommended in the Shafi'i madhhab to help the heart focus; the words below are the standard lafaz taught in Singapore and Malaysia. The Prophet ﷺ said: "Actions are only by intentions" (Bukhari 1).</div>`:''}
@@ -428,7 +490,7 @@ function vCat(k,state){
    <div id="clist"></div></div>`;
 }
 function renderCatList(k,state){
-  let list=byCat(k);const tg=state.tag||'All';
+  let list=byCat(k);const tg=state.tag||'All';if(state.sub)list=list.filter(d=>d.sub===state.sub);
   if(tg==='Prophet Muhammad ﷺ')list=list.filter(d=>d.grp==='muhammad');else if(tg==='Prophets & Pious')list=list.filter(d=>d.grp==='others');else if(tg!=='All')list=list.filter(d=>d.tags.includes(tg));
   list=search(state.q||'',list);
   const el=$('#clist');if(!el)return;
@@ -472,8 +534,8 @@ function vDetail(id){
     <button class="next" data-go="#/d/${nxt.id}">Next ${I.next}</button>
    </div></div></div>`;
 }
-function vFav(){const list=[...favs].map(id=>byId[id]).filter(Boolean);
-  return `<div class="view">${bar('Favourites')}${list.length?`<div class="list" style="margin-top:8px">${list.map(d=>itemHTML(d,true)).join('')}</div>`:`<div class="empty">${I.star}<b>No favourites yet</b>Tap <i>Save</i> on any du'a to keep it here for quick access.</div>`}</div>`}
+function vFav(){const list=[...favs].map(id=>byId[id]).filter(Boolean);const rl=recent.map(id=>byId[id]).filter(Boolean).slice(0,8);
+  return `<div class="view">${bar('Saved')}${rl.length?`<div class="section-title">Recently viewed</div><div class="list">${rl.map(d=>itemHTML(d,true)).join('')}</div><div class="section-title">Favourites</div>`:''}${list.length?`<div class="list" style="margin-top:8px">${list.map(d=>itemHTML(d,true)).join('')}</div>`:`<div class="empty">${I.star}<b>No favourites yet</b>Tap <i>Save</i> on any du'a to keep it here for quick access.</div>`}</div>`}
 function vSettings(){const t=settings.theme;
   return `<div class="view">${bar('Settings')}<div class="card">
    <div class="row"><label for="ar">Arabic size<small>${settings.ar}px</small></label><input id="ar" type="range" min="22" max="48" value="${settings.ar}"></div>
@@ -542,7 +604,9 @@ function route(){
   try{
    if(!DUAS.length) html=`<div class="view"><div class="empty">${I.info}<b>Content could not load</b>Please refresh the page.</div></div>`;
    else if(!parts.length) html=vHome();
-   else if(parts[0]==='c') html=vCat(parts[1],catState[parts[1]]=catState[parts[1]]||{});
+   else if(parts[0]==='c'){const st=catState[parts[1]]=catState[parts[1]]||{};const P=new URLSearchParams(qs||'');
+     st.sub=P.get('sub')||null;if(P.get('grp'))st.tag=P.get('grp')==='muhammad'?'Prophet Muhammad ﷺ':'Prophets & Pious';else if(st.sub)st.tag='All';
+     html=vCat(parts[1],st);}
    else if(parts[0]==='d') html=vDetail(parts[1]);
    else if(parts[0]==='fav') html=vFav();
    else if(parts[0]==='settings') html=vSettings();
@@ -560,10 +624,11 @@ function route(){
 function bind(parts,qs){
   const q=$('#q');if(q)q.addEventListener('keydown',e=>{if(e.key==='Enter'&&q.value.trim())go('#/search?q='+encodeURIComponent(q.value.trim()))});
   if(q)q.addEventListener('input',()=>{if(q.value.trim().length>=2){clearTimeout(bind._t);bind._t=setTimeout(()=>go('#/search?q='+encodeURIComponent(q.value.trim())),600)}});
+  document.querySelectorAll('[data-tile]').forEach(b=>b.onclick=()=>{const k=b.dataset.tile;openTile=openTile===k?null:k;const y=window.scrollY;$('#app').innerHTML=vHome();bind([],'');window.scrollTo(0,y);const p=$('#tpanel');if(p)p.scrollIntoView({behavior:'smooth',block:'nearest'})});
   const r=$('#rand');if(r)r.onclick=()=>go('#/d/'+DUAS[Math.floor(Math.random()*DUAS.length)].id);
   if(parts[0]==='c'){const k=parts[1];const st=catState[k];renderCatList(k,st);
     const cq=$('#cq');if(cq)cq.oninput=()=>{st.q=cq.value;renderCatList(k,st)};
-    document.querySelectorAll('[data-tag]').forEach(b=>b.onclick=()=>{st.tag=b.dataset.tag;document.querySelectorAll('[data-tag]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderCatList(k,st)});}
+    document.querySelectorAll('[data-tag]').forEach(b=>b.onclick=()=>{st.tag=b.dataset.tag;if(st.tag==='All'&&st.sub){st.sub=null;history.replaceState(null,'','#/c/'+k);const h=document.querySelector('.bar h2');if(h)h.textContent=CAT[k].name}document.querySelectorAll('[data-tag]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderCatList(k,st)});}
   if(parts[0]==='search'){const sq=$('#sq');const val=decodeURIComponent((qs||'').replace(/^q=/,''));renderSearch(val);
     if(sq){sq.focus();sq.setSelectionRange(sq.value.length,sq.value.length);sq.oninput=()=>{renderSearch(sq.value);history.replaceState(null,'','#/search?q='+encodeURIComponent(sq.value))}}
     document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{sq.value=b.dataset.q;sq.oninput()});}

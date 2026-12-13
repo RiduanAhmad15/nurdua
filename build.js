@@ -1,7 +1,7 @@
 // Build Nur Du'a:  node build.js   →  dist/  (deploy this folder)
 const fs=require('fs'),path=require('path');
-const VERSION='1.3.0', RELEASED='30 Nov 2026';
-const CATS=['daily','solat','prophetic','quranic','special','majlis','niat'];
+const VERSION='2.0.1', RELEASED='13 Dec 2026';
+const CATS=['daily','solat','prophetic','quranic','special','majlis','niat','adab'];
 delete require.cache[require.resolve('./src/data/reflections.js')];const REFL=require('./src/data/reflections.js');
 const D=f=>path.join(__dirname,'src/data',f);
 const slug=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/ﷺ/g,'').replace(/['’`]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60);
