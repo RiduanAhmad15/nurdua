@@ -3,6 +3,8 @@
 **A pocket app for ease of access and daily asking Allah for help.**
 Version 2.0.1 (13 Dec 2026) · Done by **MohdRiduan**
 
+Live at **nurdua.listedin.org** – deployed automatically from this repo by Cloudflare Workers Builds.
+
 Nur Du'a opens straight to its sections — no login, no account, works offline once loaded:
 
 | Section | Du'as | Covers |
