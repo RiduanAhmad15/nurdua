@@ -64,5 +64,7 @@ const json=JSON.stringify(payload).replace(/</g,'\\u003c');
 const html=fs.readFileSync(path.join(__dirname,'src/app.html'),'utf8').replace('/*__DATA__*/',()=>json);
 fs.writeFileSync(path.join(dist,'index.html'),html);
 for(const f of ['sw.js','manifest.webmanifest','icon.svg']) fs.copyFileSync(path.join(__dirname,'src',f),path.join(dist,f));
+// stamp the app version into the offline cache name so phones drop old copies on update
+fs.writeFileSync(path.join(dist,'sw.js'),fs.readFileSync(path.join(dist,'sw.js'),'utf8').replace(/const CACHE='nurdua-v[^']*';/,`const CACHE='nurdua-v${VERSION}';`));
 const c={};out.forEach(d=>c[d.cat]=(c[d.cat]||0)+1);
 console.log(`Nur Du'a ${VERSION}: ${out.length} du'as`,c,'| compilations',Object.fromEntries(Object.entries(comp).map(([k,v])=>[k,Object.fromEntries(Object.entries(v.modes).map(([m,x])=>[m,x.steps.length]))])),'| legacy ids',Object.keys(legacy).length);
